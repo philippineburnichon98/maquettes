@@ -1,0 +1,809 @@
+{
+ "slug": "atelier-dedieu-90f0f9",
+ "title": "Atelier Dedieu — Ébéniste à Villeurbanne (Lyon) : restauration, rénovation, création de mobilier",
+ "description": "Atelier Dedieu, Patrick Berberian, ébéniste Maître Artisan installé depuis 1992 au 20 rue Dedieu à Villeurbanne : restauration de meubles anciens du XVe siècle à l'Art déco, rénovation et création de mobilier sur mesure.",
+ "brand": "Atelier Dedieu",
+ "tagline": "Ébénisterie · Villeurbanne",
+ "monogram": "AD",
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f7f2ea",
+  "paper2": "#ece2d3",
+  "ink": "#2a1f17",
+  "muted": "#6b5d50",
+  "accent": "#8a4b26",
+  "accent2": "#6b3719",
+  "gold": "#b88a4a",
+  "heroem": "#f0cf9c",
+  "serif": "\"Cormorant Garamond\",Georgia,serif",
+  "sans": "\"DM Sans\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono&display=swap"
+ },
+ "topbar": [
+  "20 rue Dedieu · Villeurbanne",
+  "<a href=\"tel:+33612934128\">06 12 93 41 28</a>",
+  "<a href=\"mailto:berberianpatrick@atelier-dedieu.fr\">berberianpatrick@atelier-dedieu.fr</a>"
+ ],
+ "extra_css": "@media(max-width:640px){header .topbar span:nth-child(1),header .topbar span:nth-child(3){display:none}}",
+ "home_label": "Accueil",
+ "nav": [],
+ "phead": "box",
+ "hero": {
+  "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/200000040-003ec01964/patrick%20berberian%20atelier.jpg",
+  "eyebrow": "Atelier d'ébénisterie lyonnais · Villeurbanne",
+  "title": "Restauration, rénovation, <em>création de mobilier</em>",
+  "lead": "L'Atelier Dedieu rénove, restaure ou crée votre mobilier dans la tradition de l'ébénisterie.",
+  "cta1": [
+   "Demander un devis",
+   "contact/#devis"
+  ],
+  "cta2": [
+   "06 12 93 41 28",
+   "tel:+33612934128"
+  ]
+ },
+ "figures": [
+  [
+   "1992",
+   "atelier installé rue Dedieu"
+  ],
+  [
+   "Maître Artisan",
+   "label obtenu"
+  ],
+  [
+   "8",
+   "époques restaurées, du XVe siècle à l'Art déco"
+  ],
+  [
+   "Sur mesure",
+   "création de mobilier"
+  ]
+ ],
+ "parcours_eyebrow": "L'atelier",
+ "parcours_title": "Du meuble ancien <em>au mobilier contemporain</em>",
+ "sections": [
+  {
+   "kind": "story",
+   "id": "bienvenue",
+   "eyebrow": "Bienvenue",
+   "title": "Atelier d'ébénisterie <em class=\"it\">lyonnais</em>",
+   "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/200000039-7974d7bee8/coffret%20533x400.jpg",
+   "alt": "Coffret réalisé par l'Atelier Dedieu",
+   "paras": [
+    "Installé à Villeurbanne depuis 1992, l'Atelier Dedieu rénove, restaure ou crée votre mobilier dans la tradition de l'ébénisterie.",
+    "C'est par ces mots que je souhaite vous inviter sur ce site à découvrir l'amour du meuble ancien et la création de mobilier contemporain.",
+    "Patrick Berberian vous propose de vous accompagner dans votre projet de restauration ou de création de meuble."
+   ]
+  },
+  {
+   "kind": "quote",
+   "id": "citation",
+   "eyebrow": "L'esprit de l'atelier",
+   "text": "La matière et l'art dansent pour une réunion des sens, le bois par sa respiration amène l'homme à la création.",
+   "sub": "Atelier Dedieu"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "restauration",
+   "label": "Restauration",
+   "title": "Restauration",
+   "eyebrow": "Meubles anciens",
+   "lead": "Appliques, commodes, secrétaires, jardinières : du XVe siècle à l'Art déco.",
+   "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000170-5c7125fb7e-public/img_1304973344_971.jpg",
+   "sections": [
+    {
+     "kind": "blocks",
+     "id": "epoques",
+     "eyebrow": "Du XVe siècle à l'Art déco",
+     "title": "Huit époques <em class=\"it\">restaurées</em>",
+     "lead": "Chaque meuble est restauré dans la tradition de l'ébénisterie. Choisissez une époque pour voir le chantier en images.",
+     "items": [
+      {
+       "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000094-89a1d8a51a-public/img_1321026668_682.jpg",
+       "alt": "Appliques en bois sculpté XVème siècle",
+       "kicker": "XVe siècle",
+       "title": "Appliques en bois sculpté XVème siècle",
+       "link": [
+        "Voir les photos",
+        "#xv-siecle"
+       ]
+      },
+      {
+       "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000184-0460f05edc-public/img_1304972639_945.jpg",
+       "alt": "Commode provençale",
+       "kicker": "Louis XV",
+       "title": "Commode provençale",
+       "link": [
+        "Voir les photos",
+        "#louis-xv"
+       ]
+      },
+      {
+       "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000170-5c7125fb7e-public/img_1304973344_971.jpg",
+       "alt": "Commode secrétaire anglaise marqueterie fin XVIIème",
+       "kicker": "XVIIe siècle",
+       "title": "Commode secrétaire anglaise marqueterie fin XVIIème",
+       "link": [
+        "Voir les photos",
+        "#xvii-siecle"
+       ]
+      },
+      {
+       "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000161-6b5fa6d084-public/img_1321026485_853.jpg",
+       "alt": "Commode Louis XVI estampillée de M. Ohneberg",
+       "kicker": "Louis XVI",
+       "title": "Commode Louis XVI estampillée de M. Ohneberg",
+       "link": [
+        "Voir les photos",
+        "#louis-xvi"
+       ]
+      },
+      {
+       "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000154-ab86ead1a7-public/img_1321025367_201.jpg",
+       "alt": "Secrétaire d'époque XVIIIème attribué à Hache",
+       "kicker": "XVIIIe siècle",
+       "title": "Secrétaire d'époque XVIIIème attribué à Hache",
+       "link": [
+        "Voir les photos",
+        "#xviii-siecle"
+       ]
+      },
+      {
+       "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000138-0ad6e0bd92-public/img_1321022642_711.jpg",
+       "alt": "Restauration d'une jardinière d'époque Napoléon III",
+       "kicker": "Napoléon III",
+       "title": "Restauration d'une jardinière d'époque Napoléon III",
+       "link": [
+        "Voir les photos",
+        "#napoleon-iii"
+       ]
+      },
+      {
+       "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000115-6d8736f659-public/img_1321025933_710.jpg",
+       "alt": "Jardinière en marqueterie XIXème",
+       "kicker": "XIXe siècle",
+       "title": "Jardinière en marqueterie XIXème",
+       "link": [
+        "Voir les photos",
+        "#xix-siecle"
+       ]
+      },
+      {
+       "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000107-5fdcb62357-public/img_1321026297_126.jpg",
+       "alt": "Meuble Art Déco gainé de cuir",
+       "kicker": "Art déco",
+       "title": "Meuble Art Déco gainé de cuir",
+       "link": [
+        "Voir les photos",
+        "#art-deco"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "realisations",
+     "eyebrow": "Restauration",
+     "title": "Réalisations",
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000060-873568a1bd-public/Coiffeuse.jpg",
+       "alt": "Coiffeuse",
+       "caption": "Coiffeuse"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000059-0f8e91214b-public/Coffret.jpg",
+       "alt": "Coffret",
+       "caption": "Coffret"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000064-039ce055f6-public/img_1304973344_971.jpg",
+       "alt": "Réalisation de l'Atelier Dedieu"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000061-28c8d29c3a-public/img_1304972112_191.jpg",
+       "alt": "Réalisation de l'Atelier Dedieu"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000062-6d2196f1b6-public/img_1304972639_295_sm.jpg",
+       "alt": "Réalisation de l'Atelier Dedieu"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000063-a6250a71d2-public/img_1304972973_622_sm.jpg",
+       "alt": "Réalisation de l'Atelier Dedieu"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000065-54626554c7-public/img_1321025933_523_sm.jpg",
+       "alt": "Réalisation de l'Atelier Dedieu"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000066-94d63968f1-public/img_1321026305_523.jpg",
+       "alt": "Réalisation de l'Atelier Dedieu"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000068-82bf383b05-public/Secretaire_louis_XVI.jpg",
+       "alt": "Secrétaire Louis XVI",
+       "caption": "Secrétaire Louis XVI"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000067-035e405578-public/Restauration_de_secretaire.jpg",
+       "alt": "Restauration de secrétaire",
+       "caption": "Restauration de secrétaire"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "panneau-fendu",
+     "eyebrow": "Pas à pas",
+     "title": "Restauration d'un panneau fendu <em class=\"it\">en bois de placage</em>",
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000075-3629738079-public/img_1321027671_817.jpg",
+       "alt": "Restauration d'un panneau fendu en bois de placage"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000074-cf116d006d-public/img_1321027676_29.jpg",
+       "alt": "Restauration d'un panneau fendu en bois de placage"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000073-71a6e758aa-public/img_1321027680_883.jpg",
+       "alt": "Restauration d'un panneau fendu en bois de placage"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000072-23cc82557b-public/img_1321027688_294.jpg",
+       "alt": "Restauration d'un panneau fendu en bois de placage"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000071-c5346c8202-public/img_1321027696_289.jpg",
+       "alt": "Restauration d'un panneau fendu en bois de placage"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000070-7bb467ca8c-public/img_1321027701_632.jpg",
+       "alt": "Restauration d'un panneau fendu en bois de placage"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "xv-siecle",
+     "eyebrow": "XVe siècle",
+     "title": "Appliques en bois sculpté XVème siècle",
+     "carousel": true,
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000094-89a1d8a51a-public/img_1321026668_682.jpg",
+       "alt": "Appliques en bois sculpté XVème siècle"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000098-9a49a9b3a0-public/img_1321026684_220.jpg",
+       "alt": "Appliques en bois sculpté XVème siècle"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000095-c83b7caf1b-public/img_1321026672_122.jpg",
+       "alt": "Appliques en bois sculpté XVème siècle"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000099-dda24de9a3-public/img_1321026688_413.jpg",
+       "alt": "Appliques en bois sculpté XVème siècle"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000096-15410173ee-public/img_1321026676_572.jpg",
+       "alt": "Appliques en bois sculpté XVème siècle"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000100-35f97368a7-public/img_1321026692_554.jpg",
+       "alt": "Appliques en bois sculpté XVème siècle"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "louis-xv",
+     "eyebrow": "Louis XV",
+     "title": "Commode provençale",
+     "carousel": true,
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000184-0460f05edc-public/img_1304972639_945.jpg",
+       "alt": "Commode provençale"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000186-b8567ba34b-public/img_1321022888_880.jpg",
+       "alt": "Commode provençale"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000188-595055b43c-public/img_1321022892_569.jpg",
+       "alt": "Commode provençale"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000185-6316e63d72-public/img_1304972640_427.jpg",
+       "alt": "Commode provençale"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000183-abea5ace0d-public/img_1321022894_722.jpg",
+       "alt": "Commode provençale"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000187-0b3060f125-public/img_1321022890_187.jpg",
+       "alt": "Commode provençale"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "xvii-siecle",
+     "eyebrow": "XVIIe siècle",
+     "title": "Commode secrétaire anglaise marqueterie fin XVIIème",
+     "carousel": true,
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000170-5c7125fb7e-public/img_1304973344_971.jpg",
+       "alt": "Commode secrétaire anglaise marqueterie fin XVIIème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000174-b8a31b9302-public/img_1304973350_221.jpg",
+       "alt": "Commode secrétaire anglaise marqueterie fin XVIIème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000167-3d7313f6fa-public/img_1304973441_12.jpg",
+       "alt": "Commode secrétaire anglaise marqueterie fin XVIIème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000168-9c5609e174-public/img_1304973344_483.jpg",
+       "alt": "Commode secrétaire anglaise marqueterie fin XVIIème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000172-1e70320625-public/img_1304973346_592.jpg",
+       "alt": "Commode secrétaire anglaise marqueterie fin XVIIème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000169-f241bf3b2e-public/img_1304973344_516.jpg",
+       "alt": "Commode secrétaire anglaise marqueterie fin XVIIème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000171-bba9dbe138-public/img_1304973346_478.jpg",
+       "alt": "Commode secrétaire anglaise marqueterie fin XVIIème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000173-6a29a6b605-public/img_1304973349_619.jpg",
+       "alt": "Commode secrétaire anglaise marqueterie fin XVIIème"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "louis-xvi",
+     "eyebrow": "Louis XVI",
+     "title": "Commode Louis XVI estampillée de M. Ohneberg",
+     "carousel": false,
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000161-6b5fa6d084-public/img_1321026485_853.jpg",
+       "alt": "Commode Louis XVI estampillée de M. Ohneberg"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000162-bea04c18b5-public/img_1321026477_580.jpg",
+       "alt": "Commode Louis XVI estampillée de M. Ohneberg"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000163-1f70420efa-public/img_1321026481_191.jpg",
+       "alt": "Commode Louis XVI estampillée de M. Ohneberg"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "xviii-siecle",
+     "eyebrow": "XVIIIe siècle",
+     "title": "Secrétaire d'époque XVIIIème attribué à Hache",
+     "carousel": true,
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000154-ab86ead1a7-public/img_1321025367_201.jpg",
+       "alt": "Secrétaire d'époque XVIIIème attribué à Hache"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000149-5d2985daa6-public/img_1321025371_312.jpg",
+       "alt": "Secrétaire d'époque XVIIIème attribué à Hache"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000150-9f4fba207f-public/img_1321025350_616.jpg",
+       "alt": "Secrétaire d'époque XVIIIème attribué à Hache"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000153-697876b81b-public/img_1321025362_264.jpg",
+       "alt": "Secrétaire d'époque XVIIIème attribué à Hache"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000151-df6a0e2b3d-public/img_1321025354_360.jpg",
+       "alt": "Secrétaire d'époque XVIIIème attribué à Hache"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000152-2b8f02cceb-public/img_1321025358_163.jpg",
+       "alt": "Secrétaire d'époque XVIIIème attribué à Hache"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "napoleon-iii",
+     "eyebrow": "Napoléon III",
+     "title": "Restauration d'une jardinière d'époque Napoléon III",
+     "carousel": true,
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000138-0ad6e0bd92-public/img_1321022642_711.jpg",
+       "alt": "Restauration d'une jardinière d'époque Napoléon III"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000133-1839c1abe0-public/img_1321022648_67.jpg",
+       "alt": "Restauration d'une jardinière d'époque Napoléon III"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000140-e720be91f1-public/img_1321022646_996.jpg",
+       "alt": "Restauration d'une jardinière d'époque Napoléon III"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000135-d1153d2328-public/img_1304972447_965.jpg",
+       "alt": "Restauration d'une jardinière d'époque Napoléon III"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000136-374d739b61-public/img_1304972448_371.jpg",
+       "alt": "Restauration d'une jardinière d'époque Napoléon III"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000137-976ad99651-public/img_1304972448_531.jpg",
+       "alt": "Restauration d'une jardinière d'époque Napoléon III"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000139-7508477ddc-public/img_1321022644_889.jpg",
+       "alt": "Restauration d'une jardinière d'époque Napoléon III"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000134-7354a754b1-public/img_1304972447_372.jpg",
+       "alt": "Restauration d'une jardinière d'époque Napoléon III"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "xix-siecle",
+     "eyebrow": "XIXe siècle",
+     "title": "Jardinière en marqueterie XIXème",
+     "carousel": true,
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000115-6d8736f659-public/img_1321025933_710.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000117-0d8a90f90a-public/img_1321025954_811.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000119-c2c3ec529a-public/img_1321025962_800.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000118-685996a54f-public/img_1321025958_123.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000116-b183ab4354-public/img_1321025941_693.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000113-b9738bd5c8-public/img_1321025978_987.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000114-1949e1bfe3-public/img_1321025929_178.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000120-261ef28955-public/img_1321025966_922.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000121-75ba377065-public/img_1321025970_748.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000122-cc5a2ce9be-public/img_1321025974_708.jpg",
+       "alt": "Jardinière en marqueterie XIXème"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "art-deco",
+     "eyebrow": "Art déco",
+     "title": "Meuble Art Déco gainé de cuir",
+     "carousel": false,
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000107-5fdcb62357-public/img_1321026297_126.jpg",
+       "alt": "Meuble Art Déco gainé de cuir"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000108-453e94680d-public/img_1321026301_971.jpg",
+       "alt": "Meuble Art Déco gainé de cuir"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000109-8f19990dd8-public/img_1321026305_523.jpg",
+       "alt": "Meuble Art Déco gainé de cuir"
+      }
+     ]
+    },
+    {
+     "kind": "banner",
+     "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000154-ab86ead1a7-public/img_1321025367_201.jpg",
+     "eyebrow": "Restauration",
+     "title": "Un meuble ancien <em>à restaurer ?</em>",
+     "cta": [
+      "Demander un devis",
+      "contact/#devis"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "creations",
+   "label": "Créations",
+   "title": "Créations",
+   "eyebrow": "Meubles design",
+   "lead": "Du mobilier contemporain créé sur mesure à l'atelier.",
+   "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000030-4bd644cd09-public/profil_trois-quart_table_basse.jpg",
+   "sections": [
+    {
+     "kind": "gallery",
+     "id": "meubles-design",
+     "eyebrow": "Créations",
+     "title": "Meubles <em class=\"it\">design</em>",
+     "lead": "Table basse, buffet, caisson : quelques créations de l'atelier.",
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000030-4bd644cd09-public/profil_trois-quart_table_basse.jpg",
+       "alt": "Table basse, profil trois-quarts",
+       "caption": "Table basse, profil trois-quarts"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000023-c8ddbc9c76-public/buffet_trois_quart.jpg",
+       "alt": "Buffet, vue trois-quarts",
+       "caption": "Buffet, vue trois-quarts"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000024-2d7752f610-public/buffet_vue_top_ouvert.jpg",
+       "alt": "Buffet ouvert, vue de dessus",
+       "caption": "Buffet ouvert, vue de dessus"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000028-9977b9d715-public/face_buffet.jpg",
+       "alt": "Buffet, vue de face",
+       "caption": "Buffet, vue de face"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000022-7b49d7d478-public/buffet_face_avant.jpg",
+       "alt": "Buffet, face avant",
+       "caption": "Buffet, face avant"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000029-eed82f01ed-public/face_table_basse0.jpg",
+       "alt": "Table basse, vue de face",
+       "caption": "Table basse, vue de face"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000027-3f11e42e3b-public/detail_top_table_basse.jpg",
+       "alt": "Table basse, détail du plateau",
+       "caption": "Table basse, détail du plateau"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000031-a0cc1a1c71-public/tiroir_buffet_ouvert.jpg",
+       "alt": "Buffet, tiroir ouvert",
+       "caption": "Buffet, tiroir ouvert"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000032-07ff00875b-public/vue_face_caisson.jpg",
+       "alt": "Caisson, vue de face",
+       "caption": "Caisson, vue de face"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000026-d755ad9089-public/caisson_ferm.jpg",
+       "alt": "Caisson fermé",
+       "caption": "Caisson fermé"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000033-5910059810-public/vue_top_caisson.jpg",
+       "alt": "Caisson, vue de dessus",
+       "caption": "Caisson, vue de dessus"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000034-b729dbb0ed-public/vue_trois_quart_top_table_basse.jpg",
+       "alt": "Table basse, vue trois-quarts de dessus",
+       "caption": "Table basse, vue trois-quarts de dessus"
+      }
+     ]
+    },
+    {
+     "kind": "banner",
+     "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000023-c8ddbc9c76-public/buffet_trois_quart.jpg",
+     "eyebrow": "Sur mesure",
+     "title": "Un meuble <em>à imaginer ?</em>",
+     "cta": [
+      "Parler de votre projet",
+      "contact/#devis"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "presentation",
+   "label": "Présentation",
+   "title": "Patrick Berberian",
+   "eyebrow": "Ébéniste, restaurateur et créateur",
+   "lead": "Installé depuis février 1992 dans son atelier, 20 rue Dedieu à Villeurbanne.",
+   "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/200000041-3a4b83b493/patrick%20berberian.jpg",
+   "sections": [
+    {
+     "kind": "story",
+     "id": "ebeniste",
+     "eyebrow": "Présentation",
+     "title": "Un ébéniste, restaurateur <em class=\"it\">et créateur de mobilier</em>",
+     "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/200000041-3a4b83b493/patrick%20berberian.jpg",
+     "alt": "Patrick Berberian",
+     "paras": [
+      "Patrick Berberian, installé depuis février 1992 dans son atelier 20 rue Dedieu à Villeurbanne, est un ébéniste, restaurateur et créateur de mobilier hors norme.",
+      "Ayant appris le métier dont il a hérité l'amour des meubles anciens, il met en œuvre une imagination débordante et originale pour créer du mobilier sur mesure."
+     ]
+    },
+    {
+     "kind": "story",
+     "id": "transmission",
+     "eyebrow": "Transmission",
+     "title": "Maître <em class=\"it\">Artisan</em>",
+     "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/200000042-7d95f7fee6/Decoupe_au_ciseau.jpg",
+     "alt": "Découpe au ciseau",
+     "paras": [
+      "Le savoir de son métier se transmettant comme en leur temps les maîtres compagnons, Patrick s'emploie à former de nouveaux apprentis en leur transmettant le goût et l'amour d'un travail précis, exigeant et artistique.",
+      "Ce professionnel de l'ébénisterie a ainsi obtenu le <strong>label de Maître Artisan</strong>."
+     ]
+    },
+    {
+     "kind": "story",
+     "id": "atelier",
+     "eyebrow": "L'atelier",
+     "title": "Un petit atelier <em class=\"it\">où il reçoit ses clients</em>",
+     "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/200000040-003ec01964/patrick%20berberian%20atelier.jpg",
+     "alt": "Patrick Berberian dans son atelier",
+     "paras": [
+      "Cet artisan travaille dans un petit atelier situé chez lui où il reçoit tous ses clients avec disponibilité, plaisir et attention.",
+      "Soucieux d'être à l'écoute de toutes demandes : restauration, création de mobiliers, cet orfèvre du bois saura mettre à votre service tout son savoir-faire.",
+      "Il essaie toujours d'apporter un morceau de lui-même dans chacune des réalisations qu'il produit."
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "savoir-faire",
+     "eyebrow": "Savoir-faire",
+     "title": "Gestes <em class=\"it\">d'atelier</em>",
+     "photos": [
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000003-c451bc6dde-public/Plaquage.jpg",
+       "alt": "Plaquage",
+       "caption": "Plaquage"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000005-9410596994-public/patrick%20berberian%20atelier.jpg",
+       "alt": "Patrick Berberian à l'atelier",
+       "caption": "Patrick Berberian à l'atelier"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000007-614816327f-public/Decoupe%20de%20marquetterie.jpg",
+       "alt": "Découpe de marqueterie",
+       "caption": "Découpe de marqueterie"
+      },
+      {
+       "full": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/system_preview_detail_200000008-89afa8cda6-public/Travail%20sur%20ferrure.jpg",
+       "alt": "Travail sur ferrure",
+       "caption": "Travail sur ferrure"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "contact",
+   "label": "Contact",
+   "title": "Contact",
+   "eyebrow": "Questions et devis",
+   "lead": "20 rue Dedieu, 69100 Villeurbanne.",
+   "img": "https://44aea35dce.cbaul-cdnwnd.com/daf3372cdec90b7851a99145d74c3d41/200000039-7974d7bee8/coffret%20533x400.jpg",
+   "sections": [
+    {
+     "kind": "form",
+     "id": "devis",
+     "eyebrow": "Contact",
+     "title": "Une question, <em class=\"it\">un devis</em>",
+     "lead": "Restauration, rénovation ou création de meuble : décrivez votre projet.",
+     "email": "berberianpatrick@atelier-dedieu.fr",
+     "subject": "Demande depuis le site",
+     "submit": "Envoyer",
+     "side": [
+      "Tél. : <a href=\"tel:+33612934128\" style=\"border-bottom:1px solid var(--gold)\">06 12 93 41 28</a>",
+      "E-mail : <a href=\"mailto:berberianpatrick@atelier-dedieu.fr\" style=\"border-bottom:1px solid var(--gold)\">berberianpatrick@atelier-dedieu.fr</a>",
+      "Atelier Dedieu, 20 rue Dedieu, 69100 Villeurbanne"
+     ],
+     "fields": [
+      {
+       "label": "Nom",
+       "required": true
+      },
+      {
+       "label": "Courrier électronique",
+       "type": "email",
+       "required": true
+      },
+      {
+       "label": "Sujet",
+       "full": true
+      },
+      {
+       "label": "Texte",
+       "type": "textarea",
+       "required": true
+      }
+     ]
+    },
+    {
+     "kind": "visit",
+     "id": "plan",
+     "eyebrow": "Plan",
+     "title": "L'atelier, <em class=\"it\">rue Dedieu</em>",
+     "text": "Patrick Berberian reçoit ses clients dans son atelier à Villeurbanne.",
+     "rows": [
+      [
+       "Adresse",
+       "20 rue Dedieu, 69100 Villeurbanne"
+      ],
+      [
+       "Téléphone",
+       "<a href=\"tel:+33612934128\">06 12 93 41 28</a>"
+      ],
+      [
+       "E-mail",
+       "<a href=\"mailto:berberianpatrick@atelier-dedieu.fr\">berberianpatrick@atelier-dedieu.fr</a>"
+      ],
+      [
+       "Facebook",
+       "<a href=\"http://www.facebook.com/AtelierD\" target=\"_blank\" rel=\"noopener\">Atelier Dedieu</a>"
+      ]
+     ],
+     "cta": [
+      "Appeler",
+      "tel:+33612934128"
+     ],
+     "map_q": "20 rue Dedieu, 69100 Villeurbanne"
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Atelier Dedieu, atelier d'ébénisterie à Villeurbanne : restauration, rénovation et création de mobilier dans la tradition de l'ébénisterie.",
+  "contact": [
+   "<a href=\"tel:+33612934128\">06 12 93 41 28</a>",
+   "<a href=\"mailto:berberianpatrick@atelier-dedieu.fr\">berberianpatrick@atelier-dedieu.fr</a>",
+   "20 rue Dedieu, 69100 Villeurbanne"
+  ],
+  "legal": "Atelier Dedieu · Patrick Berberian, ébéniste · Maître Artisan · 20 rue Dedieu, 69100 Villeurbanne.",
+  "social": [
+   [
+    "facebook",
+    "http://www.facebook.com/AtelierD"
+   ]
+  ]
+ }
+}
