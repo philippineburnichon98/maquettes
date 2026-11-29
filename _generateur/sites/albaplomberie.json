@@ -1,0 +1,457 @@
+{
+ "slug": "albaplomberie-a6eb28",
+ "title": "Albaplomberie — Plombier chauffagiste à Caluire-et-Cuire (69300)",
+ "description": "Albaplomberie, Alexandre Blanc et Fabrice Tichadou, plombiers chauffagistes à Caluire-et-Cuire (69300) : plomberie, sanitaires, rénovation de salles de bains, chauffage, climatisation et pompes à chaleur. Assurance décennale, devis gratuit.",
+ "brand": "Albaplomberie",
+ "tagline": "Plomberie · Chauffage · Caluire-et-Cuire",
+ "monogram": "AP",
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f4f7fa",
+  "paper2": "#e3eaf1",
+  "ink": "#13202e",
+  "muted": "#566474",
+  "accent": "#1d6fa5",
+  "accent2": "#155580",
+  "gold": "#e0893a",
+  "heroem": "#8fd0f2",
+  "serif": "\"Fraunces\",Georgia,serif",
+  "sans": "\"Manrope\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Caluire-et-Cuire (69300)",
+  "<a href=\"tel:+33681927100\">Devis gratuit : 06 81 92 71 00</a>",
+  "<a href=\"mailto:albaplomberie@gmail.com\">albaplomberie@gmail.com</a>"
+ ],
+ "extra_css": "@media(max-width:640px){header .topbar span:nth-child(1),header .topbar span:nth-child(3){display:none}}",
+ "home_label": "Accueil",
+ "nav": [],
+ "phead": "box",
+ "hero": {
+  "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000035-8acf78bc9d/IMG_2779.jpg",
+  "eyebrow": "Plombier chauffagiste · Caluire-et-Cuire",
+  "title": "Vous satisfaire est <em>notre priorité</em>",
+  "lead": "Plomberie, sanitaires, rénovation de salles de bains, chauffage, climatisation et pompes à chaleur réversibles, à Caluire-et-Cuire.",
+  "cta1": [
+   "Demander un devis",
+   "contact/#devis"
+  ],
+  "cta2": [
+   "06 81 92 71 00",
+   "tel:+33681927100"
+  ]
+ },
+ "figures": [
+  [
+   "3",
+   "métiers : plomberie, chauffage, climatisation"
+  ],
+  [
+   "Devis gratuit",
+   "assurance décennale"
+  ],
+  [
+   "9",
+   "prestations, du dépannage au détartrage"
+  ],
+  [
+   "2",
+   "artisans : Alexandre Blanc et Fabrice Tichadou"
+  ]
+ ],
+ "parcours_eyebrow": "Le site",
+ "parcours_title": "Tout savoir sur <em>Albaplomberie</em>",
+ "sections": [
+  {
+   "kind": "story",
+   "id": "bienvenue",
+   "eyebrow": "Albaplomberie vous souhaite la bienvenue",
+   "title": "Plomberie, sanitaires <em class=\"it\">et chauffage</em>",
+   "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000019-a338aa52b7/salle-de-bain.jpg",
+   "alt": "Salle de bain réalisée par Albaplomberie",
+   "paras": [
+    "Situé à Caluire et Cuire, notre équipe s'efforcera de répondre à vos exigences.",
+    "Albaplomberie vous propose différents services dans les domaines de la plomberie, des sanitaires ou encore dans l'installation de chauffage.",
+    "Nous conseillons et installons des appareils répondant uniquement à votre demande.",
+    "Nous sommes à votre écoute, espérons que vous saurez apprécier notre professionnalisme."
+   ],
+   "sign": "Alexandre Blanc et Fabrice Tichadou"
+  },
+  {
+   "kind": "gallery",
+   "id": "realisations",
+   "eyebrow": "Nos dernières réalisations",
+   "title": "Salles de bains, cuisines, <em class=\"it\">sanitaires</em>",
+   "lead": "Abattants japonais, WC suspendus, salles de bains complètes, cuisines équipées, préparateur mixte : quelques chantiers d'Albaplomberie.",
+   "photos": [
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000048-bf7ebc075f/IMG_3244%20(1).jpg",
+     "alt": "Produits tendance : abattants japonais toutes options installés sur WC suspendu",
+     "caption": "Produits tendance : abattants japonais toutes options installés sur WC suspendu"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000049-7f06f80027/IMG_3245.jpg",
+     "alt": "Produits tendance : abattants japonais toutes options installés sur WC suspendu",
+     "caption": "Produits tendance : abattants japonais toutes options installés sur WC suspendu"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000047-27944288e3/IMG_3250.jpg",
+     "alt": "Partenariat avec la Banque Rhône-Alpes : WC handicapé",
+     "caption": "Partenariat avec la Banque Rhône-Alpes : WC handicapé"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000046-8650b8748d/IMG_3215.jpg",
+     "alt": "Partenariat avec la Banque Rhône-Alpes : vidoir et chauffe-eau",
+     "caption": "Partenariat avec la Banque Rhône-Alpes : vidoir et chauffe-eau"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000045-8782f887e8/IMG_3201.jpg",
+     "alt": "Salle de bain complète + WC suspendu + chauffe-eau",
+     "caption": "Salle de bain complète + WC suspendu + chauffe-eau"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000044-80ae681a93/IMG_3200.jpg",
+     "alt": "Salle de bain complète + WC suspendu + chauffe-eau",
+     "caption": "Salle de bain complète + WC suspendu + chauffe-eau"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000043-cb694cc630/IMG_3028.jpg",
+     "alt": "Salle de bain toute équipée",
+     "caption": "Salle de bain toute équipée"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000042-eafe6ebf60/IMG_2952.jpg",
+     "alt": "Cuisine moderne toute équipée",
+     "caption": "Cuisine moderne toute équipée"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000036-c8957c98e6/IMG_2820.jpg",
+     "alt": "WC suspendu et douche design",
+     "caption": "WC suspendu et douche design"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000037-5074952699/IMG_2822.jpg",
+     "alt": "WC suspendu et douche design",
+     "caption": "WC suspendu et douche design"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000038-b0761b16e0/IMG_2787.jpg",
+     "alt": "Évier en granit noir",
+     "caption": "Évier en granit noir"
+    },
+    {
+     "full": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000039-8b56f8c547/IMG_2807.jpg",
+     "alt": "Préparateur mixte (contribue à une économie d'électricité)",
+     "caption": "Préparateur mixte (contribue à une économie d'électricité)"
+    }
+   ]
+  },
+  {
+   "kind": "features",
+   "id": "garanties",
+   "eyebrow": "Vos garanties",
+   "title": "Travailler <em class=\"it\">en confiance</em>",
+   "items": [
+    [
+     "Assurance décennale",
+     "Vos travaux de plomberie et de chauffage sont couverts par notre assurance décennale."
+    ],
+    [
+     "Devis gratuit",
+     "Contactez-nous : le devis est gratuit."
+    ],
+    [
+     "À votre demande",
+     "Nous conseillons et installons des appareils répondant uniquement à votre demande."
+    ]
+   ]
+  },
+  {
+   "kind": "banner",
+   "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000019-a338aa52b7/salle-de-bain.jpg",
+   "eyebrow": "Devis gratuit · Assurance décennale",
+   "title": "Un projet, une panne ? <em>Parlons-en</em>",
+   "cta": [
+    "06 81 92 71 00",
+    "tel:+33681927100"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "services",
+   "label": "Services",
+   "title": "Services",
+   "eyebrow": "Plomberie · Chauffage · Climatisation",
+   "lead": "Nous pouvons faire tous les travaux de plomberie et de chauffage, et nous pouvons fournir un artisanat supplémentaire si nécessaire.",
+   "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000020-52563534ca/installation-chauffage-central-renovation.jpg",
+   "sections": [
+    {
+     "kind": "blocks",
+     "id": "services",
+     "eyebrow": "Nos services",
+     "title": "Des solutions techniques <em class=\"it\">à votre mesure</em>",
+     "lead": "Nous vous aiderons avec des solutions techniques, la sélection et l'achat de technologies et d'accessoires.",
+     "items": [
+      {
+       "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000019-a338aa52b7/salle-de-bain.jpg",
+       "alt": "Plomberie",
+       "kicker": "Plomberie",
+       "title": "Un plombier expérimenté",
+       "paras": [
+        "Toutes les interventions de la plomberie sont effectuées par un plombier expérimenté avec plusieurs années d'expérience dans le domaine."
+       ],
+       "link": [
+        "Nos prestations de plomberie",
+        "#plomberie"
+       ]
+      },
+      {
+       "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000020-52563534ca/installation-chauffage-central-renovation.jpg",
+       "alt": "Installation de chauffage central",
+       "kicker": "Chauffage",
+       "title": "Tout type de chaudière",
+       "paras": [
+        "Nous dépannons, conseillons, installons et entretenons tout type de chaudière."
+       ],
+       "link": [
+        "Nos prestations de chauffage",
+        "#chauffage"
+       ]
+      },
+      {
+       "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000039-8b56f8c547/IMG_2807.jpg",
+       "alt": "Préparateur mixte",
+       "kicker": "Climatisation et pompes à chaleur",
+       "title": "Climatisation et PAC réversible",
+       "paras": [
+        "Nous intervenons pour installer différents systèmes de climatisation ainsi que de pompe à chaleur réversible."
+       ],
+       "link": [
+        "Demander un devis",
+        "../contact/#devis"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "id": "plomberie",
+     "eyebrow": "Plomberie",
+     "title": "Nos prestations <em class=\"it\">de plomberie</em>",
+     "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/system_preview_detail_200000045-8782f887e8/IMG_3201.jpg",
+     "alt": "Salle de bain complète + WC suspendu + chauffe-eau",
+     "paras": [
+      "<b>Conseil et dépannage</b>",
+      "<b>Remplacement</b> (robinetterie, sanitaires, chauffe-eau etc.)",
+      "<b>Vente et installations</b> (sanitaire, adoucisseurs, salle de bains etc.)",
+      "<b>Rénovations salle de bains</b>",
+      "Assurance décennale · Devis gratuit"
+     ]
+    },
+    {
+     "kind": "story",
+     "id": "chauffage",
+     "eyebrow": "Chauffage",
+     "title": "Nos prestations <em class=\"it\">de chauffage</em>",
+     "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000020-52563534ca/installation-chauffage-central-renovation.jpg",
+     "alt": "Installation de chauffage central en rénovation",
+     "paras": [
+      "<b>Dépannage</b>",
+      "<b>Installation</b>",
+      "<b>Entretien</b>",
+      "<b>Désembouage</b>",
+      "<b>Détartrage</b>",
+      "Assurance décennale · Devis gratuit"
+     ]
+    },
+    {
+     "kind": "banner",
+     "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000019-a338aa52b7/salle-de-bain.jpg",
+     "eyebrow": "Devis gratuit · Assurance décennale",
+     "title": "Un projet, une panne ? <em>Parlons-en</em>",
+     "cta": [
+      "06 81 92 71 00",
+      "tel:+33681927100"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "news",
+   "label": "Actualités",
+   "title": "Actualités",
+   "eyebrow": "Albaplomberie",
+   "lead": "Les nouvelles d'Albaplomberie.",
+   "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000035-8acf78bc9d/IMG_2779.jpg",
+   "sections": [
+    {
+     "kind": "blog",
+     "id": "actualites",
+     "eyebrow": "Actualités",
+     "title": "Les nouvelles <em class=\"it\">d'Albaplomberie</em>",
+     "lead": "Toute l'actualité de l'entreprise et du secteur.",
+     "step": 6,
+     "posts": [
+      {
+       "title": "Contactez-nous",
+       "cat": "Albaplomberie",
+       "date": "13/10/2015",
+       "desc": "Vous avez des questions sur les services à disposition ? Veuillez nous contacter.",
+       "url": "https://albaplomberie.webnode.fr/news/contactez-nous/"
+      },
+      {
+       "title": "Bienvenue sur notre nouveau site",
+       "cat": "Albaplomberie",
+       "date": "13/10/2015",
+       "desc": "Nous vous invitons à essayer notre site nouvellement lancé.",
+       "url": "https://albaplomberie.webnode.fr/news/bienvenue-sur-notre-nouveau-site/",
+       "page": "bienvenue-sur-notre-nouveau-site"
+      }
+     ],
+     "all": [
+      "Toutes les actualités",
+      "https://albaplomberie.webnode.fr/archive/news/"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "news/bienvenue-sur-notre-nouveau-site",
+   "hidden": true,
+   "title": "Bienvenue sur notre nouveau site",
+   "h1": "Bienvenue sur notre nouveau site",
+   "eyebrow": "Actualités",
+   "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000035-8acf78bc9d/IMG_2779.jpg",
+   "sections": [
+    {
+     "kind": "article",
+     "id": "article",
+     "cat": "Albaplomberie",
+     "date": "13/10/2015",
+     "chapo": "Nous vous invitons à essayer notre site nouvellement lancé.",
+     "body": [
+      {
+       "p": "Désormais, en plus des informations habituelles sur les services proposés, vous trouverez également toute l'actualité du secteur d'activité et plus encore."
+      },
+      {
+       "p": "Notre but est de vous tenir informés des évènements en cours et des nouveaux services à venir."
+      }
+     ],
+     "source": "Article repris du site actuel d'Albaplomberie (actualités).",
+     "back": [
+      "← Toutes les actualités",
+      "../"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "contact",
+   "label": "Contact",
+   "title": "Contact",
+   "eyebrow": "Vous satisfaire est notre priorité",
+   "lead": "Vous avez des questions sur les services à disposition ? Veuillez nous contacter : vos commentaires sont les bienvenus afin de nous permettre de vous servir au mieux.",
+   "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000035-8acf78bc9d/IMG_2779.jpg",
+   "sections": [
+    {
+     "kind": "form",
+     "id": "devis",
+     "eyebrow": "Contactez-nous",
+     "title": "Demander <em class=\"it\">un devis gratuit</em>",
+     "lead": "Plomberie, sanitaires, salle de bains, chauffage, climatisation : décrivez votre projet, Albaplomberie vous recontacte.",
+     "email": "albaplomberie@gmail.com",
+     "subject": "Demande depuis le site",
+     "submit": "Envoyer",
+     "side": [
+      "Tél. : <a href=\"tel:+33681927100\">06 81 92 71 00</a>",
+      "E-mail : <a href=\"mailto:albaplomberie@gmail.com\">albaplomberie@gmail.com</a>",
+      "12 Parc Montchoisy<br>69300 Caluire et Cuire"
+     ],
+     "fields": [
+      {
+       "label": "Nom",
+       "required": true
+      },
+      {
+       "label": "E-mail",
+       "type": "email",
+       "required": true
+      },
+      {
+       "label": "Sujet",
+       "required": true,
+       "full": true
+      },
+      {
+       "label": "Texte",
+       "type": "textarea",
+       "required": true
+      }
+     ]
+    },
+    {
+     "kind": "visit",
+     "id": "contact",
+     "eyebrow": "Nous trouver",
+     "title": "Albaplomberie, <em class=\"it\">Caluire-et-Cuire</em>",
+     "text": "Situé à Caluire et Cuire, notre équipe s'efforcera de répondre à vos exigences.",
+     "img": "https://810450b170.cbaul-cdnwnd.com/cf52e5a771fb4be2e23c72d0de42ce8b/200000017-ecb73edabe/845b153e89fa9693d4d46ae36968c40b101fa4fd.jpg?ph=810450b170",
+     "alt": "Albaplomberie",
+     "rows": [
+      [
+       "Contact",
+       "Alexandre Blanc et Fabrice Tichadou"
+      ],
+      [
+       "Adresse",
+       "12 Parc Montchoisy<br>69300 Caluire et Cuire"
+      ],
+      [
+       "Téléphone",
+       "<a href=\"tel:+33681927100\">06 81 92 71 00</a>"
+      ],
+      [
+       "E-mail",
+       "<a href=\"mailto:albaplomberie@gmail.com\">albaplomberie@gmail.com</a>"
+      ],
+      [
+       "Facebook",
+       "<a href=\"https://www.facebook.com/Albaplomberie\" target=\"_blank\" rel=\"noopener\">facebook.com/Albaplomberie</a>"
+      ],
+      [
+       "Instagram",
+       "albaplomberie"
+      ]
+     ],
+     "cta": [
+      "Appeler le 06 81 92 71 00",
+      "tel:+33681927100"
+     ],
+     "map_q": "12 Parc Montchoisy, 69300 Caluire-et-Cuire"
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Albaplomberie, plombiers chauffagistes à Caluire-et-Cuire (69300) : plomberie, sanitaires, chauffage, climatisation et pompes à chaleur. Vous satisfaire est notre priorité.",
+  "contact": [
+   "<a href=\"tel:+33681927100\">06 81 92 71 00</a>",
+   "<a href=\"mailto:albaplomberie@gmail.com\">albaplomberie@gmail.com</a>",
+   "12 Parc Montchoisy, 69300 Caluire et Cuire"
+  ],
+  "legal": "Albaplomberie · Alexandre Blanc et Fabrice Tichadou · 12 Parc Montchoisy, 69300 Caluire et Cuire · Assurance décennale · Devis gratuit",
+  "social": [
+   [
+    "facebook",
+    "https://www.facebook.com/Albaplomberie"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/albaplomberie/"
+   ]
+  ]
+ }
+}
