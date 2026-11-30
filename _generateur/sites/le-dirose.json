@@ -1,0 +1,574 @@
+{
+ "slug": "le-dirose-70ea6f",
+ "title": "Le Dirose — Restaurant traditionnel à Serrières (71), cuisine du terroir",
+ "description": "Le Dirose, restaurant traditionnel à Serrières (Saône-et-Loire), membre des Tables de pays et des Auberges de villages : spécialités du chef, produits du terroir, grenouilles fraîches, tête de veau, terrasse, plus de 50 vins.",
+ "brand": "Le Dirose",
+ "tagline": "Restaurant traditionnel · Serrières",
+ "monogram": "LD",
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f9f4ec",
+  "paper2": "#efe4d3",
+  "ink": "#2b1d17",
+  "muted": "#6f6057",
+  "accent": "#9a3324",
+  "accent2": "#7a281c",
+  "gold": "#c19a4b",
+  "heroem": "#f2cf9e",
+  "serif": "\"Lora\",Georgia,serif",
+  "sans": "\"Nunito Sans\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@300;400;600;700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Serrières (71) · fermé le lundi",
+  "<a href=\"tel:+33385357149\">Réservations : 03 85 35 71 49</a>"
+ ],
+ "home_label": "Accueil",
+ "nav": [],
+ "hero": {
+  "img": "https://static.wixstatic.com/media/156bd8_b194b9dfa0a275c95ef36a371f91d04c.jpg",
+  "eyebrow": "Restaurant traditionnel · Serrières",
+  "title": "Les spécialités du chef, <em>avec les produits du terroir</em>",
+  "lead": "Restaurant traditionnel situé à Serrières, petite commune de Bourgogne de 300 habitants. Le Dirose fait partie des « Tables de pays » et des « Auberges de villages ».",
+  "cta1": [
+   "Réserver une table",
+   "menu/#reserver"
+  ],
+  "cta2": [
+   "03 85 35 71 49",
+   "tel:+33385357149"
+  ]
+ },
+ "figures": [
+  [
+   "50",
+   "références de vins et plus"
+  ],
+  [
+   "300",
+   "habitants à Serrières"
+  ],
+  [
+   "Mardi",
+   "midi : tête de veau"
+  ],
+  [
+   "Lundi",
+   "jour de fermeture"
+  ]
+ ],
+ "parcours_eyebrow": "Le restaurant",
+ "parcours_title": "Bienvenue <em>au Dirose</em>",
+ "sections": [
+  {
+   "kind": "story",
+   "id": "dirose",
+   "eyebrow": "Le Dirose",
+   "title": "Une table <em class=\"it\">de village</em>",
+   "img": "https://static.wixstatic.com/media/156bd8_8f6da53bc477d65e26a301a0978a5c3b.jpg",
+   "alt": "Le Dirose, Serrières",
+   "paras": [
+    "Restaurant traditionnel situé à Serrières, petite commune de Bourgogne de 300 habitants.",
+    "Le chef vous propose ses différentes spécialités réalisées avec des produits du terroir.",
+    "Le Dirose fait partie des « Tables de pays » et des « Auberges de villages »."
+   ]
+  },
+  {
+   "kind": "menu",
+   "id": "menus",
+   "eyebrow": "Les menus",
+   "title": "Les menus <em class=\"it\">du Dirose</em>",
+   "lead": "Le chef vous propose différentes spécialités qu'il réalise avec les produits du terroir qu'il a choisis lui-même.",
+   "sections": [
+    {
+     "title": "En semaine",
+     "items": [
+      [
+       "Menu pour les ouvriers",
+       "16,50 €"
+      ],
+      [
+       "Menu du jour",
+       "20,00 €",
+       "avec fromage ou dessert"
+      ],
+      [
+       "Menu du jour",
+       "22,00 €",
+       "avec fromage et dessert"
+      ]
+     ]
+    },
+    {
+     "title": "Les menus",
+     "items": [
+      [
+       "Menu",
+       "28,00 €"
+      ],
+      [
+       "Menu",
+       "30,00 €"
+      ],
+      [
+       "Menu",
+       "32,00 €"
+      ],
+      [
+       "Menu",
+       "34,00 €"
+      ],
+      [
+       "Menu",
+       "48,00 €"
+      ]
+     ]
+    },
+    {
+     "title": "Pour les enfants",
+     "items": [
+      [
+       "Menu enfant",
+       "10,00 €"
+      ]
+     ]
+    }
+   ],
+   "note": "Tous les jours en semaine, le chef vous propose un menu du jour. Tous les week-ends et jours fériés, différents menus avec fromage et dessert. Le restaurant est fermé le lundi.",
+   "aside": {
+    "eyebrow": "Les rendez-vous de la semaine",
+    "title": "Les spécialités du chef",
+    "big": "Fait maison",
+    "text": "Des spécialités réalisées avec des produits du terroir.",
+    "items": [
+     [
+      "Mardi midi",
+      "Tête de veau"
+     ],
+     [
+      "Vendredi midi, l'été",
+      "Jambon à la broche"
+     ],
+     [
+      "Vendredi midi, l'hiver",
+      "Choucroute"
+     ],
+     [
+      "Sur réservation",
+      "Grenouilles fraîches"
+     ]
+    ],
+    "cta": [
+     "Réserver : 03 85 35 71 49",
+     "tel:+33385357149"
+    ]
+   }
+  },
+  {
+   "kind": "banner",
+   "img": "https://static.wixstatic.com/media/156bd8_f4e13983c29a451f8f051131ccb9f213~mv2_d_1600_1200_s_2.jpg",
+   "eyebrow": "La terrasse",
+   "title": "Plus de 50 vins <em>de Bourgogne et du Beaujolais</em>",
+   "cta": [
+    "La carte des vins",
+    "carte-des-vins/"
+   ]
+  },
+  {
+   "kind": "resaform",
+   "id": "reserver",
+   "eyebrow": "Réservation",
+   "title": "Réservez <em class=\"it\">votre table</em>",
+   "lead": "Du mardi au dimanche (fermé le lundi). Choisissez votre jour : le restaurant vous confirme la réservation. Grenouilles fraîches sur réservation.",
+   "hours": [
+    "12:00",
+    "12:15",
+    "12:30",
+    "12:45",
+    "13:00"
+   ],
+   "days": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "email": "ledirose@orange.fr",
+   "tel": "+33385357149",
+   "phone": "03 85 35 71 49",
+   "brand": "Le Dirose",
+   "max": 40,
+   "note": "Pour le soir, un groupe ou les grenouilles fraîches, appelez-nous directement."
+  }
+ ],
+ "pages": [
+  {
+   "slug": "restaurant",
+   "label": "Restaurant",
+   "title": "Le restaurant",
+   "eyebrow": "Spécialités du chef",
+   "lead": "Le Dirose propose ses spécialités réalisées par le chef.",
+   "img": "https://static.wixstatic.com/media/156bd8_2b7ea9e5eac4e11f4dea1a4aef78ed62.jpg",
+   "sections": [
+    {
+     "kind": "story",
+     "id": "specialites",
+     "eyebrow": "Les spécialités",
+     "title": "Terrine, foie gras, <em class=\"it\">grenouilles fraîches</em>",
+     "img": "https://static.wixstatic.com/media/156bd8_2b7ea9e5eac4e11f4dea1a4aef78ed62.jpg",
+     "alt": "Le Dirose",
+     "paras": [
+      "Le Dirose propose ses spécialités réalisées par le chef.",
+      "Parmi celles-ci : la terrine de campagne, le foie gras, les grenouilles fraîches, la tête de veau, le jambon à la broche, la choucroute…",
+      "Un menu du jour le midi en semaine, hors jours fériés, et différents menus avec fromage et dessert les week-ends et jours fériés."
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "photos",
+     "eyebrow": "En images",
+     "title": "Le <em class=\"it\">Dirose</em>",
+     "lead": "La salle, la terrasse et la maison.",
+     "photos": [
+      {
+       "full": "https://static.wixstatic.com/media/156bd8_b194b9dfa0a275c95ef36a371f91d04c.jpg",
+       "alt": "Le Dirose",
+       "caption": "Le Dirose"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/156bd8_8f6da53bc477d65e26a301a0978a5c3b.jpg",
+       "alt": "Le Dirose",
+       "caption": "Le Dirose"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/156bd8_2b7ea9e5eac4e11f4dea1a4aef78ed62.jpg",
+       "alt": "Le Dirose",
+       "caption": "Le Dirose"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/156bd8_f4e13983c29a451f8f051131ccb9f213~mv2_d_1600_1200_s_2.jpg",
+       "alt": "Le Dirose",
+       "caption": "La terrasse"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/156bd8_1189c90f94e30c21be59e22543dff61c.jpg",
+       "alt": "Le Dirose",
+       "caption": "Le Dirose"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "menu",
+   "label": "Menu",
+   "title": "Menus",
+   "eyebrow": "Cuisine du terroir",
+   "lead": "Le chef vous propose différentes spécialités qu'il réalise avec les produits du terroir qu'il a choisis lui-même.",
+   "img": "https://static.wixstatic.com/media/156bd8_8f6da53bc477d65e26a301a0978a5c3b.jpg",
+   "sections": [
+    {
+     "kind": "menu",
+     "id": "menus",
+     "eyebrow": "Les menus",
+     "title": "Les menus <em class=\"it\">du Dirose</em>",
+     "lead": "Le chef vous propose différentes spécialités qu'il réalise avec les produits du terroir qu'il a choisis lui-même.",
+     "sections": [
+      {
+       "title": "En semaine",
+       "items": [
+        [
+         "Menu pour les ouvriers",
+         "16,50 €"
+        ],
+        [
+         "Menu du jour",
+         "20,00 €",
+         "avec fromage ou dessert"
+        ],
+        [
+         "Menu du jour",
+         "22,00 €",
+         "avec fromage et dessert"
+        ]
+       ]
+      },
+      {
+       "title": "Les menus",
+       "items": [
+        [
+         "Menu",
+         "28,00 €"
+        ],
+        [
+         "Menu",
+         "30,00 €"
+        ],
+        [
+         "Menu",
+         "32,00 €"
+        ],
+        [
+         "Menu",
+         "34,00 €"
+        ],
+        [
+         "Menu",
+         "48,00 €"
+        ]
+       ]
+      },
+      {
+       "title": "Pour les enfants",
+       "items": [
+        [
+         "Menu enfant",
+         "10,00 €"
+        ]
+       ]
+      }
+     ],
+     "note": "Tous les jours en semaine, le chef vous propose un menu du jour. Tous les week-ends et jours fériés, différents menus avec fromage et dessert. Le restaurant est fermé le lundi.",
+     "aside": {
+      "eyebrow": "Les rendez-vous de la semaine",
+      "title": "Les spécialités du chef",
+      "big": "Fait maison",
+      "text": "Des spécialités réalisées avec des produits du terroir.",
+      "items": [
+       [
+        "Mardi midi",
+        "Tête de veau"
+       ],
+       [
+        "Vendredi midi, l'été",
+        "Jambon à la broche"
+       ],
+       [
+        "Vendredi midi, l'hiver",
+        "Choucroute"
+       ],
+       [
+        "Sur réservation",
+        "Grenouilles fraîches"
+       ]
+      ],
+      "cta": [
+       "Réserver : 03 85 35 71 49",
+       "tel:+33385357149"
+      ]
+     }
+    },
+    {
+     "kind": "resaform",
+     "id": "reserver",
+     "eyebrow": "Réservation",
+     "title": "Réservez <em class=\"it\">votre table</em>",
+     "lead": "Du mardi au dimanche (fermé le lundi). Choisissez votre jour : le restaurant vous confirme la réservation. Grenouilles fraîches sur réservation.",
+     "hours": [
+      "12:00",
+      "12:15",
+      "12:30",
+      "12:45",
+      "13:00"
+     ],
+     "days": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "email": "ledirose@orange.fr",
+     "tel": "+33385357149",
+     "phone": "03 85 35 71 49",
+     "brand": "Le Dirose",
+     "max": 40,
+     "note": "Pour le soir, un groupe ou les grenouilles fraîches, appelez-nous directement."
+    }
+   ]
+  },
+  {
+   "slug": "carte-des-vins",
+   "label": "Carte des vins",
+   "title": "Carte des vins",
+   "eyebrow": "Plus de 50 références",
+   "lead": "Bourgognes blancs et rouges, Beaujolais et rosés.",
+   "img": "https://static.wixstatic.com/media/156bd8_f4e13983c29a451f8f051131ccb9f213~mv2_d_1600_1200_s_2.jpg",
+   "sections": [
+    {
+     "kind": "menu",
+     "id": "vins",
+     "eyebrow": "La carte des vins",
+     "title": "Plus de 50 <em class=\"it\">références différentes</em>",
+     "lead": "La carte des vins se compose :",
+     "sections": [
+      {
+       "title": "Bourgogne blanc",
+       "items": [
+        [
+         "Mâcon-Villages",
+         ""
+        ],
+        [
+         "Mâcon-Uchizy",
+         ""
+        ],
+        [
+         "Saint-Véran",
+         ""
+        ],
+        [
+         "Pouilly-Fuissé",
+         ""
+        ],
+        [
+         "Mâcon-Vergisson…",
+         ""
+        ]
+       ]
+      },
+      {
+       "title": "Bourgogne rouge",
+       "items": [
+        [
+         "Mâcon-Serrières",
+         ""
+        ],
+        [
+         "Mercurey",
+         ""
+        ],
+        [
+         "Savigny…",
+         ""
+        ]
+       ]
+      },
+      {
+       "title": "Beaujolais",
+       "items": [
+        [
+         "Chiroubles",
+         ""
+        ],
+        [
+         "Juliénas",
+         ""
+        ],
+        [
+         "Chénas…",
+         ""
+        ]
+       ]
+      },
+      {
+       "title": "Vins rosés",
+       "items": [
+        [
+         "Côtes-de-Provence…",
+         ""
+        ]
+       ]
+      }
+     ],
+     "note": "La carte propose plus de 50 références différentes. Carte complète et prix au restaurant."
+    },
+    {
+     "kind": "story",
+     "id": "terrasse",
+     "eyebrow": "La terrasse",
+     "title": "Un verre <em class=\"it\">en terrasse</em>",
+     "img": "https://static.wixstatic.com/media/156bd8_f4e13983c29a451f8f051131ccb9f213~mv2_d_1600_1200_s_2.jpg",
+     "alt": "La terrasse du Dirose",
+     "paras": [
+      "Aux beaux jours, profitez de la terrasse du Dirose.",
+      "Réservations : 03 85 35 71 49 · ledirose@orange.fr"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "contact",
+   "label": "Contact",
+   "title": "Contact",
+   "eyebrow": "Serrières (71)",
+   "lead": "Le restaurant est fermé le lundi toute la journée.",
+   "img": "https://static.wixstatic.com/media/156bd8_1189c90f94e30c21be59e22543dff61c.jpg",
+   "sections": [
+    {
+     "kind": "visit",
+     "id": "contact",
+     "eyebrow": "Nous trouver",
+     "title": "Le Dirose, <em class=\"it\">Serrières</em>",
+     "text": "Le restaurant est fermé le lundi toute la journée.",
+     "img": "https://static.wixstatic.com/media/156bd8_1189c90f94e30c21be59e22543dff61c.jpg",
+     "alt": "Le Dirose",
+     "rows": [
+      [
+       "Adresse",
+       "Lieu-dit Vers la Croix<br>71960 Serrières"
+      ],
+      [
+       "Réservations",
+       "<a href=\"tel:+33385357149\">03 85 35 71 49</a>"
+      ],
+      [
+       "E-mail",
+       "<a href=\"mailto:ledirose@orange.fr\">ledirose@orange.fr</a>"
+      ],
+      [
+       "Fermeture",
+       "Le lundi toute la journée"
+      ]
+     ],
+     "cta": [
+      "Réserver par téléphone",
+      "tel:+33385357149"
+     ],
+     "map_q": "Le Dirose, Vers la Croix, 71960 Serrières"
+    },
+    {
+     "kind": "resaform",
+     "id": "reserver",
+     "eyebrow": "Réservation",
+     "title": "Réservez <em class=\"it\">votre table</em>",
+     "lead": "Du mardi au dimanche (fermé le lundi). Choisissez votre jour : le restaurant vous confirme la réservation. Grenouilles fraîches sur réservation.",
+     "hours": [
+      "12:00",
+      "12:15",
+      "12:30",
+      "12:45",
+      "13:00"
+     ],
+     "days": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "email": "ledirose@orange.fr",
+     "tel": "+33385357149",
+     "phone": "03 85 35 71 49",
+     "brand": "Le Dirose",
+     "max": 40,
+     "note": "Pour le soir, un groupe ou les grenouilles fraîches, appelez-nous directement."
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Le Dirose, restaurant traditionnel à Serrières (71) : les spécialités du chef avec les produits du terroir. Tables de pays et Auberges de villages.",
+  "contact": [
+   "<a href=\"tel:+33385357149\">03 85 35 71 49</a>",
+   "<a href=\"mailto:ledirose@orange.fr\">ledirose@orange.fr</a>",
+   "Lieu-dit Vers la Croix, 71960 Serrières"
+  ],
+  "legal": "L'abus d'alcool est dangereux pour la santé, à consommer avec modération."
+ }
+}
