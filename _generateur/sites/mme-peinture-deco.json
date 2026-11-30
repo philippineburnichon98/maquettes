@@ -1,0 +1,412 @@
+{
+ "slug": "mme-peinture-deco-cb9a69",
+ "title": "Mme Peinture & Déco — Peintre en bâtiment indépendante en Nord-Isère (Vézeronce-Curtin)",
+ "description": "Mme Peinture & Déco, peintre en bâtiment indépendante en Nord-Isère (Vézeronce-Curtin, 38510) : peinture, plâtrerie, décoration, en rénovation ou en neuf, intérieur et extérieur.",
+ "brand": "Mme Peinture & Déco",
+ "tagline": "Peintre en bâtiment · Nord-Isère",
+ "monogram": "MP",
+ "logo": {
+  "src": "https://static.wixstatic.com/media/506304_4e596db89e414684a728105a3e2a8d97~mv2.png",
+  "alt": "Mme Peinture & Déco",
+  "height": 62
+ },
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#faf6f2",
+  "paper2": "#f0e7de",
+  "ink": "#2a2321",
+  "muted": "#6f6460",
+  "accent": "#b0503a",
+  "accent2": "#8e3f2d",
+  "gold": "#c99a5b",
+  "heroem": "#f3cdb8",
+  "serif": "\"Fraunces\",Georgia,serif",
+  "sans": "\"DM Sans\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Peintre indépendante · Nord-Isère",
+  "<a href=\"tel:+33662652859\">06 62 65 28 59</a>"
+ ],
+ "home_label": "Accueil",
+ "nav": [],
+ "phead": "box",
+ "hero": {
+  "img": "https://static.wixstatic.com/media/a8e1f3e15ccb41b88df85a10bb90531a.jpg",
+  "eyebrow": "Peintre en bâtiment · Vézeronce-Curtin",
+  "title": "Métamorphoser <em>tous vos espaces</em>",
+  "lead": "Peintre en bâtiment indépendante en Nord-Isère : travaux de neuf ou de rénovation, en intérieur comme en extérieur. Peinture, plâtrerie, décoration.",
+  "cta1": [
+   "Demander un devis",
+   "contact/"
+  ],
+  "cta2": [
+   "06 62 65 28 59",
+   "tel:+33662652859"
+  ]
+ },
+ "figures": [
+  [
+   "2021",
+   "mes débuts"
+  ],
+  [
+   "18",
+   "réalisations en photos"
+  ],
+  [
+   "3",
+   "métiers : peinture, plâtrerie, décoration"
+  ],
+  [
+   "Intérieur",
+   "et extérieur, neuf ou rénovation"
+  ]
+ ],
+ "parcours_eyebrow": "Le site",
+ "parcours_title": "Tout savoir sur <em>Mme Peinture & Déco</em>",
+ "sections": [
+  {
+   "kind": "story",
+   "id": "a-propos",
+   "eyebrow": "À propos",
+   "title": "Le souci <em class=\"it\">du détail</em>",
+   "img": "https://static.wixstatic.com/media/506304_1d5cbfbcffce49e084ab52cc93973a2d~mv2.jpg",
+   "alt": "Mme Peinture & Déco",
+   "paras": [
+    "Artisan peintre passionnée, je serai à l'écoute de vos projets, de vos envies, pour métamorphoser tous vos espaces.",
+    "En tant que peintre indépendante spécialisée dans la rénovation, je m'engage à respecter chacun de vos projets dans le souci du détail.",
+    "Je mets l'accent sur la précision des finitions pour assurer des résultats impeccables."
+   ]
+  },
+  {
+   "kind": "features",
+   "id": "services",
+   "eyebrow": "Mes services",
+   "title": "Rénovation <em class=\"it\">ou neuf</em>",
+   "lead": "Je propose mes services pour vos travaux de rénovation ou de neuf :",
+   "items": [
+    [
+     "Peinture",
+     "Pour rafraîchir votre maison",
+     "https://static.wixstatic.com/media/11062b_0a93240f8b1c4d7696a4150e952f5095~mv2.jpg"
+    ],
+    [
+     "Plâtrerie",
+     "Pour rénover et préparer vos surfaces",
+     "https://static.wixstatic.com/media/11062b_5e53fe42f00243c6930765353fed4baf~mv2.jpg"
+    ],
+    [
+     "Décoration",
+     "Pour habiller et embellir votre intérieur",
+     "https://static.wixstatic.com/media/11062b_754a7da5dad5498286729d3348f2ae53~mv2.jpg"
+    ]
+   ]
+  },
+  {
+   "kind": "gallery",
+   "id": "apercu",
+   "eyebrow": "Mes réalisations",
+   "title": "Avant, <em class=\"it\">après</em>",
+   "lead": "Voici des exemples d'avant/après de mes réalisations depuis mes débuts en 2021.",
+   "photos": [
+    {
+     "full": "https://static.wixstatic.com/media/506304_bf6ff3c55aa648f49f93e4c02fc6c679~mv2.jpg",
+     "alt": "Murs crépis poncés et ratissés",
+     "caption": "Rénovation · Murs crépis poncés et ratissés"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/506304_0d4d3f4f079e4fc8b4af2aef01ec24d4~mv2.jpg",
+     "alt": "Rattrapage à l'enduit sur un mur très abîmé",
+     "caption": "Rénovation · Rattrapage à l'enduit sur un mur très abîmé"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/506304_26d58ca17081472e8ece0d748966b48e~mv2.jpg",
+     "alt": "Ratissage et peinture pour un rendu homogène d'une entrée",
+     "caption": "Rénovation · Ratissage et peinture pour un rendu homogène d'une entrée"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/506304_f84c132d20314e769e6d42d465de3391~mv2.jpg",
+     "alt": "Ponçage et mise en enduit d'un mur crépi",
+     "caption": "Rénovation · Ponçage et mise en enduit d'un mur crépi"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/506304_15664de9502741ddb2ff382ba7cf0662~mv2.jpg",
+     "alt": "Retrait papier peint, impression, application d'enduit, peinture",
+     "caption": "Rénovation · Retrait papier peint, impression, application d'enduit, peinture"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/506304_4f813efd55c345d6a85c8bfcc145b282~mv2.jpg",
+     "alt": "Rattrapage à l'enduit, ponçage, peinture",
+     "caption": "Rénovation · Rattrapage à l'enduit, ponçage, peinture"
+    }
+   ]
+  },
+  {
+   "kind": "banner",
+   "img": "https://static.wixstatic.com/media/506304_9bf98b59982d45ac992bd52f0fc746f2~mv2.jpg",
+   "eyebrow": "Nord-Isère · neuf et rénovation",
+   "title": "Un projet de peinture ? <em>Parlons-en</em>",
+   "cta": [
+    "06 62 65 28 59",
+    "tel:+33662652859"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "a-propos",
+   "label": "À propos",
+   "title": "À propos",
+   "eyebrow": "Mme Peinture & Déco",
+   "lead": "Artisan peintre passionnée, à l'écoute de vos projets et de vos envies.",
+   "img": "https://static.wixstatic.com/media/506304_c90b2d3076e34498a217a36e49722c5d~mv2.jpg",
+   "sections": [
+    {
+     "kind": "story",
+     "id": "artisan",
+     "eyebrow": "À propos",
+     "title": "Une peintre indépendante, <em class=\"it\">spécialisée dans la rénovation</em>",
+     "img": "https://static.wixstatic.com/media/506304_c90b2d3076e34498a217a36e49722c5d~mv2.jpg",
+     "alt": "Mme Peinture & Déco",
+     "paras": [
+      "Artisan peintre passionnée, je serai à l'écoute de vos projets, de vos envies, pour métamorphoser tous vos espaces.",
+      "En tant que peintre indépendante spécialisée dans la rénovation, je m'engage à respecter chacun de vos projets dans le souci du détail.",
+      "Je mets l'accent sur la précision des finitions pour assurer des résultats impeccables."
+     ]
+    },
+    {
+     "kind": "features",
+     "id": "services",
+     "eyebrow": "Mes services",
+     "title": "Rénovation <em class=\"it\">ou neuf</em>",
+     "lead": "Je propose mes services pour vos travaux de rénovation ou de neuf :",
+     "items": [
+      [
+       "Peinture",
+       "Pour rafraîchir votre maison",
+       "https://static.wixstatic.com/media/11062b_0a93240f8b1c4d7696a4150e952f5095~mv2.jpg"
+      ],
+      [
+       "Plâtrerie",
+       "Pour rénover et préparer vos surfaces",
+       "https://static.wixstatic.com/media/11062b_5e53fe42f00243c6930765353fed4baf~mv2.jpg"
+      ],
+      [
+       "Décoration",
+       "Pour habiller et embellir votre intérieur",
+       "https://static.wixstatic.com/media/11062b_754a7da5dad5498286729d3348f2ae53~mv2.jpg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "realisations",
+   "label": "Mes réalisations",
+   "title": "Mes réalisations",
+   "eyebrow": "Avant / après",
+   "lead": "Voici des exemples d'avant/après de mes réalisations depuis mes débuts en 2021.",
+   "img": "https://static.wixstatic.com/media/506304_4d1b3793e2de4137a92411e65ff88877~mv2.jpg",
+   "sections": [
+    {
+     "kind": "gallery",
+     "id": "realisations",
+     "eyebrow": "Rénovation, neuf, rafraîchissement, décoration, extérieur",
+     "title": "18 chantiers <em class=\"it\">en photos</em>",
+     "lead": "Chaque photo montre l'avant et l'après du chantier.",
+     "photos": [
+      {
+       "full": "https://static.wixstatic.com/media/506304_bf6ff3c55aa648f49f93e4c02fc6c679~mv2.jpg",
+       "alt": "Murs crépis poncés et ratissés",
+       "caption": "Rénovation · Murs crépis poncés et ratissés"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_0d4d3f4f079e4fc8b4af2aef01ec24d4~mv2.jpg",
+       "alt": "Rattrapage à l'enduit sur un mur très abîmé",
+       "caption": "Rénovation · Rattrapage à l'enduit sur un mur très abîmé"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_26d58ca17081472e8ece0d748966b48e~mv2.jpg",
+       "alt": "Ratissage et peinture pour un rendu homogène d'une entrée",
+       "caption": "Rénovation · Ratissage et peinture pour un rendu homogène d'une entrée"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_f84c132d20314e769e6d42d465de3391~mv2.jpg",
+       "alt": "Ponçage et mise en enduit d'un mur crépi",
+       "caption": "Rénovation · Ponçage et mise en enduit d'un mur crépi"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_15664de9502741ddb2ff382ba7cf0662~mv2.jpg",
+       "alt": "Retrait papier peint, impression, application d'enduit, peinture",
+       "caption": "Rénovation · Retrait papier peint, impression, application d'enduit, peinture"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_4f813efd55c345d6a85c8bfcc145b282~mv2.jpg",
+       "alt": "Rattrapage à l'enduit, ponçage, peinture",
+       "caption": "Rénovation · Rattrapage à l'enduit, ponçage, peinture"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_6cb899085fdd4f3eb93f22cc1e1fcfb1~mv2.jpg",
+       "alt": "Ponçage et peinture complète d'une maison",
+       "caption": "Neuf · Ponçage et peinture complète d'une maison"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_c7123fbf255a41a49cd76d1070158df7~mv2.jpg",
+       "alt": "Création d'un fond de WC suspendu en placo",
+       "caption": "Neuf · Création d'un fond de WC suspendu en placo"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_1625b0fcbc4846e09697040ce2d6ed72~mv2.jpg",
+       "alt": "Décoration d'un couloir et ses portes",
+       "caption": "Neuf · Décoration d'un couloir et ses portes"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_f228c6c4e9d14646b6e3b53d871b4959~mv2.jpg",
+       "alt": "Pose de bandes à joints",
+       "caption": "Neuf · Pose de bandes à joints"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_4d41903b4ef84fb3b992c7356f348b11~mv2.jpg",
+       "alt": "Ponçage, peinture et rechampi sans scotch",
+       "caption": "Neuf · Ponçage, peinture et rechampi sans scotch"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_a5d4b4a1ed1a491386e5ed5edd5458ab~mv2.jpg",
+       "alt": "Masticage de quelques défauts et peinture",
+       "caption": "Rafraîchissement · Masticage de quelques défauts et peinture"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_458e3c72854e45188207e5bf46608c23~mv2.jpg",
+       "alt": "Masticage de quelques défauts aux murs, ratissage du plafond et peinture",
+       "caption": "Rafraîchissement · Masticage de quelques défauts aux murs, ratissage du plafond et peinture"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_4d1b3793e2de4137a92411e65ff88877~mv2.jpg",
+       "alt": "Mur imitation stucco (carénia)",
+       "caption": "Décoration · Mur imitation stucco (carénia)"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_22f84fd536ad43a9a5ff09cff443efae~mv2.jpg",
+       "alt": "Rafraîchissement d'un salon avec du papier peint",
+       "caption": "Décoration · Rafraîchissement d'un salon avec du papier peint"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_3a09a8a54146439584e43e04831cbf1a~mv2.jpg",
+       "alt": "Création d'un soubassement en peinture",
+       "caption": "Décoration · Création d'un soubassement en peinture"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_eaeb758bb33c4a85ae18c4580164bef8~mv2.jpg",
+       "alt": "Peinture d'un crépi et de bandeaux de toit",
+       "caption": "Extérieur · Peinture d'un crépi et de bandeaux de toit"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/506304_223a693222004b2aaa13eba709a5c56c~mv2.jpg",
+       "alt": "Ponçage et peinture de barrières",
+       "caption": "Extérieur · Ponçage et peinture de barrières"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "contact",
+   "label": "Contact",
+   "title": "Contact",
+   "eyebrow": "Nord-Isère",
+   "lead": "Un projet de peinture, de plâtrerie ou de décoration ? Écrivez-moi ou appelez-moi.",
+   "img": "https://static.wixstatic.com/media/506304_9bf98b59982d45ac992bd52f0fc746f2~mv2.jpg",
+   "sections": [
+    {
+     "kind": "form",
+     "id": "devis",
+     "eyebrow": "Contact",
+     "title": "Parlons de <em class=\"it\">votre projet</em>",
+     "lead": "Décrivez vos travaux (pièces, surfaces, intérieur ou extérieur) : je vous recontacte pour en discuter et établir un devis.",
+     "email": "mme.peinture.deco@gmail.com",
+     "subject": "Demande depuis le site Mme Peinture & Déco",
+     "submit": "Envoyer",
+     "side": [
+      "Tél. : <a href=\"tel:+33662652859\">06 62 65 28 59</a>",
+      "E-mail : <a href=\"mailto:mme.peinture.deco@gmail.com\">mme.peinture.deco@gmail.com</a>",
+      "38510 Vézeronce-Curtin, Nord-Isère"
+     ],
+     "fields": [
+      {
+       "label": "Nom",
+       "required": true
+      },
+      {
+       "label": "Téléphone",
+       "type": "tel",
+       "required": true
+      },
+      {
+       "label": "E-mail",
+       "type": "email"
+      },
+      {
+       "label": "Commune des travaux"
+      },
+      {
+       "label": "Votre projet",
+       "type": "textarea",
+       "required": true
+      }
+     ]
+    },
+    {
+     "kind": "visit",
+     "id": "contact",
+     "eyebrow": "Contact",
+     "title": "Mme Peinture & Déco, <em class=\"it\">Vézeronce-Curtin</em>",
+     "text": "Peintre en bâtiment indépendante en Nord-Isère.",
+     "rows": [
+      [
+       "Adresse",
+       "38510 Vézeronce-Curtin, Nord-Isère"
+      ],
+      [
+       "Téléphone",
+       "<a href=\"tel:+33662652859\">06 62 65 28 59</a>"
+      ],
+      [
+       "E-mail",
+       "<a href=\"mailto:mme.peinture.deco@gmail.com\">mme.peinture.deco@gmail.com</a>"
+      ],
+      [
+       "Réseaux",
+       "<a href=\"https://instagram.com/mme.peinture.deco\" target=\"_blank\" rel=\"noopener\">Instagram</a> · <a href=\"https://www.facebook.com/profile.php?id=61552715949421\" target=\"_blank\" rel=\"noopener\">Facebook</a>"
+      ]
+     ],
+     "cta": [
+      "M'appeler",
+      "tel:+33662652859"
+     ],
+     "map_q": "Vézeronce-Curtin 38510"
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Mme Peinture & Déco, peintre en bâtiment indépendante en Nord-Isère : peinture, plâtrerie et décoration, en neuf ou en rénovation, intérieur et extérieur.",
+  "contact": [
+   "<a href=\"tel:+33662652859\">06 62 65 28 59</a>",
+   "<a href=\"mailto:mme.peinture.deco@gmail.com\">mme.peinture.deco@gmail.com</a>",
+   "38510 Vézeronce-Curtin, Nord-Isère"
+  ],
+  "legal": "Mme Peinture & Déco · peintre en bâtiment · 38510 Vézeronce-Curtin",
+  "social": [
+   [
+    "instagram",
+    "https://instagram.com/mme.peinture.deco"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/profile.php?id=61552715949421"
+   ]
+  ]
+ }
+}
