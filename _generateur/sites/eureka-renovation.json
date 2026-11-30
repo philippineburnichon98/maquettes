@@ -1,0 +1,376 @@
+{
+ "slug": "eureka-renovation-2db5dd",
+ "title": "Eureka Rénovation — Peinture, décoration et rénovation du bâtiment, Marseille et Côte Bleue",
+ "description": "Eureka Rénovation, entreprise familiale depuis 2006 (Dominique, Arthur et Antoine Monnet) : peinture, ravalement de façades, placo, isolation, revêtements de sols, béton ciré, stucco, enduits à la chaux, à Marseille et sur la Côte Bleue.",
+ "brand": "Eureka Rénovation",
+ "tagline": "Peinture · Décoration · Rénovation",
+ "monogram": "ER",
+ "logo": {
+  "src": "https://static.wixstatic.com/media/370e2c_a1f643f3bc9a409d89096b29ba3ff511~mv2.png",
+  "alt": "Eureka Rénovation",
+  "height": 46
+ },
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f7f5f0",
+  "paper2": "#ebe6db",
+  "ink": "#1d2424",
+  "muted": "#5f6866",
+  "accent": "#2b7a78",
+  "accent2": "#205e5c",
+  "gold": "#d49a4a",
+  "heroem": "#bfe3df",
+  "serif": "\"Playfair Display\",Georgia,serif",
+  "sans": "\"Outfit\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Outfit:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Marseille · Côte Bleue · depuis 2006",
+  "<a href=\"tel:+33684018897\">06 84 01 88 97</a>"
+ ],
+ "home_label": "Accueil",
+ "nav": [],
+ "nav_extra": [
+  [
+   "histoire",
+   "Histoire"
+  ]
+ ],
+ "phead": "box",
+ "hero": {
+  "img": "https://static.wixstatic.com/media/370e2c_86aa830ddfad4dac81215e1de4c4d332~mv2.jpg",
+  "eyebrow": "Artisans du bâtiment · Marseille et Côte Bleue",
+  "title": "Rénovation, peinture <em>et décoration du bâtiment</em>",
+  "lead": "Une famille d'entrepreneurs du bâtiment depuis 2006 : peinture, ravalement de façades, placo, isolation, revêtements de sols et décoration, à Marseille, Ensuès-la-Redonne, Carry-le-Rouet et Sausset-les-Pins.",
+  "cta1": [
+   "Demander un devis",
+   "#devis"
+  ],
+  "cta2": [
+   "06 84 01 88 97",
+   "tel:+33684018897"
+  ]
+ },
+ "figures": [
+  [
+   "2006",
+   "création de l'entreprise familiale"
+  ],
+  [
+   "3",
+   "artisans : Dominique, Arthur et Antoine"
+  ],
+  [
+   "4",
+   "métiers : rénovation, décoration, peinture, conseil"
+  ],
+  [
+   "Côte Bleue",
+   "Marseille, Ensuès, Carry, Sausset"
+  ]
+ ],
+ "parcours_eyebrow": "Le site",
+ "parcours_title": "Découvrir <em>Eureka Rénovation</em>",
+ "sections": [
+  {
+   "kind": "blocks",
+   "id": "services",
+   "eyebrow": "Prestations",
+   "title": "Quatre savoir-faire <em class=\"it\">pour votre intérieur et vos façades</em>",
+   "lead": "Devis et conseils pour vos maisons, appartements et locaux professionnels.",
+   "items": [
+    {
+     "img": "https://static.wixstatic.com/media/1e47b2_cd5df08585b64f40a575e620ed3bf997.jpg",
+     "alt": "Rénovation",
+     "kicker": "Rénovation",
+     "title": "Rénovation",
+     "paras": [
+      "Plafond / Mur / Sol",
+      "Placo",
+      "Isolation",
+      "Revêtement de sol (parquets, stratifié, PVC)"
+     ]
+    },
+    {
+     "img": "https://static.wixstatic.com/media/370e2c_0292ee7bf4d04c1885a2dd8c77ca401f~mv2.jpg",
+     "alt": "Décoration",
+     "kicker": "Décoration",
+     "title": "Décoration",
+     "paras": [
+      "Béton ciré",
+      "Stucco / Tadelakt",
+      "Douche à l'italienne",
+      "Mosaïque / Faïence",
+      "Enduit et badigeon de chaux",
+      "Enduit métallisé"
+     ]
+    },
+    {
+     "img": "https://static.wixstatic.com/media/370e2c_2d06e6d1bf7f4eb5b047c2525b62f2ee~mv2.jpg",
+     "alt": "Peinture",
+     "kicker": "Peinture",
+     "title": "Peinture",
+     "paras": [
+      "Intérieur / Extérieur",
+      "Tous supports",
+      "Ravalement de façade"
+     ]
+    },
+    {
+     "img": "https://static.wixstatic.com/media/370e2c_3cf3ee37c4344df9b7b2499aca31158f~mv2.jpg",
+     "alt": "Consulting",
+     "kicker": "Consulting",
+     "title": "Conseil et coordination",
+     "paras": [
+      "Conseils : harmonie des couleurs, des matières.",
+      "Coordination de travaux."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "gallery",
+   "id": "realisations-accueil",
+   "eyebrow": "Réalisations",
+   "title": "Nos derniers <em class=\"it\">chantiers</em>",
+   "lead": "Maisons, appartements et locaux professionnels rénovés par Eureka Rénovation.",
+   "photos": [
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_0f4fabdda748442494d1b2159c89b0bd~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_89b5ba9d15fd40eeb7efbebae06359e0~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_bf17c72572f34d3e88fc14f695dbc009~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_3cf3ee37c4344df9b7b2499aca31158f~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_3ff533892fed44dc95c2a9712645c66b~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_4397cea45db14465bd378e1bdcb0634b~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_139dbad4c3f4430d925d1deff8181f69~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_c5d791652f174cebba523fc94e5c3649~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_b1279d88d3cf4107976857ba5be72c78~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_c44b813619ef44139a56a340bc555f31~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/370e2c_6a7c2b93dd8346e1871d16ddba2472c8~mv2.jpg",
+     "alt": "Réalisation Eureka Rénovation",
+     "caption": "Réalisation Eureka Rénovation"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "id": "histoire",
+   "eyebrow": "Qui sommes-nous ?",
+   "title": "Une famille d'entrepreneurs <em class=\"it\">du bâtiment depuis 2006</em>",
+   "img": "https://static.wixstatic.com/media/370e2c_6e2dc960095e467db1315e428794e7fb~mv2.jpg",
+   "alt": "Eureka Rénovation",
+   "paras": [
+    "Nous sommes une famille d'entrepreneurs du bâtiment et réalisons des travaux de rénovation et de décoration depuis 2006.",
+    "Nos spécialités : peinture, ravalement de façades, placo, isolation et revêtements de sols, décoration. Nous proposons aussi le conseil déco et la coordination de travaux.",
+    "Nous travaillons pour les particuliers, les professionnels (rénovation d'un institut de beauté, d'une école…), les architectes décorateurs et les syndics, dès la conception du projet ou seulement pour sa réalisation.",
+    "<b>Nos valeurs</b> : le professionnalisme (un travail de qualité, des délais respectés, une finition soignée), la communication et l'échange d'idées, le juste prix, le choix des matériaux et la confiance."
+   ]
+  },
+  {
+   "kind": "team",
+   "id": "equipe",
+   "eyebrow": "L'équipe",
+   "title": "Dominique, Arthur <em class=\"it\">et Antoine</em>",
+   "lead": "Un père et ses deux fils, réunis dans l'entreprise familiale.",
+   "people": [
+    {
+     "name": "Dominique",
+     "role": "25 ans dans une entreprise internationale de peinture ; crée EUREKA en 2006 avec ses deux fils",
+     "img": "https://static.wixstatic.com/media/370e2c_82a27f5fa8434e5cac29914e6018ecac~mv2.jpg"
+    },
+    {
+     "name": "Arthur",
+     "role": "Associé depuis 15 ans, coordination de chantiers ; chef de chantier sur la Tour La Marseillaise",
+     "img": "https://static.wixstatic.com/media/370e2c_4311e84bb3dd4a53b718f92f4746b687~mv2.jpg"
+    },
+    {
+     "name": "Antoine",
+     "role": "Conseil en harmonie des couleurs et des matières ; CAP peinture, carreleur mosaïste, maçonnerie, BP peintre décorateur",
+     "img": "https://static.wixstatic.com/media/370e2c_a69782c03d63440a940c7c53fc18b677~mv2.jpg"
+    }
+   ]
+  },
+  {
+   "kind": "form",
+   "id": "devis",
+   "eyebrow": "Nous contacter",
+   "title": "Votre projet, <em class=\"it\">nos conseils</em>",
+   "lead": "Rénovation, peinture, décoration, ravalement : décrivez votre projet, Eureka Rénovation vous recontacte pour un devis.",
+   "email": "eureka8790@gmail.com",
+   "subject": "Demande depuis le site Eureka Rénovation",
+   "submit": "Envoyer",
+   "side": [
+    "Tél. : <a href=\"tel:+33684018897\">06 84 01 88 97</a>",
+    "E-mail : <a href=\"mailto:eureka8790@gmail.com\">eureka8790@gmail.com</a>",
+    "Marseille et la Côte Bleue"
+   ],
+   "fields": [
+    {
+     "label": "Nom",
+     "required": true
+    },
+    {
+     "label": "E-mail",
+     "type": "email",
+     "required": true
+    },
+    {
+     "label": "Téléphone",
+     "type": "tel"
+    },
+    {
+     "label": "Objet"
+    },
+    {
+     "label": "Message",
+     "type": "textarea",
+     "required": true
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "realisations",
+   "label": "Réalisations",
+   "title": "Nos réalisations",
+   "eyebrow": "Rénovations · Peintures · Décorations",
+   "lead": "Travaux de rénovation de maisons, d'appartements et de locaux professionnels : peintures, façades, pose de sol, béton ciré, stucco, enduit métallisé, enduit à la chaux.",
+   "img": "https://static.wixstatic.com/media/370e2c_44696135a1444ef3810520c79cc46fe1~mv2.jpg",
+   "sections": [
+    {
+     "kind": "gallery",
+     "id": "renovations",
+     "eyebrow": "Galerie",
+     "title": "Rénovations",
+     "lead": "Maisons, appartements et locaux professionnels.",
+     "photos": [
+      {
+       "full": "https://static.wixstatic.com/media/370e2c_3cf3ee37c4344df9b7b2499aca31158f~mv2.jpg",
+       "alt": "Rénovation",
+       "caption": "Rénovation"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/efb777_40d3e89c9ad54e3f9654c94686b4626d~mv2.jpg",
+       "alt": "Rénovation",
+       "caption": "Rénovation"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/efb777_9ca45c6abe784cb9a02dc492274a105a~mv2.jpg",
+       "alt": "Rénovation",
+       "caption": "Rénovation"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "peintures",
+     "eyebrow": "Galerie",
+     "title": "Peintures",
+     "lead": "Intérieur, extérieur, façades.",
+     "photos": [
+      {
+       "full": "https://static.wixstatic.com/media/370e2c_2d06e6d1bf7f4eb5b047c2525b62f2ee~mv2.jpg",
+       "alt": "Peinture",
+       "caption": "Peinture"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/370e2c_b1279d88d3cf4107976857ba5be72c78~mv2.jpg",
+       "alt": "Peinture",
+       "caption": "Peinture"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/efb777_640988247f0f4345b58ec9dc2836d859~mv2.jpg",
+       "alt": "Peinture",
+       "caption": "Peinture"
+      }
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "decorations",
+     "eyebrow": "Galerie",
+     "title": "Décorations",
+     "lead": "Béton ciré, stucco, enduits métallisés et à la chaux.",
+     "photos": [
+      {
+       "full": "https://static.wixstatic.com/media/370e2c_0292ee7bf4d04c1885a2dd8c77ca401f~mv2.jpg",
+       "alt": "Décoration",
+       "caption": "Décoration"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/370e2c_a423e36398fc4dc1bc25b14723facced~mv2.jpg",
+       "alt": "Décoration",
+       "caption": "Décoration"
+      },
+      {
+       "full": "https://static.wixstatic.com/media/370e2c_107a91beb9444a068daa9c7d89037a63~mv2.jpg",
+       "alt": "Décoration",
+       "caption": "Décoration"
+      }
+     ]
+    },
+    {
+     "kind": "banner",
+     "img": "https://static.wixstatic.com/media/370e2c_dd37e737840040d4828aeb49b0681b79~mv2.png",
+     "eyebrow": "Marseille 7e · L'Estaque · Carry-le-Rouet",
+     "title": "Un projet de rénovation ? <em>Parlons-en</em>",
+     "cta": [
+      "06 84 01 88 97",
+      "tel:+33684018897"
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Eureka Rénovation, entreprise familiale depuis 2006 : peinture, ravalement, placo, isolation, revêtements de sols et décoration à Marseille et sur la Côte Bleue.",
+  "contact": [
+   "<a href=\"tel:+33684018897\">06 84 01 88 97</a>",
+   "<a href=\"mailto:eureka8790@gmail.com\">eureka8790@gmail.com</a>",
+   "Marseille, Ensuès-la-Redonne, Carry-le-Rouet, Sausset-les-Pins"
+  ],
+  "legal": "Eureka Rénovation · Antoine Monnet · peinture et décoration du bâtiment"
+ }
+}
