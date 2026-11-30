@@ -1,0 +1,246 @@
+{
+ "slug": "caveau-saint-nizier-6638b0",
+ "title": "Caveau de Saint-Nizier — Yvan Dufour, vigneron à Quincié-en-Beaujolais",
+ "description": "Caveau de Saint-Nizier, Yvan Dufour, vigneron à Quincié-en-Beaujolais (69) : Vieilles vignes, La Perle Blanche et Cuvée Joaquim en vente au caveau ou expédiées, et La Bohème, gîte de charme.",
+ "brand": "Caveau de Saint-Nizier",
+ "tagline": "Vigneron à Quincié-en-Beaujolais",
+ "monogram": "SN",
+ "agegate": true,
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f8f3ec",
+  "paper2": "#eee3d4",
+  "ink": "#261a1b",
+  "muted": "#6d5f5b",
+  "accent": "#7a1f2b",
+  "accent2": "#5d1721",
+  "gold": "#b38b4d",
+  "heroem": "#efc9a8",
+  "serif": "\"Cormorant Garamond\",Georgia,serif",
+  "sans": "\"Karla\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Quincié-en-Beaujolais · vente au caveau",
+  "<a href=\"tel:+33768410837\">07 68 41 08 37</a>"
+ ],
+ "home_label": "Accueil",
+ "nav": [],
+ "hero": {
+  "img": "https://image.over-blog.com/Qka5QtPc_zrncv9lBUGdHhb6Y-w=/filters:no_upscale()/image%2F1213551%2F20201229%2Fob_74c177_chard.jpg",
+  "eyebrow": "Vigneron · Quincié-en-Beaujolais",
+  "title": "Caveau <em>de Saint-Nizier</em>",
+  "lead": "Yvan Dufour, vigneron à Quincié-en-Beaujolais : ses vins en vente au caveau ou expédiés par cartons de 6, et La Bohème, son gîte de charme.",
+  "cta1": [
+   "Voir les tarifs",
+   "tarifs/"
+  ],
+  "cta2": [
+   "07 68 41 08 37",
+   "tel:+33768410837"
+  ]
+ },
+ "figures": [
+  [
+   "3",
+   "cuvées du millésime 2021"
+  ],
+  [
+   "Dès 9 €",
+   "la bouteille, départ caveau"
+  ],
+  [
+   "18",
+   "bouteilles : franco de port"
+  ],
+  [
+   "6",
+   "bouteilles par carton, panachage possible"
+  ]
+ ],
+ "parcours_eyebrow": "Le caveau",
+ "parcours_title": "Vins <em>et gîte</em>",
+ "sections": [
+  {
+   "kind": "story",
+   "id": "caveau",
+   "eyebrow": "Bienvenue",
+   "title": "Un vigneron <em class=\"it\">en Beaujolais</em>",
+   "img": "https://image.over-blog.com/18Risx9eX9xaDyqBuPMp71Qrkd0=/filters:no_upscale()/image%2F1213551%2F20201229%2Fob_77a66a_vv.JPG",
+   "alt": "Caveau de Saint-Nizier",
+   "paras": [
+    "Yvan Dufour vous accueille au Caveau de Saint-Nizier, 175 route de St Nizier, à Quincié-en-Beaujolais.",
+    "Ses vins sont en vente directe au caveau, ou expédiés en carton de 6 bouteilles, panachage possible. Franco de port à partir de 18 bouteilles.",
+    "Et pour prolonger la visite : La Bohème, un gîte de charme pour séjourner au cœur du vignoble."
+   ],
+   "sign": "Yvan Dufour, vigneron"
+  },
+  {
+   "kind": "banner",
+   "img": "https://a0.muscache.com/im/pictures/bb7a1fb5-7807-4e7e-847e-d49a8d9af1d2.jpg?aki_policy=large",
+   "eyebrow": "La Bohème, gîte de charme",
+   "title": "Séjourner <em>au domaine</em>",
+   "cta": [
+    "Découvrir le gîte",
+    "gite/"
+   ]
+  },
+  {
+   "kind": "visit",
+   "id": "contact",
+   "eyebrow": "Contact",
+   "title": "Yvan Dufour, <em class=\"it\">vigneron</em>",
+   "text": "Caveau de Saint-Nizier, à Quincié-en-Beaujolais.",
+   "rows": [
+    [
+     "Adresse",
+     "175 route de St Nizier<br>69430 Quincié-en-Beaujolais"
+    ],
+    [
+     "Téléphone",
+     "<a href=\"tel:+33768410837\">07 68 41 08 37</a>"
+    ],
+    [
+     "E-mail",
+     "<a href=\"mailto:caveaudestnizier@free.fr\">caveaudestnizier@free.fr</a>"
+    ]
+   ],
+   "cta": [
+    "Appeler le caveau",
+    "tel:+33768410837"
+   ],
+   "map_q": "175 route de St Nizier, 69430 Quincié-en-Beaujolais"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "tarifs",
+   "label": "Nos vins",
+   "title": "Nos vins et tarifs",
+   "eyebrow": "Tarifs TTC (départ caveau)",
+   "lead": "Vieilles vignes, La Perle Blanche et Cuvée Joaquim, millésime 2021.",
+   "img": "https://image.over-blog.com/xg0xZplvjB2O1pxTJguNfQiYGuo=/filters:no_upscale()/image%2F1213551%2F20201229%2Fob_d60c76_chard.jpg",
+   "sections": [
+    {
+     "kind": "cards",
+     "id": "vins",
+     "eyebrow": "Tarifs TTC (départ caveau)",
+     "title": "Nos vins, <em class=\"it\">en direct du vigneron</em>",
+     "lead": "Trois cuvées du millésime 2021, à retirer au caveau ou à recevoir chez vous.",
+     "items": [
+      {
+       "color": "#7a1f2b",
+       "img": "https://image.over-blog.com/18Risx9eX9xaDyqBuPMp71Qrkd0=/filters:no_upscale()/image%2F1213551%2F20201229%2Fob_77a66a_vv.JPG",
+       "name": "Vieilles vignes",
+       "tag": "Millésime 2021",
+       "desc": "Cuvée Vieilles vignes du Caveau de Saint-Nizier.",
+       "price": "9,00 €"
+      },
+      {
+       "color": "#d8c27a",
+       "img": "https://image.over-blog.com/xg0xZplvjB2O1pxTJguNfQiYGuo=/filters:no_upscale()/image%2F1213551%2F20201229%2Fob_d60c76_chard.jpg",
+       "name": "La Perle Blanche",
+       "tag": "Millésime 2021",
+       "desc": "Cuvée La Perle Blanche du Caveau de Saint-Nizier.",
+       "price": "10,00 €"
+      },
+      {
+       "color": "#5e1822",
+       "name": "Cuvée Joaquim",
+       "tag": "Millésime 2021",
+       "desc": "Cuvée Joaquim du Caveau de Saint-Nizier.",
+       "price": "11,00 €"
+      }
+     ],
+     "note": "Tarifs TTC départ caveau. Expédition en carton de 6 bouteilles (panachage possible). Règlement par chèque pour valider la commande. Franco de port à partir de 18 bouteilles commandées."
+    },
+    {
+     "kind": "blocks",
+     "id": "commander",
+     "eyebrow": "Commander",
+     "title": "Comment <em class=\"it\">commander</em>",
+     "lead": "Par téléphone ou par e-mail, puis règlement par chèque.",
+     "items": [
+      {
+       "kicker": "Expédition",
+       "title": "Carton de 6",
+       "paras": [
+        "Expédition en carton de 6 bouteilles, panachage possible."
+       ]
+      },
+      {
+       "kicker": "Règlement",
+       "title": "Par chèque",
+       "paras": [
+        "Règlement par chèque pour valider la commande."
+       ]
+      },
+      {
+       "kicker": "Port",
+       "title": "Franco dès 18 bouteilles",
+       "paras": [
+        "Franco de port à partir de 18 bouteilles commandées."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gite",
+   "label": "Le gîte",
+   "title": "La Bohème, gîte de charme",
+   "eyebrow": "Séjourner à Quincié-en-Beaujolais",
+   "lead": "Vous pouvez désormais séjourner dans notre gîte et profiter de ce séjour pour visiter notre belle région.",
+   "img": "https://a0.muscache.com/im/pictures/bb7a1fb5-7807-4e7e-847e-d49a8d9af1d2.jpg?aki_policy=large",
+   "sections": [
+    {
+     "kind": "story",
+     "id": "boheme",
+     "eyebrow": "La Bohème",
+     "title": "Un gîte de charme <em class=\"it\">au cœur du vignoble</em>",
+     "img": "https://a0.muscache.com/im/pictures/ab3ebf92-6f02-4892-af78-0a6ef505e37c.jpg?aki_policy=large",
+     "alt": "La Bohème, gîte de charme",
+     "paras": [
+      "Vous pouvez désormais séjourner dans notre gîte et profiter de ce séjour pour visiter notre belle région.",
+      "Disponibilités et réservation sur <a href=\"https://www.airbnb.fr/rooms/44645004\" target=\"_blank\" rel=\"noopener\">Airbnb</a>."
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "photos-gite",
+     "eyebrow": "En images",
+     "title": "La <em class=\"it\">Bohème</em>",
+     "lead": "Photos du gîte.",
+     "photos": [
+      {
+       "full": "https://a0.muscache.com/im/pictures/bb7a1fb5-7807-4e7e-847e-d49a8d9af1d2.jpg?aki_policy=large",
+       "alt": "La Bohème, gîte de charme",
+       "caption": "La Bohème"
+      },
+      {
+       "full": "https://a0.muscache.com/im/pictures/ab3ebf92-6f02-4892-af78-0a6ef505e37c.jpg?aki_policy=large",
+       "alt": "La Bohème, gîte de charme",
+       "caption": "La Bohème"
+      },
+      {
+       "full": "https://a0.muscache.com/im/pictures/a76670d8-d7d3-4f6f-a6f0-0fa544f5bf0b.jpg?aki_policy=large",
+       "alt": "La Bohème, gîte de charme",
+       "caption": "La Bohème"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Caveau de Saint-Nizier, Yvan Dufour, vigneron à Quincié-en-Beaujolais : vente au caveau, expédition, et La Bohème, gîte de charme.",
+  "contact": [
+   "<a href=\"tel:+33768410837\">07 68 41 08 37</a>",
+   "<a href=\"mailto:caveaudestnizier@free.fr\">caveaudestnizier@free.fr</a>",
+   "175 route de St Nizier, 69430 Quincié-en-Beaujolais"
+  ],
+  "legal": "L'abus d'alcool est dangereux pour la santé, à consommer avec modération."
+ }
+}
