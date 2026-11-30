@@ -1,0 +1,328 @@
+{
+ "slug": "ap-pro-1eefe3",
+ "title": "A.P. PRO — Plomberie sanitaire et tuyauterie industrielle, Saint-Didier-de-la-Tour (38)",
+ "description": "A.P. PRO SAS, plombier et tuyauteur industriel à Saint-Didier-de-la-Tour (Isère) : dépannage, salles de bains, installations extérieures, tuyauterie et métallerie industrielle dans toute la région Rhône-Alpes. Devis gratuit.",
+ "brand": "A.P. PRO",
+ "tagline": "Plomberie sanitaire · Tuyauterie industrielle",
+ "monogram": "AP",
+ "logo": {
+  "src": "https://static.wixstatic.com/media/adb5b5_43240a52b602461eac2943fd7c3d73da.jpg",
+  "alt": "A.P. PRO",
+  "height": 54
+ },
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f3f6f9",
+  "paper2": "#e1e8ef",
+  "ink": "#121d29",
+  "muted": "#556372",
+  "accent": "#1f5f99",
+  "accent2": "#174a78",
+  "gold": "#d9822b",
+  "heroem": "#9fd0f0",
+  "serif": "\"Archivo\",system-ui,sans-serif",
+  "sans": "\"Inter\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Saint-Didier-de-la-Tour (38) · toute la région Rhône-Alpes",
+  "<a href=\"tel:+33635471406\">Devis gratuit : 06 35 47 14 06</a>"
+ ],
+ "extra_css": "@media(max-width:640px){header .topbar span:nth-child(1){display:none}}",
+ "home_label": "Accueil",
+ "nav": [
+  [
+   "plomberie",
+   "Plomberie"
+  ],
+  [
+   "industrie",
+   "Industrie"
+  ],
+  [
+   "partenaires",
+   "Partenaires"
+  ],
+  [
+   "devis",
+   "Contact"
+  ]
+ ],
+ "hero": {
+  "img": "https://static.wixstatic.com/media/adb5b5_7185eb726a0345f096ce73ef0c76d6cf.jpg",
+  "eyebrow": "Plombier · tuyauteur industriel · Nord-Isère",
+  "title": "Spécialiste en plomberie sanitaire <em>et tuyauterie industrielle</em>",
+  "lead": "Dépannage urgent, maintenance, installation, rénovation ou création : pour les particuliers, les collectivités et les industries, dans toute la région Rhône-Alpes.",
+  "cta1": [
+   "Demander un devis",
+   "#devis"
+  ],
+  "cta2": [
+   "06 35 47 14 06",
+   "tel:+33635471406"
+  ]
+ },
+ "figures": [
+  [
+   "15",
+   "ans d'expérience"
+  ],
+  [
+   "Devis gratuit",
+   "conseil personnalisé"
+  ],
+  [
+   "3",
+   "types de clients : particuliers, collectivités, industries"
+  ],
+  [
+   "6",
+   "types de tuyauteries : inox, inox à sertir, galvanisé, acier, PER, cuivre"
+  ]
+ ],
+ "sections": [
+  {
+   "kind": "story",
+   "id": "entreprise",
+   "eyebrow": "A.P. PRO SAS",
+   "title": "Plombier et tuyauteur <em class=\"it\">implanté dans la région</em>",
+   "img": "https://static.wixstatic.com/media/adb5b5_5fc658bb78bc48898868c4467e9e99ea.jpg",
+   "alt": "Chantier de plomberie A.P. PRO",
+   "paras": [
+    "Forts de 15 ans d'expérience auprès des particuliers, des collectivités et des industries, en dépannage urgent comme en maintenance, nous sommes plombier et tuyauteur industriel implantés dans la région.",
+    "Nous réalisons vos travaux d'installation, de rénovation ou de création, en plomberie sanitaire intérieure comme extérieure, ainsi qu'en tuyauterie et métallerie industrielle.",
+    "Des interventions rapides, de qualité et à prix très compétitifs. Conseil personnalisé et devis gratuit.",
+    "Présents dans toute la région Rhône-Alpes."
+   ]
+  },
+  {
+   "kind": "features",
+   "id": "plomberie",
+   "eyebrow": "Plomberie sanitaire",
+   "title": "Du dépannage <em class=\"it\">à la salle de bains</em>",
+   "lead": "Quatre façons d'intervenir chez vous, à l'intérieur comme à l'extérieur.",
+   "items": [
+    [
+     "Dépannage",
+     "Dépannage ou réparation de vos installations de plomberie : fuites, pannes, vidange de siphon…"
+    ],
+    [
+     "Modifications",
+     "Pose et dépose d'appareils sanitaires : évier, chauffe-eau, WC, lavabo, douche, baignoire… Étude et conseil personnalisés, devis gratuit."
+    ],
+    [
+     "Création",
+     "Réalisation de votre salle de bains. Étude et conseil personnalisé. Devis gratuit."
+    ],
+    [
+     "Extérieurs",
+     "Réalisation, réparation ou dépannage de vos installations extérieures : arrivée d'eau, fontaine…"
+    ]
+   ]
+  },
+  {
+   "kind": "gallery",
+   "id": "realisations",
+   "eyebrow": "Plomberie sanitaire",
+   "title": "Quelques <em class=\"it\">chantiers</em>",
+   "lead": "Photos de chantiers de plomberie sanitaire publiées par A.P. PRO.",
+   "photos": [
+    {
+     "full": "https://static.wixstatic.com/media/adb5b5_e54a61b11f264c6583751c826d5f66ad.jpg",
+     "alt": "Chantier de plomberie sanitaire A.P. PRO",
+     "caption": "Plomberie sanitaire"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/adb5b5_5fc658bb78bc48898868c4467e9e99ea.jpg",
+     "alt": "Chantier de plomberie sanitaire A.P. PRO",
+     "caption": "Plomberie sanitaire"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/adb5b5_538e592e1f354a2b8ff63e0682950670.jpg",
+     "alt": "Chantier de plomberie sanitaire A.P. PRO",
+     "caption": "Plomberie sanitaire"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/adb5b5_17d44e33d9904f41a11c5ec4ae3a0744.jpg",
+     "alt": "Chantier de plomberie sanitaire A.P. PRO",
+     "caption": "Plomberie sanitaire"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/adb5b5_fb7187cac4e94ffbb2de67fd93e34381.jpg",
+     "alt": "Chantier de plomberie sanitaire A.P. PRO",
+     "caption": "Plomberie sanitaire"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/adb5b5_b9a3cbb3989f48ceb3df245e9084f0ea.jpg",
+     "alt": "Chantier de plomberie sanitaire A.P. PRO",
+     "caption": "Plomberie sanitaire"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/adb5b5_88afff6b45a340e693c22a76003a4195.jpg",
+     "alt": "Chantier de plomberie sanitaire A.P. PRO",
+     "caption": "Plomberie sanitaire"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "id": "industrie",
+   "eyebrow": "Installation industrielle",
+   "title": "Tuyauterie, métallerie <em class=\"it\">et plomberie industrielle</em>",
+   "img": "https://static.wixstatic.com/media/adb5b5_ba63e51c2e82461a9cd67e835bf952f3.jpg",
+   "alt": "Installation industrielle A.P. PRO",
+   "paras": [
+    "<b>Tuyauterie</b> : pose et dépose de tuyauterie pour l'air comprimé, l'eau, les gaines de ventilation, en inox, inox à sertir, galvanisé, acier, PER et cuivre.",
+    "<b>Métallerie</b> : pose et dépose de produits manufacturés (chariots, barrières, bardages…).",
+    "<b>Plomberie</b> : pose et fourniture d'installations sanitaires (WC, urinoirs, lavabos, douches…)."
+   ]
+  },
+  {
+   "kind": "gallery",
+   "id": "chantiers-industriels",
+   "eyebrow": "Installation industrielle",
+   "title": "Chantiers <em class=\"it\">industriels</em>",
+   "lead": "Tuyauterie et installations réalisées pour les entreprises.",
+   "photos": [
+    {
+     "full": "https://static.wixstatic.com/media/adb5b5_ba63e51c2e82461a9cd67e835bf952f3.jpg",
+     "alt": "Installation industrielle",
+     "caption": "Installation industrielle"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/adb5b5_3d9c94fe9d7448c9a2e18eb98cf84bb0.jpg",
+     "alt": "Installation industrielle",
+     "caption": "Installation industrielle"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/3b65f3e394dd48b4977ddd6be8019356.jpg",
+     "alt": "Installation industrielle",
+     "caption": "Installation industrielle"
+    }
+   ]
+  },
+  {
+   "kind": "features",
+   "id": "partenaires",
+   "eyebrow": "Partenaires",
+   "title": "Ils travaillent <em class=\"it\">avec nous</em>",
+   "lead": "Les partenaires cités par A.P. PRO.",
+   "items": [
+    [
+     "CEDEO",
+     "cedeo.fr"
+    ],
+    [
+     "Rexel",
+     "rexel.fr"
+    ],
+    [
+     "Déménagement industriel",
+     "demenagement-industriel.fr"
+    ],
+    [
+     "AG2P",
+     "ag2p.fr"
+    ],
+    [
+     "Adosys",
+     "adosys.fr"
+    ],
+    [
+     "Acsep Conseil",
+     "Grézieu-la-Varenne (69)"
+    ]
+   ]
+  },
+  {
+   "kind": "form",
+   "id": "devis",
+   "eyebrow": "Nous contacter",
+   "title": "Demande de devis <em class=\"it\">ou d'information</em>",
+   "lead": "Pour toute demande de devis ou d'information, utilisez ce formulaire : nous vous recontactons rapidement.",
+   "email": "ap.pro@outlook.com",
+   "subject": "Demande depuis le site A.P. PRO",
+   "submit": "Envoyer",
+   "side": [
+    "Tél. : <a href=\"tel:+33635471406\">06 35 47 14 06</a>",
+    "E-mail : <a href=\"mailto:ap.pro@outlook.com\">ap.pro@outlook.com</a>",
+    "87A Montée de Revolette<br>38110 Saint-Didier-de-la-Tour"
+   ],
+   "fields": [
+    {
+     "label": "Nom",
+     "required": true
+    },
+    {
+     "label": "E-mail",
+     "type": "email",
+     "required": true
+    },
+    {
+     "label": "Téléphone",
+     "type": "tel"
+    },
+    {
+     "label": "Vous êtes",
+     "type": "select",
+     "options": [
+      "Particulier",
+      "Collectivité",
+      "Entreprise / industrie"
+     ]
+    },
+    {
+     "label": "Message",
+     "type": "textarea",
+     "required": true
+    }
+   ]
+  },
+  {
+   "kind": "visit",
+   "id": "contact",
+   "eyebrow": "Nous trouver",
+   "title": "A.P. PRO, <em class=\"it\">Saint-Didier-de-la-Tour</em>",
+   "text": "Plombier et tuyauteur industriel en Nord-Isère, présent dans toute la région Rhône-Alpes.",
+   "rows": [
+    [
+     "Adresse",
+     "87A Montée de Revolette<br>38110 Saint-Didier-de-la-Tour"
+    ],
+    [
+     "Téléphone",
+     "<a href=\"tel:+33635471406\">06 35 47 14 06</a>"
+    ],
+    [
+     "E-mail",
+     "<a href=\"mailto:ap.pro@outlook.com\">ap.pro@outlook.com</a>"
+    ],
+    [
+     "Zone",
+     "Toute la région Rhône-Alpes"
+    ]
+   ],
+   "cta": [
+    "Nous appeler",
+    "tel:+33635471406"
+   ],
+   "map_q": "87A Montée de Revolette, 38110 Saint-Didier-de-la-Tour"
+  }
+ ],
+ "footer": {
+  "about": "A.P. PRO SAS, plombier et tuyauteur industriel à Saint-Didier-de-la-Tour (38) : plomberie sanitaire, tuyauterie et métallerie industrielle dans toute la région Rhône-Alpes.",
+  "contact": [
+   "<a href=\"tel:+33635471406\">06 35 47 14 06</a>",
+   "<a href=\"mailto:ap.pro@outlook.com\">ap.pro@outlook.com</a>",
+   "87A Montée de Revolette, 38110 Saint-Didier-de-la-Tour"
+  ],
+  "legal": "A.P. PRO S.A.S au capital de 1000 euros · R.C.S. 819 902 271 · 38110 Saint-Didier-de-la-Tour",
+  "social": [
+   [
+    "facebook",
+    "http://www.facebook.com/APPRO.GT"
+   ]
+  ]
+ }
+}
