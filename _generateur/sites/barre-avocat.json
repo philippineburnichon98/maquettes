@@ -1,0 +1,197 @@
+{
+ "slug": "barre-avocat-d89751",
+ "title": "Maître Marie-Anne Barre, avocate au Barreau de l'Ain (Bourg-en-Bresse)",
+ "description": "Maître Marie-Anne Barre, avocate au Barreau de l'Ain à Bourg-en-Bresse : droit civil, droit des personnes et de la famille, droit des mineurs, ventes aux enchères, postulation et assistance à expertise.",
+ "brand": "Maître Marie-Anne Barre",
+ "tagline": "Avocate au Barreau de l'Ain",
+ "monogram": "MB",
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f6f4ef",
+  "paper2": "#e9e5dc",
+  "ink": "#1b2230",
+  "muted": "#5d6470",
+  "accent": "#2c3e5c",
+  "accent2": "#1e2c43",
+  "gold": "#a68a5b",
+  "heroem": "#dfe5ee",
+  "serif": "\"Cormorant\",Georgia,serif",
+  "sans": "\"Source Sans 3\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "<a href=\"tel:+33617887851\">06 17 88 78 51</a>",
+  "<a href=\"mailto:contact@barre-avocat.com\">contact@barre-avocat.com</a>",
+  "Bourg-en-Bresse · sur rendez-vous"
+ ],
+ "extra_css": "@media(max-width:640px){header .topbar span:nth-child(3){display:none}}",
+ "home_label": "Accueil",
+ "nav": [
+  [
+   "cabinet",
+   "Le cabinet"
+  ],
+  [
+   "domaines",
+   "Domaines"
+  ],
+  [
+   "contact",
+   "Contact"
+  ]
+ ],
+ "hero": {
+  "img": "https://static.wixstatic.com/media/f1e329_b30534e2d37248f18c33e66b3ab05874~mv2.jpg",
+  "eyebrow": "Avocate au Barreau de l'Ain · Bourg-en-Bresse",
+  "title": "Trouver des solutions, <em>pas des conflits</em>",
+  "lead": "Mon rôle : vous conseiller et rechercher l'amiable pour avancer sereinement.",
+  "cta1": [
+   "Prendre rendez-vous",
+   "#contact"
+  ],
+  "cta2": [
+   "06 17 88 78 51",
+   "tel:+33617887851"
+  ]
+ },
+ "figures": [
+  [
+   "2012",
+   "prestation de serment, Cour d'appel de Lyon"
+  ],
+  [
+   "2013",
+   "inscrite au Barreau de l'Ain"
+  ],
+  [
+   "3",
+   "domaines d'intervention"
+  ],
+  [
+   "Master II",
+   "en droit notarial, Lyon 3"
+  ]
+ ],
+ "sections": [
+  {
+   "kind": "story",
+   "id": "cabinet",
+   "eyebrow": "Bienvenue",
+   "title": "Résoudre durablement <em class=\"it\">votre problématique</em>",
+   "img": "https://static.wixstatic.com/media/f1e329_1869e2c88d2c4f74bc84c94f1d552aca~mv2.png",
+   "alt": "Palais de justice",
+   "paras": [
+    "Avocat au Barreau de l'Ain : une écoute attentive, un accompagnement sur mesure.",
+    "Titulaire d'un Master II en droit notarial de l'Université Jean Moulin Lyon 3, Maître Marie-Anne Barre a prêté serment devant la Cour d'appel de Lyon le 14 décembre 2012 et est inscrite au Barreau de l'Ain depuis janvier 2013.",
+    "Elle intervient en droit de la famille, droit des mineurs et droit civil : séparation, divorce, litiges familiaux, conflits contractuels, protection des enfants.",
+    "Son approche est humaine, engagée et stratégique : elle privilégie l'amiable et la médiation, et explique clairement les enjeux à chaque étape."
+   ],
+   "sign": "Marie-Anne Barre, avocate"
+  },
+  {
+   "kind": "quote",
+   "eyebrow": "Ma conviction",
+   "text": "La justice n'est jamais aussi belle que lorsqu'elle naît du dialogue.",
+   "sub": "Maître Marie-Anne Barre"
+  },
+  {
+   "kind": "features",
+   "id": "domaines",
+   "eyebrow": "Domaines d'intervention",
+   "title": "Conseil, accompagnement <em class=\"it\">et représentation</em>",
+   "lead": "Devant les juridictions de l'Ain et pour les confrères d'autres barreaux.",
+   "items": [
+    [
+     "Droit civil",
+     "Droit des contrats, des obligations, responsabilité contractuelle et délictuelle."
+    ],
+    [
+     "Droit des personnes et de la famille",
+     "Divorce amiable par consentement mutuel, adoption, changement de régime matrimonial, assistance éducative, hospitalisation sans consentement."
+    ],
+    [
+     "Enchères, postulation, expertise",
+     "Tribunal judiciaire, Tribunal de commerce, Juge des contentieux de la protection, Juge aux affaires familiales."
+    ]
+   ]
+  },
+  {
+   "kind": "story",
+   "id": "droit-civil",
+   "eyebrow": "Droit civil",
+   "title": "Contrats, obligations, <em class=\"it\">responsabilité</em>",
+   "img": "https://static.wixstatic.com/media/11062b_d6419b63aa564644b495cc0581fb754e~mv2.jpg",
+   "alt": "Marteau de juge",
+   "paras": [
+    "Maître Barre intervient dans les contentieux civils : successions, vices cachés, recouvrement de créances, baux d'habitation.",
+    "Elle privilégie la résolution amiable et représente et assiste ses clients devant les juridictions civiles, notamment le Tribunal judiciaire et le Juge des contentieux de la protection.",
+    "Conseil, stratégie et suivi rigoureux de chaque dossier."
+   ]
+  },
+  {
+   "kind": "story",
+   "id": "famille",
+   "eyebrow": "Droit des personnes et de la famille",
+   "title": "Divorce, filiation, <em class=\"it\">droit des mineurs</em>",
+   "img": "https://static.wixstatic.com/media/0b15eaf480514f999a7742a15c84b9a2.jpg",
+   "alt": "Droit des personnes et de la famille",
+   "paras": [
+    "Divorces par consentement mutuel en priorité ; adoption, filiation, changement de régime matrimonial, autorité parentale.",
+    "Assistance des familles et des mineurs devant le Juge des enfants, en urgence (notamment en cas d'ordonnance de placement provisoire) ou pour le suivi des mesures."
+   ]
+  },
+  {
+   "kind": "story",
+   "id": "encheres",
+   "eyebrow": "Audiences de vente aux enchères, postulation et assistance à expertise",
+   "title": "Un relais local <em class=\"it\">à Bourg-en-Bresse</em>",
+   "img": "https://static.wixstatic.com/media/f1e329_4f76fa260bb84bcba1906010612631ae~mv2.jpg",
+   "alt": "Juridictions",
+   "paras": [
+    "Représentation aux audiences de vente aux enchères judiciaires devant le Juge de l'exécution près le Tribunal judiciaire de Bourg-en-Bresse.",
+    "Postulation pour les confrères des barreaux extérieurs.",
+    "Assistance aux expertises judiciaires."
+   ]
+  },
+  {
+   "kind": "visit",
+   "id": "contact",
+   "eyebrow": "Contact",
+   "title": "Le cabinet, <em class=\"it\">Bourg-en-Bresse</em>",
+   "text": "Contactez le cabinet pour un conseil, un accompagnement ou une représentation devant les juridictions. Uniquement sur rendez-vous.",
+   "rows": [
+    [
+     "Adresse",
+     "24 rue de Montholon<br>Bâtiment A, 1er étage<br>01000 Bourg-en-Bresse"
+    ],
+    [
+     "Téléphone",
+     "<a href=\"tel:+33617887851\">06 17 88 78 51</a>"
+    ],
+    [
+     "E-mail",
+     "<a href=\"mailto:contact@barre-avocat.com\">contact@barre-avocat.com</a><br><a href=\"mailto:marie-anne.barre@avocat.fr\">marie-anne.barre@avocat.fr</a>"
+    ],
+    [
+     "Horaires",
+     "Du lundi au vendredi, de 9h30 à 12h00 et de 14h00 à 18h00<br>Uniquement sur rendez-vous"
+    ]
+   ],
+   "cta": [
+    "Me contacter",
+    "mailto:ma.barreavocat@gmail.com"
+   ],
+   "map_q": "24 rue de Montholon, 01000 Bourg-en-Bresse"
+  }
+ ],
+ "footer": {
+  "about": "Maître Marie-Anne Barre, avocate au Barreau de l'Ain depuis 2013 : droit civil, droit des personnes et de la famille, ventes aux enchères, postulation et assistance à expertise.",
+  "contact": [
+   "<a href=\"tel:+33617887851\">06 17 88 78 51</a>",
+   "<a href=\"mailto:contact@barre-avocat.com\">contact@barre-avocat.com</a>",
+   "24 rue de Montholon, Bât. A, 01000 Bourg-en-Bresse"
+  ],
+  "legal": "Maître Marie-Anne Barre · Avocate au Barreau de l'Ain · Serment prêté le 14 décembre 2012 devant la Cour d'appel de Lyon"
+ }
+}
