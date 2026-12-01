@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Proposition et devis · Site internet de Synboli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a1020;--ink2:#121a30;--ink3:#1b2540;--paper:#f6f7fb;--text:#18213a;--muted:#5d6782;--line:#dfe3ee;--teal:#15c3b4;--teal2:#0c9a8e;--amber:#f2a93b;--violet:#7c6cf0;
+--head:"Sora",system-ui,sans-serif;--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:var(--sans);color:var(--text);background:#fff;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}h1,h2,h3,h4{font-family:var(--head);line-height:1.15;margin:0;font-weight:600;letter-spacing:-.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.tag{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--teal2);display:inline-flex;align-items:center;gap:10px}
+.tag::before{content:"";width:8px;height:8px;border:1.5px solid currentColor;transform:rotate(45deg)}
+.dark{background:var(--ink);color:#fff}.dark .tag{color:var(--teal)}
+/* hero */
+.hero{padding:70px 0 60px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-180px;top:-180px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(21,195,180,.22),transparent 65%)}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);margin:16px 0 14px;max-width:820px;position:relative;z-index:1}
+.hero p.l{color:#b9c1d8;max-width:720px;font-size:1.06rem;margin:0;position:relative;z-index:1}
+.meta{font-family:var(--mono);font-size:.82rem;color:#8d97b3;margin-top:18px;position:relative;z-index:1}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px;position:relative;z-index:1}
+.kpis div{border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:16px 18px;background:rgba(255,255,255,.03)}
+.kpis b{display:block;font-family:var(--head);font-size:1.45rem;font-weight:600;color:#fff}.kpis span{font-size:.86rem;color:#a3abc5}
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;height:54px;align-items:center}
+.nav a{white-space:nowrap;text-decoration:none;font-size:.88rem;font-weight:500;color:var(--muted);padding:7px 11px;border-radius:8px}.nav a:hover{background:var(--paper);color:var(--text)}
+.nav .pr{margin-left:auto;background:var(--ink);color:#fff}.nav .pr:hover{background:var(--teal2);color:#fff}
+/* sections */
+section.s{padding:64px 0;border-bottom:1px solid var(--line)}
+.sh{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px}
+.sh .n{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.sh h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:8px 0 0}
+.cdc{margin-top:14px;font-size:.84rem;color:var(--muted);border-left:2px solid var(--teal);padding-left:12px}
+.body p{margin:0 0 14px}.body ul{margin:0 0 14px;padding-left:20px}.body li{margin-bottom:6px}
+.lead{font-size:1.1rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+.card h3{font-size:1.02rem;margin-bottom:6px}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card ul{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:.93rem}
+.card .k{font-family:var(--mono);font-size:.72rem;color:var(--teal2);text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:6px}
+.ok{color:var(--teal2);font-weight:600}
+table.t{width:100%;border-collapse:collapse;margin:16px 0;font-size:.94rem}
+.t th{text-align:left;font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;padding:9px 10px;border-bottom:1.5px solid var(--text)}
+.t td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.t td.n,.t th.n{text-align:right;white-space:nowrap}
+.t td b{display:block}.t td small{color:var(--muted);font-size:.86rem;line-height:1.45;display:block;margin-top:2px}
+.t tr.sub td{background:var(--paper);font-weight:600}
+.t tr.tot td{border-top:1.5px solid var(--text);font-weight:700;font-size:1.02rem}
+.cnt{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:6px;background:var(--paper);font-family:var(--mono);font-size:.8rem;font-weight:500}
+.note{background:var(--paper);border-radius:12px;padding:14px 18px;font-size:.93rem;color:var(--muted);margin:16px 0}
+.note b{color:var(--text)}
+.chk{display:inline-block;width:15px;height:15px;border:1.5px solid var(--teal2);border-radius:3px;vertical-align:-2px}
+/* formules */
+.forms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}
+.fm{border:1px solid var(--line);border-radius:14px;padding:20px}.fm.rec{border:2px solid var(--teal2);position:relative}
+.fm.rec::before{content:"Recommandée";position:absolute;top:-11px;left:18px;background:var(--teal2);color:#fff;font-family:var(--mono);font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;padding:3px 8px;border-radius:999px}
+.fm h3{font-size:1.1rem}.fm .p{font-family:var(--head);font-size:1.7rem;font-weight:600;margin:8px 0 2px}.fm .ttc{color:var(--muted);font-size:.86rem}
+.fm ul{margin:12px 0 0;padding-left:18px;font-size:.9rem;color:var(--muted)}
+/* planning */
+.gantt{margin:20px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gr{display:grid;grid-template-columns:230px repeat(5,minmax(0,1fr));border-bottom:1px solid var(--line);font-size:.88rem}
+.gr:last-child{border-bottom:0}
+.gr>div{padding:9px 10px;border-left:1px solid var(--line);position:relative;min-height:40px}
+.gr>div:first-child{border-left:0}
+.gr.h>div{font-family:var(--mono);font-size:.72rem;color:var(--muted);background:var(--paper);text-transform:uppercase;letter-spacing:.04em}
+.gr .lab b{display:block;font-weight:600}.gr .lab small{color:var(--muted)}
+.bar{position:absolute;top:10px;bottom:10px;left:6px;right:6px;border-radius:6px;background:var(--teal);opacity:.9}
+.bar.c{background:var(--amber)}.bar.p{background:repeating-linear-gradient(45deg,#e6e9f2,#e6e9f2 6px,#f4f5f9 6px,#f4f5f9 12px)}
+.bar.m{background:var(--ink)}
+.leg{display:flex;gap:18px;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+ol.steps{list-style:none;padding:0;margin:16px 0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 16px 46px;border-left:1.5px solid var(--line);margin-left:14px}
+ol.steps li:last-child{border-left-color:transparent}
+ol.steps li::before{content:counter(s);position:absolute;left:-15px;top:-2px;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-size:.8rem}
+ol.steps b{display:block}ol.steps .d{font-family:var(--mono);font-size:.78rem;color:var(--teal2)}
+ol.steps p{margin:2px 0 0;color:var(--muted);font-size:.93rem}
+ol.steps .who{display:inline-block;font-family:var(--mono);font-size:.68rem;text-transform:uppercase;background:#fdf0db;color:#8a5a00;padding:1px 6px;border-radius:4px;margin-left:6px}
+/* galaxy */
+.gal{position:relative;border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at center,#141d38,#070b16 70%);height:360px;margin:18px 0}
+.gal canvas{width:100%;height:100%;display:block}
+.gal .lbl{position:absolute;left:14px;top:12px;font-family:var(--mono);font-size:.72rem;color:#8d97b3;text-transform:uppercase;letter-spacing:.06em}
+.gal .tip{position:absolute;pointer-events:none;background:rgba(10,16,32,.92);border:1px solid rgba(21,195,180,.5);color:#fff;font-size:.8rem;padding:6px 9px;border-radius:6px;display:none;white-space:nowrap}
+.gal .legend{position:absolute;right:12px;bottom:10px;display:flex;gap:10px;flex-wrap:wrap;font-size:.72rem;color:#b9c1d8}
+.gal .legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+/* cta */
+.end{padding:64px 0}.end .box{background:var(--ink);color:#fff;border-radius:18px;padding:clamp(26px,4vw,44px);display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.end h2{font-size:clamp(1.5rem,3vw,2rem)}.end p{color:#a3abc5;margin:8px 0 0;max-width:600px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font:inherit;font-weight:600}
+.btn.pri{background:var(--teal);color:var(--ink)}.btn.gh{border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
+.foot{padding:26px 0 40px;color:var(--muted);font-size:.84rem;text-align:center}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.sign div{border:1px solid var(--line);border-radius:10px;height:120px;padding:12px 14px;font-size:.86rem;color:var(--muted)}.sign b{display:block;color:var(--text)}
+@media(max-width:900px){.sh{grid-template-columns:minmax(0,1fr);gap:14px}.t{display:block;overflow-x:auto}.kpis{grid-template-columns:1fr 1fr}.grid3,.forms{grid-template-columns:1fr}.gr{grid-template-columns:130px repeat(5,minmax(0,1fr))}.gr.h>div{font-size:.62rem;padding:8px 4px}}
+@media(max-width:600px){.wrap{padding:0 16px}.t td.n,.t th.n{white-space:normal;min-width:64px}.grid2{grid-template-columns:1fr}.t{font-size:.86rem}.t td,.t th{padding:8px 6px}.hide-m{display:none}.gr{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:.76rem}.gr .lab small{display:none}.sign{grid-template-columns:1fr}.gal{height:280px}}
+@media print{.nav,.end .btn,.noprint{display:none!important}.dark{-webkit-print-color-adjust:exact;print-color-adjust:exact}section.s{padding:28px 0;break-inside:auto}.card,.fm,tr,.gantt{break-inside:avoid}body{font-size:12.5px}.gal{display:none}}
+</style>
+</head>
+<body>
+
+<header class="hero dark"><div class="wrap">
+<span class="tag">Proposition et devis</span>
+<h1>Site internet de Synboli</h1>
+<p class="l">Réponse point par point à votre cahier des charges : un site vitrine bilingue, crédible auprès des industriels et des laboratoires, que votre équipe fait vivre en toute autonomie.</p>
+<div class="meta">Devis n° DEV2026111 · émis le 1er décembre 2026 · valable 30 jours · Philippine Burnichon, webdesign et intégration WordPress</div>
+<div class="kpis">
+<div><b>4 000 € HT</b><span>site essentiel · 4 800 € TTC</span></div>
+<div><b>16 pages × 2</b><span>français et anglais</span></div>
+<div><b>15 janv. 2027</b><span>mise en ligne visée</span></div>
+<div><b>WordPress</b><span>hébergé en France</span></div>
+</div>
+</div></header>
+
+<nav class="nav" aria-label="Sommaire"><div class="wrap">
+<a href="#comprehension">1 · Compréhension</a><a href="#architecture">2 · Architecture</a><a href="#autonomie">3 · Autonomie</a><a href="#modules">4 · Modules</a><a href="#galaxie">5 · Visualisation</a><a href="#criteres">6 · Critères</a><a href="#prix">7 · Prix</a><a href="#planning">8 · Planning</a><a href="#references">9 · Références</a><a href="#conditions">10 · Conditions</a>
+<a class="pr" href="#prix">Voir le prix</a>
+</div></nav>
+
+<main>
+<!-- 1 -->
+<section class="s" id="comprehension"><div class="wrap sh">
+<div><span class="n">01</span><h2>Ce que j'ai compris</h2><p class="cdc">Cahier des charges : sections 1 et 2</p></div>
+<div class="body">
+<p class="lead">Synboli conçoit de nouveaux polymères à base de composés organoborés, et utilise l'intelligence artificielle pour les concevoir et les valider plus vite. Vous vous adressez à des industriels et à des laboratoires de recherche.</p>
+<p>Votre site actuel est en anglais seulement. Le nouveau site doit remplir trois missions :</p>
+<div class="grid3">
+<div class="card"><span class="k">Comprendre</span><h3>Présenter vos deux offres</h3><p>Discover et Perform, expliquées simplement : pour qui, pour quel besoin, avec quel résultat.</p></div>
+<div class="card"><span class="k">Convaincre</span><h3>Prouver votre crédibilité</h3><p>Publications, brevets, études de cas, partenaires et investisseurs, mis en avant là où le visiteur se pose des questions.</p></div>
+<div class="card"><span class="k">Convertir</span><h3>Générer des contacts qualifiés</h3><p>Un formulaire qui demande le profil, le secteur et l'offre visée, pour que chaque demande arrive déjà qualifiée.</p></div>
+</div>
+<p>Le tout en français et en anglais, avec une équipe autonome sur les contenus.</p>
+</div></div></section>
+
+<!-- 2 -->
+<section class="s" id="architecture"><div class="wrap sh">
+<div><span class="n">02</span><h2>Architecture du site</h2><p class="cdc">Cahier des charges : section 3 · environ 16 pages</p></div>
+<div class="body">
+<p>Les 16 pages de votre cahier des charges, chacune avec son objectif. Chaque page existe en français et en anglais (adresses en <code>/en/</code>), soit 32 versions.</p>
+<table class="t">
+<thead><tr><th>Page</th><th class="hide-m">Contenu prévu</th><th class="n">Pages</th></tr></thead>
+<tbody>
+<tr><td><b>Accueil</b><small class="hide-m">Point d'entrée vers les offres, les secteurs et le contact</small></td><td class="hide-m">Promesse en une phrase, vos deux offres, chiffres clés et preuves (brevets, publications, partenaires), secteurs d'application, dernières actualités, visualisation de la base de polymères (en option)</td><td class="n"><span class="cnt">1</span></td></tr>
+<tr><td><b>Offres : Discover et Perform</b><small class="hide-m">Une page par offre</small></td><td class="hide-m">Pour qui, quel besoin, déroulé de la collaboration, livrables, exemples, appel à l'action vers le contact avec l'offre présélectionnée</td><td class="n"><span class="cnt">2</span></td></tr>
+<tr><td><b>Technologie et preuves</b></td><td class="hide-m">La chimie organoborée et l'IA expliquées par des schémas, puis les preuves : publications, brevets, études de cas, chacun avec ses liens</td><td class="n"><span class="cnt">1</span></td></tr>
+<tr><td><b>Applications</b><small class="hide-m">Énergie et batteries, traitement de l'eau, agriculture, construction, pharmaceutique, cosmétique</small></td><td class="hide-m">Une page par secteur, toutes construites sur le même modèle : enjeux du secteur, apport de Synboli, offre recommandée, preuves liées, contact. D'autres secteurs s'ajoutent ensuite sans développement</td><td class="n"><span class="cnt">6</span></td></tr>
+<tr><td><b>Société</b><small class="hide-m">Équipe, investisseurs, partenaires, actualités</small></td><td class="hide-m">Une page Société (histoire, équipe, investisseurs, partenaires) et une page Actualités avec ses articles</td><td class="n"><span class="cnt">2</span></td></tr>
+<tr><td><b>Carrières</b></td><td class="hide-m">Culture et valeurs, offres d'emploi ouvertes, candidature spontanée</td><td class="n"><span class="cnt">1</span></td></tr>
+<tr><td><b>Contact</b></td><td class="hide-m">Formulaire qualifié, coordonnées, plan d'accès à Mérignac, liens LinkedIn</td><td class="n"><span class="cnt">1</span></td></tr>
+<tr><td><b>Pages légales</b></td><td class="hide-m">Mentions légales et politique de confidentialité</td><td class="n"><span class="cnt">2</span></td></tr>
+<tr class="tot"><td>Total</td><td class="hide-m">en français et en anglais</td><td class="n">16</td></tr>
+</tbody></table>
+</div></div></section>
+
+<!-- 3 -->
+<section class="s" id="autonomie"><div class="wrap sh">
+<div><span class="n">03</span><h2>Autonomie de votre équipe</h2><p class="cdc">Cahier des charges : section 4 · CMS proposé et prise en main</p></div>
+<div class="body">
+<p class="lead"><b>CMS proposé : WordPress</b>, avec un thème personnalisé à vos couleurs.</p>
+<p>WordPress est libre et gratuit, sans abonnement à un éditeur ni dépendance à un prestataire. Le thème est construit avec l'éditeur de blocs natif de WordPress, sans constructeur de pages lourd : le site reste rapide, et vous modifiez le contenu directement dans la mise en page.</p>
+<table class="t"><thead><tr><th>Ce que vous voulez faire</th><th>Comment, sans intervention technique</th></tr></thead><tbody>
+<tr><td><b>Modifier les textes et les images</b></td><td>Directement dans chaque page, avec des blocs prêts à l'emploi aux couleurs de Synboli</td></tr>
+<tr><td><b>Publier une actualité</b></td><td>Un titre, une image, le texte, une catégorie : l'actualité apparaît sur la page Actualités et sur l'accueil</td></tr>
+<tr><td><b>Publier une offre d'emploi</b></td><td>Une fiche simple (intitulé, lieu, contrat, description) qui apparaît sur la page Carrières, et disparaît une fois l'offre close</td></tr>
+<tr><td><b>Mettre à jour les offres</b></td><td>Les pages Discover et Perform se modifient comme les autres pages</td></tr>
+<tr><td><b>Créer une page Applications</b></td><td>« Ajouter une application » ouvre le modèle déjà structuré : il suffit de remplir les sections. La page s'ajoute automatiquement au menu et aux listes de secteurs</td></tr>
+<tr><td><b>Ajouter une publication ou un brevet</b></td><td>Une liste gérée dans l'administration (titre, revue ou numéro, année, lien) qui alimente la page Technologie et les pages Applications</td></tr>
+<tr><td><b>Gérer l'anglais</b></td><td>Chaque page est reliée à sa version anglaise, et un sélecteur de langue est présent sur tout le site</td></tr>
+</tbody></table>
+<div class="grid2">
+<div class="card"><span class="k">Inclus</span><h3>Prise en main de l'équipe</h3><ul><li>Une session d'une heure en visio, enregistrée pour les futurs arrivants</li><li>Un guide illustré pas à pas pour chaque action ci-dessus</li><li>Des comptes adaptés à chaque personne (éditeur ou administrateur)</li></ul></div>
+<div class="card"><span class="k">Option</span><h3>Assistant IA connecté au site</h3><p>Votre équipe demande à l'assistant IA de son choix (Claude, ChatGPT, Mistral…) de créer une page Applications, une actualité ou une offre d'emploi, ou de traduire une page. Il prépare un brouillon dans le site, que vous relisez avant de publier.</p></div>
+</div>
+</div></div></section>
+
+<!-- 4 -->
+<section class="s" id="modules"><div class="wrap sh">
+<div><span class="n">04</span><h2>Modules</h2><p class="cdc">Cahier des charges : section 5</p></div>
+<div class="body">
+<div class="grid2">
+<div class="card"><span class="k">Inclus</span><h3>Formulaire de contact</h3><ul><li>Champs qualifiants : type d'organisation (industriel, laboratoire, investisseur, candidat…), secteur, offre visée, message</li><li>Offre ou secteur présélectionnés quand on arrive depuis une page</li><li>Notification par e-mail, accusé de réception au visiteur</li><li>Consentement RGPD et protection anti-spam discrète</li></ul></div>
+<div class="card"><span class="k">Inclus</span><h3>Newsletter : inscription et envoi</h3><ul><li>Inscription dans le pied de page et sur la page Actualités</li><li>Reliée à Brevo, outil français d'e-mailing, avec double confirmation d'inscription</li><li>Envois depuis Brevo, qui propose une offre gratuite pour démarrer</li><li>En option : un modèle de newsletter à vos couleurs</li></ul></div>
+<div class="card"><span class="k">Inclus</span><h3>Espace actualités</h3><ul><li>Page Actualités avec catégories (par exemple : actualités, publications, événements)</li><li>Page détaillée pour chaque article, avec partage LinkedIn</li><li>Les dernières actualités reprises sur l'accueil</li></ul></div>
+<div class="card"><span class="k">Inclus</span><h3>Liens vers LinkedIn</h3><ul><li>Lien vers votre page entreprise en en-tête et en pied de page</li><li>Boutons de partage sur les actualités</li><li>Lien LinkedIn sur chaque membre de l'équipe</li></ul></div>
+</div>
+<div class="note"><b>Visualisation galactique de votre base de polymères :</b> chiffrée séparément, comme demandé. Voir la section suivante.</div>
+</div></div></section>
+
+<!-- 5 -->
+<section class="s" id="galaxie"><div class="wrap sh">
+<div><span class="n">05</span><h2>Visualisation galactique</h2><p class="cdc">Cahier des charges : section 5 · à chiffrer séparément</p></div>
+<div class="body">
+<p>Chaque polymère de votre base devient une étoile. Les polymères proches par leur structure ou leurs propriétés se regroupent en constellations, colorées par famille. Le visiteur explore, survole une étoile pour voir sa fiche courte, et filtre par propriété ou par secteur.</p>
+<div class="gal"><canvas id="gx" aria-label="Démonstration de visualisation galactique, données fictives"></canvas><span class="lbl">Démonstration · données fictives</span><div class="tip" id="tip"></div>
+<div class="legend"><span><i style="background:#15c3b4"></i>Famille A</span><span><i style="background:#7c6cf0"></i>Famille B</span><span><i style="background:#f2a93b"></i>Famille C</span><span><i style="background:#5fa8ff"></i>Famille D</span><span><i style="background:#ff7a9c"></i>Famille E</span></div></div>
+<table class="t"><thead><tr><th>Étape</th><th>Détail</th></tr></thead><tbody>
+<tr><td><b>Données</b></td><td>Export de votre base (CSV ou JSON) : identifiant, famille, quelques propriétés. Seules les informations que vous choisissez de rendre publiques sont affichées, et la base peut être anonymisée.</td></tr>
+<tr><td><b>Calcul des positions</b></td><td>Placement des polymères selon leur proximité (structure ou propriétés), calculé une fois puis à chaque mise à jour de la base</td></tr>
+<tr><td><b>Visualisation</b></td><td>Animation en 3D légère dans le navigateur, survol avec fiche courte, filtres, version simplifiée sur mobile, sans ralentir le reste de la page</td></tr>
+<tr><td><b>Mise à jour</b></td><td>Vous remplacez le fichier de données dans l'administration, la galaxie se met à jour</td></tr>
+</tbody></table>
+<p><b>Prix : entre 1 500 et 2 500 € HT</b>, selon le nombre de polymères, le format des données et les filtres souhaités. Prix ferme après réception d'un extrait de la base. Elle peut être livrée après la mise en ligne du site, sans le retarder.</p>
+</div></div></section>
+
+<!-- 6 -->
+<section class="s" id="criteres"><div class="wrap sh">
+<div><span class="n">06</span><h2>Autres critères</h2><p class="cdc">Cahier des charges : section 6</p></div>
+<div class="body">
+<table class="t"><thead><tr><th>Votre critère</th><th>Ma réponse</th></tr></thead><tbody>
+<tr><td><b>Responsive</b></td><td>Chaque page est conçue et testée sur mobile, tablette et ordinateur. Les schémas et la visualisation ont une version adaptée au mobile.</td></tr>
+<tr><td><b>Rapide à charger</b></td><td>Thème léger sans constructeur de pages, images optimisées et chargées au fil du défilement, mise en cache. Objectif : un score PageSpeed de 90 ou plus sur mobile pour les pages principales.</td></tr>
+<tr><td><b>Référencement naturel en français et en anglais</b></td><td>Titres et descriptions de chaque page dans les deux langues, adresses lisibles, balises de langue (hreflang) pour que Google affiche la bonne version, plan du site, données structurées de l'entreprise, inscription à Google Search Console. Redirection des anciennes adresses du site actuel vers les nouvelles pages.</td></tr>
+<tr><td><b>Conformité RGPD</b></td><td>Bandeau de consentement aux cookies, mesure d'audience paramétrée dans le respect du RGPD, consentement sur les formulaires, double confirmation pour la newsletter, pages légales mises en forme. Les textes juridiques sont fournis ou validés par Synboli.</td></tr>
+<tr><td><b>Hébergement dans l'Union européenne</b></td><td>Hébergement Hostinger avec serveurs en France, certificat de sécurité (HTTPS) et sauvegardes.</td></tr>
+<tr><td><b>Propriété</b></td><td>Synboli reste propriétaire du nom de domaine, du code et des contenus. Le domaine et l'hébergement sont à votre nom, vous avez un accès administrateur complet, et le code du thème vous est remis. Aucune licence ne vous lie à moi.</td></tr>
+</tbody></table>
+</div></div></section>
+
+<!-- 7 -->
+<section class="s" id="prix"><div class="wrap sh">
+<div><span class="n">07</span><h2>Prix</h2><p class="cdc">Cahier des charges : section 8 · prix HT et TTC, essentiel et options séparés</p></div>
+<div class="body">
+<h3 style="font-size:1.15rem">L'essentiel</h3>
+<table class="t"><thead><tr><th>Prestation</th><th class="n">Jours</th><th class="n">Montant HT</th></tr></thead><tbody>
+<tr><td><b>Cadrage et arborescence</b><small>Atelier en visio, validation du plan des 16 pages et de la liste des contenus à fournir</small></td><td class="n">0,5</td><td class="n">250 €</td></tr>
+<tr><td><b>Design</b><small>3 directions graphiques pour l'accueil, puis design des modèles de page (accueil, offre, technologie, application, société et actualités, carrières, contact) sur ordinateur et mobile</small></td><td class="n">1,5</td><td class="n">750 €</td></tr>
+<tr><td><b>Thème WordPress personnalisé et intégration</b><small>Blocs sur mesure, modèle de page Applications, types de contenus Actualités, Offres d'emploi et Publications, création des 16 pages</small></td><td class="n">3,5</td><td class="n">1 750 €</td></tr>
+<tr><td><b>Bilingue français et anglais</b><small>Versions reliées, sélecteur de langue, adresses /en/</small></td><td class="n">0,5</td><td class="n">250 €</td></tr>
+<tr><td><b>Modules</b><small>Formulaire de contact qualifié, inscription newsletter reliée à Brevo, actualités, carrières, liens LinkedIn</small></td><td class="n">0,5</td><td class="n">250 €</td></tr>
+<tr><td><b>Référencement et RGPD</b><small>Bases du référencement en français et en anglais, redirections, bandeau de consentement, mesure d'audience</small></td><td class="n">0,5</td><td class="n">250 €</td></tr>
+<tr><td><b>Tests, performance et mise en ligne</b><small>Tests sur mobile, tablette et ordinateur, optimisation de la vitesse, mise en ligne sur l'hébergement en France</small></td><td class="n">0,75</td><td class="n">375 €</td></tr>
+<tr><td><b>Prise en main</b><small>Session d'une heure en visio, enregistrée, et guide illustré</small></td><td class="n">0,25</td><td class="n">125 €</td></tr>
+<tr class="sub"><td>Total HT</td><td class="n">8</td><td class="n">4 000 €</td></tr>
+<tr><td>TVA 20 %</td><td></td><td class="n">800 €</td></tr>
+<tr class="tot"><td>Total TTC</td><td></td><td class="n">4 800 €</td></tr>
+</tbody></table>
+
+<h3 style="font-size:1.15rem;margin-top:30px">Les options</h3>
+<table class="t"><thead><tr><th style="width:26px"></th><th>Option</th><th class="n">HT</th><th class="n">TTC</th></tr></thead><tbody>
+<tr><td><span class="chk"></span></td><td><b>A · Mise en ligne de vos contenus</b><small>Intégration de vos textes et images dans les 16 pages, en français et en anglais (32 versions)</small></td><td class="n">500 €</td><td class="n">600 €</td></tr>
+<tr><td><span class="chk"></span></td><td><b>B · Modèle de newsletter</b><small>Modèle d'e-mail à vos couleurs dans Brevo, en français et en anglais, et accompagnement au premier envoi</small></td><td class="n">250 €</td><td class="n">300 €</td></tr>
+<tr><td><span class="chk"></span></td><td><b>C · Assistant IA connecté au site</b><small>Connexion à l'assistant de votre choix, actions préparées (page Applications, actualité, offre d'emploi, traduction), brouillons à valider. Abonnement à l'outil en sus</small></td><td class="n">500 €</td><td class="n">600 €</td></tr>
+<tr><td><span class="chk"></span></td><td><b>D · Visualisation galactique</b><small>Voir section 5. Prix ferme après réception d'un extrait de la base</small></td><td class="n">1 500 à 2 500 €</td><td class="n">1 800 à 3 000 €</td></tr>
+<tr><td><span class="chk"></span></td><td><b>E · Hébergement et maintenance</b><small>Hébergement en France, mises à jour de WordPress et des extensions, sauvegardes, surveillance de la sécurité. Sans engagement, résiliable avec un mois de préavis</small></td><td class="n">100 € / mois</td><td class="n">120 € / mois</td></tr>
+</tbody></table>
+
+<div class="forms">
+<div class="fm"><h3>Essentielle</h3><div class="p">4 000 € HT</div><div class="ttc">4 800 € TTC</div><ul><li>Le site complet, bilingue</li><li>Vous intégrez vos contenus</li></ul></div>
+<div class="fm rec"><h3>Clé en main</h3><div class="p">4 750 € HT</div><div class="ttc">5 700 € TTC</div><ul><li>Essentiel</li><li>+ A : vos contenus mis en ligne</li><li>+ B : modèle de newsletter</li></ul></div>
+<div class="fm"><h3>Complète</h3><div class="p">dès 6 750 € HT</div><div class="ttc">dès 8 100 € TTC</div><ul><li>Clé en main</li><li>+ C : assistant IA</li><li>+ D : visualisation galactique</li></ul></div>
+</div>
+<p style="color:var(--muted);font-size:.9rem">Base : taux journalier de 500 € HT. L'option E (hébergement et maintenance) s'ajoute à toutes les formules si vous le souhaitez.</p>
+</div></div></section>
+
+<!-- 8 -->
+<section class="s" id="planning"><div class="wrap sh">
+<div><span class="n">08</span><h2>Planning</h2><p class="cdc">Cahier des charges : sections 7 et 8 · lancement dès que possible</p></div>
+<div class="body">
+<p class="lead">Lancement le 14 décembre 2026, mise en ligne le 15 janvier 2027, pause des fêtes comprise.</p>
+<div class="gantt">
+<div class="gr h"><div>Étape</div><div>14-18 déc.</div><div>21-23 déc.</div><div>Fêtes</div><div>4-8 janv.</div><div>11-15 janv.</div></div>
+<div class="gr"><div class="lab"><b>Cadrage</b><small>atelier, arborescence</small></div><div><span class="bar" style="right:70%"></span></div><div></div><div></div><div></div><div></div></div>
+<div class="gr"><div class="lab"><b>3 directions graphiques</b><small>page d'accueil</small></div><div><span class="bar" style="left:30%"></span></div><div></div><div></div><div></div><div></div></div>
+<div class="gr"><div class="lab"><b>Design des modèles</b><small>et vos retours</small></div><div></div><div><span class="bar"></span></div><div></div><div></div><div></div></div>
+<div class="gr"><div class="lab"><b>Rédaction des textes</b><small>par Synboli, FR et EN</small></div><div><span class="bar c" style="left:40%"></span></div><div><span class="bar c"></span></div><div><span class="bar c"></span></div><div><span class="bar c" style="right:20%"></span></div><div></div></div>
+<div class="gr"><div class="lab"><b>Pause des fêtes</b></div><div></div><div></div><div><span class="bar p"></span></div><div></div><div></div></div>
+<div class="gr"><div class="lab"><b>Intégration WordPress</b><small>thème, modules, bilingue</small></div><div></div><div></div><div></div><div><span class="bar"></span></div><div></div></div>
+<div class="gr"><div class="lab"><b>Contenus, SEO, RGPD</b><small>tests</small></div><div></div><div></div><div></div><div></div><div><span class="bar" style="right:45%"></span></div></div>
+<div class="gr"><div class="lab"><b>Recette et mise en ligne</b><small>prise en main</small></div><div></div><div></div><div></div><div></div><div><span class="bar m" style="left:55%"></span></div></div>
+</div>
+<div class="leg"><span><i style="background:var(--teal)"></i>Philippine</span><span><i style="background:var(--amber)"></i>Synboli</span><span><i style="background:var(--ink)"></i>Mise en ligne</span></div>
+<ol class="steps">
+<li><span class="d">Lundi 14 décembre</span><b>Atelier de cadrage (1 h 30 en visio)</b><p>Vos offres Discover et Perform, vos cibles, les preuves à mettre en avant. Validation de l'arborescence et de la liste des contenus à fournir.</p></li>
+<li><span class="d">Vendredi 18 décembre</span><b>Présentation des 3 directions graphiques</b><p>Vous choisissez celle qui vous ressemble le plus.<span class="who">Synboli : choix sous 48 h</span></p></li>
+<li><span class="d">Mercredi 23 décembre</span><b>Design des modèles de page validé</b><p>Deux séries de retours incluses.<span class="who">Synboli : retours sous 48 h</span></p></li>
+<li><span class="d">Du 24 décembre au 3 janvier</span><b>Pause des fêtes</b><p>Vous finalisez vos textes en français et en anglais.</p></li>
+<li><span class="d">Vendredi 8 janvier</span><b>Site intégré sur un espace de test, et réception de vos contenus</b><p>Thème, modules et bilingue en place.<span class="who">Synboli : textes et images livrés</span></p></li>
+<li><span class="d">Mercredi 13 janvier</span><b>Recette</b><p>Vous testez le site complet. Deux séries de retours incluses.<span class="who">Synboli : retours sous 24 h</span></p></li>
+<li><span class="d">Vendredi 15 janvier</span><b>Mise en ligne et prise en main</b><p>Redirection des anciennes adresses, inscription à Google Search Console, session de prise en main.</p></li>
+</ol>
+<div class="note"><b>Ce planning suppose</b> des retours sous 48 h et des contenus livrés le 8 janvier. Un décalage de votre côté décale d'autant la mise en ligne. La visualisation galactique (option D) se développe en parallèle ou après la mise en ligne, environ deux semaines après réception des données.</div>
+</div></div></section>
+
+<!-- 9 -->
+<section class="s" id="references"><div class="wrap sh">
+<div><span class="n">09</span><h2>Références</h2><p class="cdc">Cahier des charges : section 8 · sites comparables</p></div>
+<div class="body">
+<div class="grid2">
+<div class="card"><span class="k">Deep tech · chimie</span><h3>Maquettes réalisées pour Synboli</h3><p>Une page d'accueil et une page technologie pour une entreprise fictive associant IA et science des polymères : schémas animés, preuves de maturité, applications par secteur.</p><p style="margin-top:10px"><a href="https://maquettes.philippine-burnichon.workers.dev/deeptech-chimie-f6ad21/" target="_blank" rel="noopener" class="ok">Voir les maquettes →</a></p></div>
+<div class="card"><span class="k">B2B technique</span><h3>Bureau d'études en acoustique</h3><p>Conception et intégration de pages pour un bureau d'études : rendre une expertise technique claire pour des clients professionnels.</p></div>
+<div class="card"><span class="k">Industrie</span><h3>Whirlpool</h3><p>Expérience au sein d'un groupe industriel international : exigences de marque, de rigueur et de validation.</p></div>
+</div>
+</div></div></section>
+
+<!-- 10 -->
+<section class="s" id="conditions"><div class="wrap sh">
+<div><span class="n">10</span><h2>Conditions</h2></div>
+<div class="body">
+<div class="grid2">
+<div class="card"><h3>Règlement</h3><ul><li>30 % à la commande</li><li>30 % à la validation du design</li><li>40 % à la mise en ligne</li><li>Par virement à réception de facture, ou via Malt si vous le préférez</li></ul></div>
+<div class="card"><h3>Allers-retours inclus</h3><ul><li>Deux séries de retours sur le design</li><li>Deux séries de retours sur le site intégré</li><li>Au-delà, ou hors périmètre : 500 € HT par jour, après votre accord</li></ul></div>
+<div class="card"><h3>Fourni par Synboli</h3><ul><li>Textes en français et en anglais</li><li>Logo, photos de l'équipe et images</li><li>Liste des publications, brevets et études de cas</li><li>Textes juridiques des pages légales</li></ul></div>
+<div class="card"><h3>Non inclus</h3><ul><li>Rédaction et traduction des textes</li><li>Nom de domaine et hébergement (sauf option E)</li><li>Abonnements payants éventuels (Brevo au-delà de l'offre gratuite, assistant IA)</li><li>Shooting photo</li></ul></div>
+</div>
+<h3 style="font-size:1.05rem;margin-top:24px">Bon pour accord</h3>
+<p style="color:var(--muted);font-size:.93rem">Formule retenue : ☐ Essentielle · ☐ Clé en main · ☐ Complète · Options : ☐ A ☐ B ☐ C ☐ D ☐ E</p>
+<div class="sign"><div><b>Le prestataire</b>Philippine Burnichon</div><div><b>Synboli</b>Date, nom, qualité et signature, précédés de la mention « Bon pour accord »</div></div>
+<p class="noprint" style="margin-top:16px"><button class="btn" style="background:var(--ink);color:#fff" onclick="window.print()">Enregistrer en PDF ou imprimer</button></p>
+</div></div></section>
+</main>
+
+<section class="end"><div class="wrap"><div class="box">
+<div><h2>Échangeons sur votre projet</h2><p>Un appel de 30 minutes pour préciser vos offres Discover et Perform, vos contenus et la visualisation de votre base.</p></div>
+<a class="btn pri" href="https://calendly.com/philippine-brn/fyce" target="_blank" rel="noopener">Réserver un créneau →</a>
+</div></div></section>
+
+<footer class="foot">Philippine Burnichon · webdesign et intégration WordPress · Lyon · SIRET 903 920 569 00022 · TVA FR37903920569<br>Devis n° DEV2026111 · valable 30 jours</footer>
+
+<script>
+(function(){const c=document.getElementById('gx');if(!c)return;const x=c.getContext('2d'),tip=document.getElementById('tip');
+const cols=['#15c3b4','#7c6cf0','#f2a93b','#5fa8ff','#ff7a9c'];let W,H,D=window.devicePixelRatio||1;
+function rs(){W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}rs();addEventListener('resize',rs);
+let seed=7;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};const g=()=>{let s=0;for(let i=0;i<4;i++)s+=r();return s/4-.5};
+const C=[[-.5,-.15,.1],[.45,-.3,-.2],[.1,.4,.3],[-.3,.45,-.35],[.5,.35,.25]],P=[];
+C.forEach((cc,k)=>{for(let i=0;i<130;i++)P.push({x:cc[0]+g()*.55,y:cc[1]+g()*.55,z:cc[2]+g()*.55,k,id:1000+P.length,s:.6+r()*1.6})});
+for(let i=0;i<120;i++)P.push({x:(r()-.5)*2.2,y:(r()-.5)*1.6,z:(r()-.5)*2,k:-1,s:.4+r()*.6});
+const red=matchMedia('(prefers-reduced-motion: reduce)').matches;let a=0,mx=-1,my=-1,hov=null;
+c.addEventListener('mousemove',e=>{const b=c.getBoundingClientRect();mx=e.clientX-b.left;my=e.clientY-b.top});c.addEventListener('mouseleave',()=>{mx=-1;tip.style.display='none'});
+function fr(){x.clearRect(0,0,W,H);const ca=Math.cos(a),sa=Math.sin(a),sc=Math.min(W,H)*.62;let best=null,bd=144;
+const pr=P.map(p=>{const X=p.x*ca-p.z*sa,Z=p.x*sa+p.z*ca,f=2.4/(2.4+Z);return{p,sx:W/2+X*sc*f,sy:H/2+p.y*sc*f,f,Z}}).sort((u,v)=>v.Z-u.Z);
+pr.forEach(q=>{const p=q.p,rad=p.s*q.f*(p.k<0?1:1.6);x.beginPath();x.arc(q.sx,q.sy,rad,0,6.283);
+if(p.k<0){x.fillStyle='rgba(185,193,216,.35)'}else{x.fillStyle=cols[p.k];x.shadowColor=cols[p.k];x.shadowBlur=8*q.f}
+x.globalAlpha=p.k<0?1:Math.min(1,.45+q.f*.5);x.fill();x.shadowBlur=0;x.globalAlpha=1;
+if(p.k>=0&&mx>=0){const d=(q.sx-mx)**2+(q.sy-my)**2;if(d<bd){bd=d;best=q}}});
+if(best){x.beginPath();x.arc(best.sx,best.sy,7,0,6.283);x.strokeStyle='#fff';x.lineWidth=1.2;x.stroke();
+tip.style.display='block';tip.textContent='Polymère #'+best.p.id+' · Famille '+'ABCDE'[best.p.k]+' · exemple';tip.style.left=Math.min(best.sx+12,W-200)+'px';tip.style.top=(best.sy-30)+'px'}else if(mx>=0)tip.style.display='none';
+if(!red)a+=.0018;requestAnimationFrame(fr)}fr()})();
+</script>
+<script>(function(){try{var q=location.search;if(/[?&]moi\b/.test(q))localStorage.setItem('fyce_moi','1');if(/[?&]pasmoi\b/.test(q))localStorage.removeItem('fyce_moi');if(localStorage.getItem('fyce_moi')==='1')return}catch(e){}
+var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "d97afe693f1b460f8a964b23ec19fe6d"}');document.head.appendChild(s)})()</script>
+</body>
+</html>
