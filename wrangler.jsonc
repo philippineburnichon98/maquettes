@@ -4,5 +4,10 @@
   "compatibility_date": "2025-09-01",
   "assets": {
     "directory": "./site"
-  }
+  },
+  // Adresse personnalisée, en plus de l'ancienne adresse workers.dev qui reste active
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "maquettes.vitrine-ia.fr", "custom_domain": true }
+  ]
 }
