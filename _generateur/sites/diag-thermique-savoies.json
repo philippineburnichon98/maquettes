@@ -1,0 +1,582 @@
+{
+ "slug": "diag-thermique-savoies-e2da17",
+ "title": "Diagnostic thermique des Savoies — Diagnostics immobiliers en Savoie et Haute-Savoie",
+ "description": "Diagnostic thermique des Savoies, entreprise de diagnostic immobilier basée à Lescheraines, dans le massif des Bauges : DPE, audit énergétique réglementaire, amiante, plomb, électricité, gaz, Carrez, Boutin, ERP, bruit. Savoie et Haute-Savoie.",
+ "brand": "Diagnostic thermique des Savoies",
+ "tagline": "Diagnostic immobilier · Savoie & Haute-Savoie",
+ "monogram": "DT",
+ "logo": {
+  "src": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2021/07/logo-mik-definitif.png",
+  "alt": "Diagnostic thermique des Savoies",
+  "height": 56
+ },
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f5f7f8",
+  "paper2": "#e6ecef",
+  "ink": "#1a2530",
+  "muted": "#5a6773",
+  "accent": "#1f6f8b",
+  "accent2": "#17566c",
+  "gold": "#e08a2e",
+  "heroem": "#ffd3a1",
+  "serif": "\"Manrope\",system-ui,sans-serif",
+  "sans": "\"DM Sans\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Savoie · Haute-Savoie · Massif des Bauges",
+  "<a href=\"mailto:mikaellavorel@gmail.com\">mikaellavorel@gmail.com</a>",
+  "<a href=\"tel:+33635539613\">06 35 53 96 13</a>"
+ ],
+ "home_label": "Accueil",
+ "nav": [],
+ "hero": {
+  "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2021/09/bandeau-site-mik.jpg",
+  "eyebrow": "Diagnostic immobilier · Savoie & Haute-Savoie",
+  "title": "Vos diagnostics immobiliers, <em>des Bauges au Genevois</em>",
+  "lead": "Diagnostic thermique des Savoies est une entreprise spécialisée dans le diagnostic immobilier. Nous effectuons les diagnostics obligatoires avant-vente et avant location, en Savoie et en Haute-Savoie.",
+  "cta1": [
+   "Demander un devis",
+   "contact/"
+  ],
+  "cta2": [
+   "06 35 53 96 13",
+   "tel:+33635539613"
+  ]
+ },
+ "figures": [
+  [
+   "12",
+   "prestations de diagnostic"
+  ],
+  [
+   "2",
+   "départements : Savoie et Haute-Savoie"
+  ],
+  [
+   "10 ans",
+   "de validité pour le DPE"
+  ],
+  [
+   "7",
+   "secteurs d'intervention"
+  ]
+ ],
+ "parcours_eyebrow": "Le site",
+ "parcours_title": "Tout savoir sur <em>vos diagnostics</em>",
+ "sections": [
+  {
+   "kind": "story",
+   "id": "entreprise",
+   "eyebrow": "Diagnostic thermique des Savoies",
+   "title": "Une entreprise <em class=\"it\">spécialisée dans le diagnostic immobilier</em>",
+   "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2021/07/abcd.png",
+   "alt": "Étiquette énergie du DPE",
+   "paras": [
+    "Diagnostic thermique des Savoies est une entreprise spécialisée dans le diagnostic immobilier, basée dans le massif des Bauges.",
+    "Nous intervenons sur l'ensemble de la Savoie et de la Haute-Savoie : Annecy, Annemasse, Rumilly, Chambéry, Aix-les-Bains…",
+    "Nous effectuons les diagnostics obligatoires avant-vente et avant location (DPE, diagnostic électrique, loi Carrez, amiante…) ainsi que des diagnostics plus spécifiques. Depuis le 1er avril 2023, nous réalisons aussi l'audit énergétique réglementaire."
+   ]
+  },
+  {
+   "kind": "features",
+   "id": "essentiel",
+   "dark": true,
+   "eyebrow": "L'essentiel",
+   "title": "DPE, électricité, <em class=\"it\">audit énergétique</em>",
+   "lead": "Les points clés rappelés sur notre site.",
+   "items": [
+    [
+     "Le DPE",
+     "Obligatoire pour la vente comme pour la location, sauf pour les logements occupés moins de 4 mois par an. Il est valable 10 ans."
+    ],
+    [
+     "Le diagnostic électrique",
+     "Il est valable 6 ans en location et 3 ans en vente."
+    ],
+    [
+     "L'audit énergétique",
+     "Obligatoire à la vente d'un bien en monopropriété classé F ou G : il reprend le DPE et présente des scénarios de travaux chiffrés et les aides financières."
+    ]
+   ]
+  },
+  {
+   "kind": "story",
+   "id": "devis-perso",
+   "eyebrow": "Vous vendez ? Vous louez ?",
+   "title": "Un devis <em class=\"it\">adapté à votre bien</em>",
+   "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2021/09/hand-with-pen-over-application-form-3.jpg",
+   "alt": "Demande de devis",
+   "paras": [
+    "Tous les diagnostics ne sont pas toujours nécessaires. Nous adaptons notre proposition à vos besoins et établissons un devis personnalisé selon le nombre de diagnostics, la surface du bien et sa localisation.",
+    "<a class=\"btn solid\" href=\"contact/\">Demander un devis</a>"
+   ]
+  },
+  {
+   "kind": "banner",
+   "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/04/pexels-francesco-ungaro-2937792.jpg",
+   "eyebrow": "Savoie · Haute-Savoie",
+   "title": "Un projet de vente ou de location ? <em>Appelez-nous</em>",
+   "cta": [
+    "06 35 53 96 13",
+    "tel:+33635539613"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "nos-prestations",
+   "label": "Nos prestations",
+   "title": "Nos prestations",
+   "eyebrow": "L'analyse des diagnostics de votre bien",
+   "lead": "Tous les diagnostics ne sont pas toujours nécessaires : nous établissons un devis personnalisé selon le nombre de diagnostics, la surface du bien et sa localisation.",
+   "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2021/09/bandeau-site-mik.jpg",
+   "sections": [
+    {
+     "kind": "blocks",
+     "id": "liste",
+     "eyebrow": "Dans l'entreprise Diagnostic thermique des Savoies",
+     "title": "Nous <em class=\"it\">réalisons</em>",
+     "lead": "Pour les diagnostics que nous ne réalisons pas nous-mêmes, nous travaillons avec des partenaires de confiance, afin de vous proposer une offre complète.",
+     "chips": [
+      "DPE",
+      "DPE mention",
+      "DPE projeté",
+      "État des risques et pollution (ERP)",
+      "Diagnostic bruit",
+      "Métrage Carrez / Boutin",
+      "État de l'installation intérieure d'électricité",
+      "Diagnostic électrique télétravail",
+      "Repérage amiante",
+      "Audit énergétique réglementaire",
+      "Plomb",
+      "Diagnostic gaz"
+     ],
+     "note": "<a href=\"https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2023/03/2021-07-diagnostics_immobiliers_tableau_recapitulatif.pdf\" target=\"_blank\" rel=\"noopener\" style=\"border-bottom:1px solid var(--gold)\">Tableau récapitulatif des diagnostics obligatoires (PDF)</a>"
+    },
+    {
+     "kind": "blocks",
+     "id": "energie",
+     "eyebrow": "Performance énergétique",
+     "title": "DPE, DPE « plus » <em class=\"it\">et audit énergétique</em>",
+     "items": [
+      {
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2021/10/resultat2.png",
+       "kicker": "Vente et location · valable 10 ans",
+       "title": "Le diagnostic de performance énergétique (DPE)",
+       "paras": [
+        "Le DPE est un diagnostic thermique qui évalue la performance énergétique d'un logement. Il est obligatoire pour la vente ou la location d'une maison ou d'un appartement. Seuls les logements d'habitation destinés à être occupés moins de 4 mois par an sont exemptés de DPE.",
+        "Il évalue les caractéristiques du logement, l'état des systèmes de chauffage fixes et de climatisation, la valeur isolante et la consommation d'énergie potentielle du bien. Il comporte une étiquette énergie (de A à G), une étiquette climat et des recommandations d'économies d'énergie."
+       ],
+       "link": [
+        "Préparer mon DPE (PDF)",
+        "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2023/03/preparer_mon_dpe-particulier.pdf"
+       ]
+      },
+      {
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/09/logement-g-1.jpg",
+       "kicker": "Gagner une ou deux lettres",
+       "title": "Le DPE « plus »",
+       "paras": [
+        "Le DPE standard propose des packs de travaux sans tenir compte de leur coût. Le DPE+ recherche les travaux les moins coûteux permettant de gagner une ou deux lettres, avec une étude personnalisée des différentes possibilités.",
+        "Exemple : pour une maison classée G, une isolation des combles pourrait suffire à quitter les lettres critiques F ou G et à rendre le logement de nouveau louable."
+       ]
+      },
+      {
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2021/10/resultat3-montant-1.png",
+       "kicker": "Nouvelle prestation depuis le 1er avril 2023",
+       "title": "L'audit énergétique réglementaire",
+       "paras": [
+        "L'audit devient progressivement obligatoire à la vente des logements en monopropriété classés F et G (1er avril 2023), E (1er janvier 2025) puis D (1er janvier 2034). Il complète le DPE en proposant à l'acquéreur des scénarios de travaux chiffrés et les aides mobilisables.",
+        "Cadre : loi n° 2021-1114 du 22 août 2021 (article L. 126-28-1 du CCH), arrêté et décret n° 2022-780 du 4 mai 2022. L'audit ne constitue pas une maîtrise d'œuvre."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "blocks",
+     "id": "diagnostics",
+     "eyebrow": "Les autres diagnostics",
+     "title": "Électricité, amiante, <em class=\"it\">surfaces, risques</em>",
+     "items": [
+      {
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/09/diag-elec.jpg",
+       "kicker": "Valable 3 ans en vente, 6 ans en location",
+       "title": "Le diagnostic électrique",
+       "paras": [
+        "Obligatoire depuis janvier 2009 pour les ventes et depuis juillet 2017 pour la signature d'un bail, pour les installations de plus de 15 ans. Il permet d'identifier, par contrôles visuels, essais et mesures, les anomalies pouvant menacer la sécurité des personnes.",
+        "L'objectif principal de ce diagnostic est d'assurer la sécurité des occupants."
+       ]
+      },
+      {
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2023/06/amiante.jpg",
+       "kicker": "Permis de construire avant le 1er juillet 1997",
+       "title": "Le diagnostic amiante",
+       "paras": [
+        "L'état d'amiante indique si des matériaux contenant de l'amiante sont présents dans un logement. Il doit être réalisé avant la mise en vente de tout bâtiment à usage d'habitation dont le permis date d'avant le 1er juillet 1997, et il est intégré au dossier de diagnostic technique (DDT).",
+        "Le diagnostiqueur examine les éléments susceptibles de contenir de l'amiante, avec analyses en laboratoire si nécessaire. Sans trace d'amiante, un diagnostic réalisé après le 1er janvier 2013 a une validité illimitée."
+       ]
+      },
+      {
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/10/mettrage-carrez.jpg",
+       "kicker": "Vente en copropriété · sans limite de validité",
+       "title": "Le métrage loi Carrez",
+       "paras": [
+        "Le diagnostic loi Carrez est obligatoire en cas de vente d'un bien faisant partie d'une copropriété : appartements, locaux commerciaux ou professionnels. Si la surface de l'acte dépasse de plus de 5 % la surface réelle, l'acquéreur peut demander un remboursement.",
+        "Il n'a pas de date d'expiration, mais doit être refait après des travaux qui modifient la surface."
+       ]
+      },
+      {
+       "kicker": "Location en résidence principale",
+       "title": "Le métrage loi Boutin",
+       "paras": [
+        "Le métrage loi Boutin mesure la surface habitable d'un logement loué en résidence principale, vide ou meublé. Combles non aménagés, caves, sous-sols, garages, terrasses et balcons sont exclus du calcul.",
+        "Sa validité est illimitée tant qu'aucuns travaux n'ont été effectués sur le bien."
+       ]
+      },
+      {
+       "kicker": "Valable 6 mois",
+       "title": "ERP : état des risques et pollution",
+       "paras": [
+        "L'état des risques et pollution informe le futur acquéreur ou locataire des risques auxquels le logement peut être exposé : plan de prévention des risques naturels, miniers ou technologiques, sismicité de niveau 2 à 5, radon de niveau 3.",
+        "Il doit être remis au prospect dès la première visite."
+       ]
+      },
+      {
+       "kicker": "Zones d'exposition au bruit des aéroports",
+       "title": "Le diagnostic bruit",
+       "paras": [
+        "Il informe l'acquéreur des nuisances sonores aériennes. Il est obligatoire pour un bien situé dans une zone dite d'exposition au bruit des aéroports : immeubles d'habitation ou mixtes, terrains constructibles."
+       ]
+      },
+      {
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/08/teletravail.jpg",
+       "kicker": "Pour les employeurs",
+       "title": "Le diagnostic télétravail",
+       "paras": [
+        "Même dans le cadre du télétravail, l'employeur est tenu d'assurer la sécurité de son employé. Un diagnostiqueur formé examine le tableau électrique et l'installation de la pièce dédiée, puis remet un rapport des anomalies, des risques et des mesures correctives."
+       ]
+      }
+     ],
+     "note": "Nous réalisons aussi le plomb et le diagnostic gaz. <a class=\"btn solid\" href=\"contact/\">Demander un devis</a>"
+    }
+   ]
+  },
+  {
+   "slug": "lieux-dinterventions",
+   "label": "Lieux d'interventions",
+   "title": "Lieux d'interventions",
+   "eyebrow": "Savoie · Haute-Savoie",
+   "lead": "Votre projet immobilier devrait bientôt se concrétiser ? Appelez-nous : nous vous guiderons et vous aiderons à faire le point sur vos obligations.",
+   "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/04/pexels-pixabay-416779.jpg",
+   "sections": [
+    {
+     "kind": "story",
+     "id": "demarche",
+     "eyebrow": "Propriétaire vendeur ou bailleur",
+     "title": "Du premier appel <em class=\"it\">au dossier de diagnostic technique</em>",
+     "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2021/07/dpe-3.png",
+     "alt": "Diagnostic de performance énergétique",
+     "paras": [
+      "Nous vous guiderons dans un premier temps et vous aiderons à faire le point sur vos obligations et les différents diagnostics à remettre au locataire ou à l'acheteur.",
+      "Nous pourrons ensuite convenir d'un rendez-vous à votre domicile afin de réaliser les contrôles prévus par la législation : DPE, loi Carrez, loi Boutin, état des risques et pollutions (ERP)…",
+      "Au terme de notre intervention, nous vous remettrons un dossier de diagnostic technique (DDT) à remettre au nouvel occupant du bien au moment de la transaction."
+     ]
+    },
+    {
+     "kind": "blocks",
+     "id": "secteurs",
+     "eyebrow": "Nos lieux d'interventions",
+     "title": "Deux départements, <em class=\"it\">sept secteurs</em>",
+     "items": [
+      {
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/04/pexels-francesco-ungaro-2937792.jpg",
+       "kicker": "73",
+       "title": "Savoie",
+       "list": [
+        "Autour d'Aix-les-Bains",
+        "Autour de Chambéry",
+        "Bauges",
+        "Combe de Savoie"
+       ]
+      },
+      {
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/04/pexels-pixabay-416779.jpg",
+       "kicker": "74",
+       "title": "Haute-Savoie",
+       "list": [
+        "Albanais",
+        "Grand Annecy",
+        "Genevois"
+       ]
+      }
+     ],
+     "note": "<a class=\"btn solid\" href=\"tel:+33635539613\">Appelez-nous : 06 35 53 96 13</a>"
+    }
+   ]
+  },
+  {
+   "slug": "actualites",
+   "label": "Actualités",
+   "title": "Actualités",
+   "eyebrow": "Le blog",
+   "lead": "Réglementation, aides à la rénovation, marché immobilier : nos articles.",
+   "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/10/erp.jpg",
+   "sections": [
+    {
+     "kind": "blog",
+     "id": "blog",
+     "eyebrow": "Actualités",
+     "title": "Les dernières <em class=\"it\">actualités</em>",
+     "lead": "Les articles publiés sur notre site.",
+     "step": 6,
+     "posts": [
+      {
+       "cat": "Rénovation",
+       "date": "12.10.2023",
+       "title": "Rénovation énergétique ! Journée Grand Lac Habitat « Je Rénove »",
+       "desc": "Journée gratuite d'information sur la rénovation énergétique, le samedi 14 octobre de 10h à 19h, au centre des congrès d'Aix-les-Bains.",
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2023/10/csm_affiche_journee_je_renove_-_paysage_ac31b4a7ff.png",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2023/10/12/renovation-energetique-journee-grand-lac-habitat-je-renove/"
+      },
+      {
+       "cat": "Marché immobilier",
+       "date": "12.07.2023",
+       "title": "Tendance et évolution du marché immo",
+       "desc": "Selon la chambre des notaires, le volume des transactions recule (-8,1 % sur un an fin février) et le marché du neuf traverse une crise.",
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2023/07/image.png",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2023/07/12/tendance-et-evolution-du-marche-immo/"
+      },
+      {
+       "cat": "Marché immobilier",
+       "date": "19.06.2023",
+       "title": "Comment réussir son achat immobilier ?",
+       "desc": "Le replay d'une émission de France Inter (15 juin 2023) sur l'accès à la propriété, alors que les banques sont devenues plus prudentes.",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2023/06/19/comment-reussir-son-achat-immobilier/"
+      },
+      {
+       "cat": "Réglementation",
+       "date": "19.06.2023",
+       "title": "Tableau récapitulatif des diagnostics obligatoires",
+       "desc": "Le tableau des diagnostics immobiliers obligatoires proposé par la FNAIM, disponible en PDF.",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2023/06/19/tableau-recapitulatif-des-diagnostics-obligatoires/"
+      },
+      {
+       "cat": "DPE",
+       "date": "26.03.2023",
+       "title": "Comment préparer son DPE pour qu'il soit le plus précis possible !",
+       "desc": "Le guide du ministère de la Transition écologique pour préparer son diagnostic de performance énergétique.",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2023/03/26/comment-preparer-son-dpe-pour-quil-soit-le-plus-precis-possible/"
+      },
+      {
+       "cat": "DPE",
+       "date": "20.02.2023",
+       "title": "Vers un DPE pour les locations courte durée ?",
+       "desc": "Une proposition de loi du Sénat (10 février 2023) prévoit un DPE et un seuil de performance énergétique pour les locations saisonnières.",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2023/02/20/vers-un-dpe-pour-les-locations-courte-duree/"
+      },
+      {
+       "cat": "Rénovation",
+       "date": "01.12.2022",
+       "title": "Le prêt Eco-PTZ et l'aide MaPrimeRénov' enfin cumulables",
+       "desc": "L'éco-prêt à taux zéro (jusqu'à 30 000 €) peut se cumuler avec MaPrimeRénov' pour financer le reste à charge des travaux.",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2022/12/01/le-pret-eco-ptz-et-laide-maprimerenov-enfin-cumulable/"
+      },
+      {
+       "cat": "DPE",
+       "date": "14.11.2022",
+       "title": "Sept amendes infligées à des agences immobilières du Maine-et-Loire pour des annonces illégales",
+       "desc": "Sept amendes administratives ont sanctionné des agences qui n'affichaient pas le DPE dans leurs annonces.",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2022/11/14/sept-amendes-infligees-a-des-agences-immobilieres-du-maine-et-loire-pour-des-annonces-illegales/"
+      },
+      {
+       "cat": "Réglementation",
+       "date": "07.10.2022",
+       "title": "Publication du décret « relatif à l'information des acquéreurs et des locataires sur les risques »",
+       "desc": "L'état des risques et pollutions (ERP) évolue, avec un nouveau critère lié au trait de côte et de nouvelles obligations d'information au 1er janvier 2023.",
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/10/erp.jpg",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2022/10/07/publication-du-decret-relatif-a-linformation-des-acquereurs-et-des-locataires-sur-les-risques/"
+      },
+      {
+       "cat": "DPE",
+       "date": "25.09.2022",
+       "title": "Le DPE « plus »",
+       "desc": "Une variante du DPE qui recherche les travaux les moins coûteux permettant de gagner une ou deux lettres de classement.",
+       "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/09/logement-g-1.jpg",
+       "url": "https://diagnosticthermiquedessavoies.wordpress.com/2022/09/25/le-dpe-plus/"
+      }
+     ],
+     "all": [
+      "Toutes les actualités",
+      "https://diagnosticthermiquedessavoies.wordpress.com/actualites/"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "partenaires",
+   "label": "Partenaires",
+   "title": "Partenaires",
+   "eyebrow": "Nous travaillons ensemble ou pour eux !",
+   "lead": "Agences immobilières, notaires, collectivités, formation et outils : ceux qui nous font confiance et avec qui nous travaillons.",
+   "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2022/04/pexels-francesco-ungaro-2937792.jpg",
+   "sections": [
+    {
+     "kind": "story",
+     "id": "fnaim",
+     "eyebrow": "Réseau professionnel",
+     "title": "Membre de la <em class=\"it\">CDI FNAIM</em>",
+     "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2023/03/logo-cdi-fnaim.jpg",
+     "alt": "Logo CDI FNAIM",
+     "paras": [
+      "Diagnostic thermique des Savoies est membre de la <a href=\"https://www.fnaim-diagnostic.com/\" target=\"_blank\" rel=\"noopener\" style=\"border-bottom:1px solid var(--gold)\">CDI FNAIM</a>, la chambre des diagnostiqueurs immobiliers de la FNAIM."
+     ]
+    },
+    {
+     "kind": "blocks",
+     "id": "reseau",
+     "eyebrow": "Nos partenaires",
+     "title": "Nous travaillons <em class=\"it\">ensemble</em>",
+     "items": [
+      {
+       "kicker": "Les agences dans les Bauges",
+       "title": "Agences immobilières",
+       "list": [
+        "<a href=\"https://www.iadfrance.fr/conseiller-immobilier/isabelle.garnier\" target=\"_blank\" rel=\"noopener\">IAD</a>, avec Isabelle Garnier",
+        "<a href=\"https://www.immo-parc.com/\" target=\"_blank\" rel=\"noopener\">Immo du Parc</a>, avec Stéphanie Bouvier Rolland"
+       ]
+      },
+      {
+       "kicker": "Dans le Genevois et les deux Savoies",
+       "title": "Gestion locative et ventes",
+       "list": [
+        "<a href=\"https://www.guy-hoquet.com/agence-immobiliere/valleiry\" target=\"_blank\" rel=\"noopener\">Guy Hoquet</a> (Genevois) : gestion locative et ventes",
+        "<a href=\"https://www.efficity.com/achat-immobilier/d_maison_haute-savoie_74/\" target=\"_blank\" rel=\"noopener\">Efficity</a>",
+        "<a href=\"https://dpe-annecy.fr/\" target=\"_blank\" rel=\"noopener\">dpe-annecy.fr</a>"
+       ]
+      },
+      {
+       "kicker": "Formation, outils, culture",
+       "title": "Nos autres partenaires",
+       "list": [
+        "<a href=\"https://www.abcidia-formation.fr/\" target=\"_blank\" rel=\"noopener\">Abcidia Formation</a> : formation",
+        "<a href=\"https://www.abcidia-certification.fr/\" target=\"_blank\" rel=\"noopener\">Abcidia Certification</a> : certification",
+        "<a href=\"https://www.liciel.fr/\" target=\"_blank\" rel=\"noopener\">Liciel</a> : logiciel",
+        "<a href=\"https://www.diagnostiqueur-immobilier.fr/actualites/\" target=\"_blank\" rel=\"noopener\">Diagactu</a> : actualités du métier",
+        "<a href=\"https://remonterletemps.ign.fr/\" target=\"_blank\" rel=\"noopener\">IGN Remonter le temps</a> : cartes anciennes",
+        "<a href=\"https://marineblaireculture.com/\" target=\"_blank\" rel=\"noopener\">Marine Blaire</a> : découvrir les lieux autrement"
+       ]
+      },
+      {
+       "kicker": "Ils nous font confiance",
+       "title": "Clients",
+       "list": [
+        "Mairie d'<a href=\"https://www.la-mairie.com/ecole\" target=\"_blank\" rel=\"noopener\">École en Bauges</a>",
+        "<a href=\"https://www.spiebatignolles.fr/\" target=\"_blank\" rel=\"noopener\">Spie Batignolles</a> : projets industriels",
+        "Notaires de <a href=\"https://giroudetassocies.notaires.fr/\" target=\"_blank\" rel=\"noopener\">Cusy</a> et du Châtelard",
+        "<a href=\"https://www.epfl73.fr/\" target=\"_blank\" rel=\"noopener\">EPFL Savoie</a>"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "contact",
+   "label": "Contacts",
+   "title": "Contacts",
+   "eyebrow": "Vous vendez ? Vous louez ?",
+   "lead": "Demandez votre devis : nous vous recontactons pour faire le point sur les diagnostics à réaliser.",
+   "img": "https://diagnosticthermiquedessavoies.wordpress.com/wp-content/uploads/2021/09/hand-with-pen-over-application-form-3.jpg",
+   "sections": [
+    {
+     "kind": "form",
+     "id": "devis",
+     "eyebrow": "Demander un devis",
+     "title": "Votre devis <em class=\"it\">personnalisé</em>",
+     "lead": "Indiquez le type de bien, sa surface, sa commune et s'il s'agit d'une vente ou d'une location : nous adaptons notre proposition à vos besoins.",
+     "email": "mikaellavorel@gmail.com",
+     "subject": "Demande de devis depuis le site Diagnostic thermique des Savoies",
+     "submit": "Soumettre",
+     "side": [
+      "Mikael Lavorel",
+      "Tél. : <a href=\"tel:+33635539613\">06 35 53 96 13</a>",
+      "E-mail : <a href=\"mailto:mikaellavorel@gmail.com\">mikaellavorel@gmail.com</a>",
+      "73340 Lescheraines, Savoie"
+     ],
+     "fields": [
+      {
+       "label": "Nom",
+       "required": true
+      },
+      {
+       "label": "Email",
+       "type": "email",
+       "required": true
+      },
+      {
+       "label": "Téléphone",
+       "type": "tel"
+      },
+      {
+       "label": "Message",
+       "type": "textarea",
+       "required": true
+      }
+     ]
+    },
+    {
+     "kind": "visit",
+     "id": "coordonnees",
+     "eyebrow": "Diagnostic thermique des Savoies",
+     "title": "Basés à Lescheraines, <em class=\"it\">au cœur des Bauges</em>",
+     "text": "Nous intervenons sur l'ensemble de la Savoie et de la Haute-Savoie.",
+     "rows": [
+      [
+       "Contact",
+       "Mikael Lavorel"
+      ],
+      [
+       "Téléphone",
+       "<a href=\"tel:+33635539613\">06 35 53 96 13</a>"
+      ],
+      [
+       "E-mail",
+       "<a href=\"mailto:mikaellavorel@gmail.com\">mikaellavorel@gmail.com</a>"
+      ],
+      [
+       "Adresse",
+       "73340 Lescheraines, Savoie"
+      ],
+      [
+       "Facebook",
+       "<a href=\"https://www.facebook.com/Diagnosticthermiquedessavoies\" target=\"_blank\" rel=\"noopener\">Diagnostic thermique des Savoies</a>"
+      ]
+     ],
+     "map_q": "73340 Lescheraines",
+     "cta": [
+      "Appeler",
+      "tel:+33635539613"
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Diagnostic thermique des Savoies, entreprise de diagnostic immobilier basée dans le massif des Bauges : diagnostics obligatoires avant-vente et avant location, audit énergétique réglementaire, en Savoie et en Haute-Savoie.",
+  "contact": [
+   "<a href=\"tel:+33635539613\">06 35 53 96 13</a>",
+   "<a href=\"mailto:mikaellavorel@gmail.com\">mikaellavorel@gmail.com</a>",
+   "73340 Lescheraines, Savoie"
+  ],
+  "legal": "Diagnostic thermique des Savoies · Membre de la CDI FNAIM",
+  "social": [
+   [
+    "facebook",
+    "https://www.facebook.com/Diagnosticthermiquedessavoies"
+   ]
+  ]
+ }
+}
