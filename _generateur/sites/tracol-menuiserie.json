@@ -1,0 +1,454 @@
+{
+ "slug": "tracol-menuiserie-d8f4ce",
+ "title": "Xavier Tracol — Menuiserie, agencement, ébénisterie au Puy-Sainte-Réparade (Aix-en-Provence)",
+ "description": "Xavier Tracol, artisan menuisier installé depuis plus de 30 ans au Puy-Sainte-Réparade (13) : menuiseries extérieures et intérieures, volets provençaux, escaliers, agencements, ébénisterie, restauration. Sur mesure, fabriqué en atelier.",
+ "brand": "Xavier Tracol",
+ "tagline": "Menuiserie · agencement · ébénisterie",
+ "monogram": "XT",
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f8f4ee",
+  "paper2": "#efe6d9",
+  "ink": "#2b231c",
+  "muted": "#6d6258",
+  "accent": "#8a5a2b",
+  "accent2": "#6e4520",
+  "gold": "#c49a5a",
+  "heroem": "#efd3ae",
+  "serif": "\"Fraunces\",Georgia,serif",
+  "sans": "\"DM Sans\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Artisan menuisier · Le Puy-Sainte-Réparade (13)",
+  "<a href=\"tel:+33442618773\">04 42 61 87 73</a> · <a href=\"tel:+33781327940\">07 81 32 79 40</a>"
+ ],
+ "home_label": "Accueil",
+ "nav": [],
+ "phead": "box",
+ "hero": {
+  "img": "https://static.wixstatic.com/media/a0109f_12388c37c686463cb8ca5e51373f47d7.jpg",
+  "eyebrow": "Menuiserie · agencement · ébénisterie",
+  "title": "Le bois, <em>sur mesure</em> depuis plus de 30 ans",
+  "lead": "Installé depuis plus de 30 ans, Xavier Tracol, artisan, réalise divers travaux de menuiserie et d'ébénisterie, conçus sur mesure et fabriqués en atelier.",
+  "cta1": [
+   "Demander un devis",
+   "contact/"
+  ],
+  "cta2": [
+   "04 42 61 87 73",
+   "tel:+33442618773"
+  ]
+ },
+ "figures": [
+  [
+   "30",
+   "ans et plus d'installation"
+  ],
+  [
+   "Sur mesure",
+   "fabriqué en atelier"
+  ],
+  [
+   "6",
+   "savoir-faire, du volet au meuble"
+  ],
+  [
+   "37",
+   "réalisations en photos"
+  ]
+ ],
+ "sections": [
+  {
+   "kind": "story",
+   "id": "bienvenue",
+   "eyebrow": "Bienvenue",
+   "title": "Attention, conseil <em class=\"it\">et compétence</em>",
+   "img": "https://static.wixstatic.com/media/a0109f_c122f469215a45ebbd391b86bec2bd89.jpg",
+   "alt": "Ébénisterie Xavier Tracol",
+   "paras": [
+    "Installé depuis plus de 30 ans, Xavier Tracol, artisan, réalise divers travaux de menuiserie et d'ébénisterie.",
+    "Chaque réalisation est conçue sur mesure et fabriquée en atelier, avec le même soin technique et esthétique.",
+    "Le bois, matériau naturel et chaleureux, est travaillé sous toutes ses formes pour offrir un large éventail de productions traditionnelles ou contemporaines.",
+    "Xavier Tracol vous apporte attention, conseil et compétence pour la mise en œuvre de vos projets."
+   ],
+   "sign": "Xavier Tracol"
+  },
+  {
+   "kind": "blocks",
+   "id": "savoir-faire",
+   "eyebrow": "Notre savoir-faire",
+   "title": "Le bois <em class=\"it\">sous toutes ses formes</em>",
+   "lead": "Menuiseries extérieures, menuiseries intérieures, escaliers, mezzanines, rampes débillardées, cuisines, salles de bain, bibliothèques, dressings, meubles, finitions diverses… et plus.",
+   "items": [
+    {
+     "kicker": "01",
+     "title": "Menuiseries extérieures & intérieures",
+     "img": "https://static.wixstatic.com/media/a0109f_c14088a78b3442a4a89a042ae027305f.jpg",
+     "alt": "Menuiseries extérieures & intérieures",
+     "paras": [
+      "Réalisation de tout type de volets, notamment volets provençaux à lames croisées avec clous retournés, équipés de zinc de protection contre les infiltrations d'eau de pluie.",
+      "Portes d'entrée : copies de portes anciennes et créations contemporaines, etc.",
+      "Fenêtres : fenêtres traditionnelles, fenêtres à double vitrage, volets intérieurs, etc.",
+      "Portes d'intérieur : fabrication traditionnelle à panneaux, portes contemporaines, etc."
+     ],
+     "link": [
+      "Voir les réalisations",
+      "#realisations"
+     ]
+    },
+    {
+     "kicker": "02",
+     "title": "Escaliers, rampes & mezzanines",
+     "img": "https://static.wixstatic.com/media/a0109f_5a00f2e9a1284614862d5332baa2325f.jpg",
+     "alt": "Escaliers, rampes & mezzanines",
+     "paras": [
+      "Réalisation de tout type d'escaliers, balustrades, rampes droites ou débillardées, échelles meunières, nez de marche, etc.",
+      "Réalisation de mezzanines."
+     ],
+     "link": [
+      "Voir les réalisations",
+      "#realisations"
+     ]
+    },
+    {
+     "kicker": "03",
+     "title": "Agencements intérieurs",
+     "img": "https://static.wixstatic.com/media/a0109f_12388c37c686463cb8ca5e51373f47d7.jpg",
+     "alt": "Agencements intérieurs",
+     "paras": [
+      "Aménagement de cuisines, salles de bain, dressings, agencements de placards et bureaux, etc."
+     ],
+     "link": [
+      "Voir les réalisations",
+      "#realisations"
+     ]
+    },
+    {
+     "kicker": "04",
+     "title": "Ébénisterie",
+     "img": "https://static.wixstatic.com/media/a0109f_8bef93a8cff2486e85de7a3ecc808ee6.jpg",
+     "alt": "Ébénisterie",
+     "paras": [
+      "Réalisations de bibliothèques, vitrines, tables et bureaux, structures de sièges et canapés, éléments décoratifs, décors sculptés, etc."
+     ],
+     "link": [
+      "Voir les réalisations",
+      "#realisations"
+     ]
+    },
+    {
+     "kicker": "05",
+     "title": "Restauration / Réparation",
+     "img": "https://static.wixstatic.com/media/a0109f_ed1b54709f73430bb68f06cbdfc4f632.jpg",
+     "alt": "Restauration / Réparation",
+     "paras": [
+      "Restauration de meubles, réparation de menuiseries intérieures ou extérieures, reprises et ajustements de menuiseries anciennes, etc."
+     ],
+     "link": [
+      "Voir les réalisations",
+      "#realisations"
+     ]
+    },
+    {
+     "kicker": "06",
+     "title": "Autres travaux",
+     "img": "https://static.wixstatic.com/media/a0109f_8d30b72679a7455facf32cc31107afac.jpg",
+     "alt": "Autres travaux",
+     "paras": [
+      "Tout projet nécessitant l'usage du bois ou de ses dérivés."
+     ],
+     "link": [
+      "Voir les réalisations",
+      "#realisations"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "gallery",
+   "id": "realisations",
+   "carousel": true,
+   "eyebrow": "Réalisations",
+   "title": "Fabriqué <em class=\"it\">en atelier</em>",
+   "lead": "Chaque réalisation est conçue sur mesure et fabriquée en atelier, avec le même soin technique et esthétique.",
+   "photos": [
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_3f8d30b4616d407780a7e55c0b8820ac.jpg",
+     "alt": "Menuiseries extérieures & intérieures",
+     "caption": "Menuiseries extérieures & intérieures"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_28e53f65ea2041c5b5c1b41d775a269f.jpg",
+     "alt": "Menuiseries extérieures & intérieures",
+     "caption": "Menuiseries extérieures & intérieures"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_16a097f50bef426ea8244e32c8109520.jpg",
+     "alt": "Menuiseries extérieures & intérieures",
+     "caption": "Menuiseries extérieures & intérieures"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_0f9983b70e5a44eb9ce3106826b518b5.jpg",
+     "alt": "Menuiseries extérieures & intérieures",
+     "caption": "Menuiseries extérieures & intérieures"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_c03bd91229494cb4ae1cd313d2d0beee.jpg",
+     "alt": "Escaliers, rampes & mezzanines",
+     "caption": "Escaliers, rampes & mezzanines"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_ca9aca147fb443029a328050c6d191db.jpg",
+     "alt": "Escaliers, rampes & mezzanines",
+     "caption": "Escaliers, rampes & mezzanines"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_8cd75c64e5f5440cb4d0a5e4bdde435a.jpg",
+     "alt": "Escaliers, rampes & mezzanines",
+     "caption": "Escaliers, rampes & mezzanines"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_247d211f813f494b8976e2da2a378a06.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_95efa098e13944dd921a45dd59a379a7.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_5b4e6c6a69a949d8807ff8819cef66e8.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_c06069c66d914d738a1bfecb1daca38b.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_6fa2f566ac204392b44f89e5867f24f0.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_bb8262a5244341a6acf5cc79fd775193.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_166fb96dcba64e858d3a206e887afbb6.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_d338e4aff22940b1b5bcc894e5a371fd.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_f20350615ef245e1aafa36a30f106745.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_1730b202823e4bb9956ebc5173574818.jpg",
+     "alt": "Agencements intérieurs",
+     "caption": "Agencements intérieurs"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_321952cc4e53429b97ab3c831ab29ad3.jpg",
+     "alt": "Ébénisterie",
+     "caption": "Ébénisterie"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_c122f469215a45ebbd391b86bec2bd89.jpg",
+     "alt": "Ébénisterie",
+     "caption": "Ébénisterie"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_c173e03a423142749650edc2cbc5f97f.jpg",
+     "alt": "Ébénisterie",
+     "caption": "Ébénisterie"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_cbe9c6ae676c4c9fac7161a21523fc33.jpg",
+     "alt": "Ébénisterie",
+     "caption": "Ébénisterie"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_a4dc5fce96ab433ca071ec76f7733675.jpg",
+     "alt": "Ébénisterie",
+     "caption": "Ébénisterie"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_ce7277d380d8444da67eac457766298a.jpg",
+     "alt": "Ébénisterie",
+     "caption": "Ébénisterie"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_a70535fef2164686876f87de5db75229.jpg",
+     "alt": "Ébénisterie",
+     "caption": "Ébénisterie"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_f55296ea9354448fa54da02035172a9a.jpg",
+     "alt": "Ébénisterie",
+     "caption": "Ébénisterie"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_ed1b54709f73430bb68f06cbdfc4f632.jpg",
+     "alt": "Restauration / Réparation",
+     "caption": "Restauration / Réparation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_240a3b969d8b4d2ebb9e0d3a99dd36e5.jpg",
+     "alt": "Restauration / Réparation",
+     "caption": "Restauration / Réparation"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_792442b93a1f4141944efe6fbadafffe.jpg",
+     "alt": "Autres travaux",
+     "caption": "Autres travaux"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_221c381e3b10473db7e89ff517674640.jpg",
+     "alt": "Autres travaux",
+     "caption": "Autres travaux"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_f72f1cc9ece64fcabb63fb9a2064da18.jpg",
+     "alt": "Autres travaux",
+     "caption": "Autres travaux"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_e4f61fe4b0ec4360861a8bcea060fbd6.jpg",
+     "alt": "Autres travaux",
+     "caption": "Autres travaux"
+    },
+    {
+     "full": "https://static.wixstatic.com/media/a0109f_f3c47bbda8094e19bd37e244fc10345d.jpg",
+     "alt": "Autres travaux",
+     "caption": "Autres travaux"
+    }
+   ]
+  },
+  {
+   "kind": "banner",
+   "img": "https://static.wixstatic.com/media/a0109f_95efa098e13944dd921a45dd59a379a7.jpg",
+   "eyebrow": "Traditionnel ou contemporain",
+   "title": "Un projet en bois ? <em>Parlons-en</em>",
+   "cta": [
+    "Demander un devis",
+    "contact/"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "contact",
+   "label": "Contact",
+   "title": "Contact",
+   "eyebrow": "Le Puy-Sainte-Réparade",
+   "lead": "Volets, portes, escaliers, cuisine, dressing, meuble : décrivez votre projet, Xavier Tracol vous recontacte.",
+   "img": "https://static.wixstatic.com/media/a0109f_28e53f65ea2041c5b5c1b41d775a269f.jpg",
+   "sections": [
+    {
+     "kind": "form",
+     "id": "devis",
+     "eyebrow": "Demander un devis",
+     "title": "Parlons de <em class=\"it\">votre projet</em>",
+     "lead": "Décrivez votre projet (type d'ouvrage, essence de bois, dimensions, commune) : Xavier Tracol vous recontacte pour en discuter.",
+     "email": "tracol.menuiserie@gmail.com",
+     "subject": "Demande de devis depuis le site Xavier Tracol Menuiserie",
+     "submit": "Envoyer",
+     "side": [
+      "Tél. : <a href=\"tel:+33442618773\">04 42 61 87 73</a>",
+      "Mobile : <a href=\"tel:+33781327940\">07 81 32 79 40</a>",
+      "E-mail : <a href=\"mailto:tracol.menuiserie@gmail.com\">tracol.menuiserie@gmail.com</a>",
+      "La Bastide du Plan, 2292 RD 561, 13610 Le Puy-Sainte-Réparade",
+      "<img src=\"https://static.wixstatic.com/media/a0109f_a09062dfafeb4c1d922341f889c90974.jpg\" alt=\"Xavier Tracol Menuiserie\" width=\"110\" height=\"78\" style=\"border-radius:8px\" referrerpolicy=\"no-referrer\">"
+     ],
+     "fields": [
+      {
+       "label": "Nom",
+       "required": true
+      },
+      {
+       "label": "Téléphone",
+       "type": "tel"
+      },
+      {
+       "label": "E-mail",
+       "type": "email",
+       "required": true
+      },
+      {
+       "label": "Commune des travaux"
+      },
+      {
+       "label": "Type de projet",
+       "type": "select",
+       "options": [
+        "Menuiseries extérieures & intérieures",
+        "Escaliers, rampes & mezzanines",
+        "Agencements intérieurs",
+        "Ébénisterie",
+        "Restauration / Réparation",
+        "Autres travaux"
+       ]
+      },
+      {
+       "label": "Votre message",
+       "type": "textarea",
+       "required": true
+      }
+     ]
+    },
+    {
+     "kind": "visit",
+     "id": "contact",
+     "eyebrow": "Coordonnées",
+     "title": "Xavier Tracol <em class=\"it\">Menuiserie</em>",
+     "text": "Menuiserie, agencement, ébénisterie : fabrication sur mesure en atelier.",
+     "rows": [
+      [
+       "Adresse",
+       "La Bastide du Plan<br>2292 RD 561<br>13610 Le Puy-Sainte-Réparade"
+      ],
+      [
+       "Téléphone",
+       "<a href=\"tel:+33442618773\">04 42 61 87 73</a>"
+      ],
+      [
+       "Mobile",
+       "<a href=\"tel:+33781327940\">07 81 32 79 40</a>"
+      ],
+      [
+       "E-mail",
+       "<a href=\"mailto:tracol.menuiserie@gmail.com\">tracol.menuiserie@gmail.com</a>"
+      ]
+     ],
+     "cta": [
+      "Appeler l'atelier",
+      "tel:+33442618773"
+     ],
+     "map_q": "2292 RD 561, 13610 Le Puy-Sainte-Réparade"
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Xavier Tracol, artisan menuisier installé depuis plus de 30 ans : menuiseries extérieures et intérieures, escaliers, agencements, ébénisterie, restauration. Sur mesure, fabriqué en atelier.",
+  "contact": [
+   "<a href=\"tel:+33442618773\">04 42 61 87 73</a>",
+   "<a href=\"tel:+33781327940\">07 81 32 79 40</a>",
+   "<a href=\"mailto:tracol.menuiserie@gmail.com\">tracol.menuiserie@gmail.com</a>",
+   "La Bastide du Plan, 2292 RD 561, 13610 Le Puy-Sainte-Réparade"
+  ],
+  "legal": "Xavier Tracol Menuiserie · La Bastide du Plan, 2292 RD 561, 13610 Le Puy-Sainte-Réparade"
+ }
+}
