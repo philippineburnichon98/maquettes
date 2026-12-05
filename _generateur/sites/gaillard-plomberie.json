@@ -1,0 +1,398 @@
+{
+ "slug": "gaillard-plomberie-4ca8aa",
+ "title": "Entreprise Gaillard — Plombier chauffagiste à Charly (69390), au sud de Lyon",
+ "description": "Entreprise Gaillard, plombier chauffagiste à Charly (69390), au sud de Lyon, depuis 1996 : plomberie, sanitaire, chauffage, pompe à chaleur, climatisation, puits, dépannage. Certifiée RGE, Handibat, PGN/PGP. Intervention dans un rayon de 40 km.",
+ "brand": "Entreprise Gaillard",
+ "tagline": "Plomberie · Chauffage · Charly (69)",
+ "monogram": "EG",
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f6f8fa",
+  "paper2": "#e6edf3",
+  "ink": "#16232f",
+  "muted": "#56636f",
+  "accent": "#1d5fa0",
+  "accent2": "#164a7d",
+  "gold": "#e0862f",
+  "heroem": "#ffd6a8",
+  "serif": "\"Archivo\",system-ui,sans-serif",
+  "sans": "\"DM Sans\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Plomberie · chauffage · climatisation — Charly, sud de Lyon",
+  "<a href=\"tel:+33680748059\">06 80 74 80 59</a>",
+  "<a href=\"tel:+33472301785\">04 72 30 17 85</a>"
+ ],
+ "home_label": "Présentation",
+ "nav": [],
+ "phead": "box",
+ "hero": {
+  "img": "https://v-images.cdnsw.com/Nouveau_dossier/7gngf/salle_bain.jpg?s=YqFCl3Y=&webp_compatible=1",
+  "eyebrow": "Plombier chauffagiste · Charly (69390)",
+  "title": "Plomberie et chauffage <em>dans les règles de l'art</em>",
+  "lead": "Entreprise dynamique et réactive de plomberie, chauffage, climatisation, sanitaire, puits et dépannage, au sud de Lyon depuis 1996. En neuf comme en rénovation.",
+  "cta1": [
+   "Demander un devis",
+   "contact/"
+  ],
+  "cta2": [
+   "06 80 74 80 59",
+   "tel:+33680748059"
+  ]
+ },
+ "figures": [
+  [
+   "1996",
+   "création de l'entreprise"
+  ],
+  [
+   "40 km",
+   "rayon d'intervention"
+  ],
+  [
+   "RGE",
+   "QualiPAC · Handibat · PGN/PGP"
+  ],
+  [
+   "Lun–ven",
+   "7h30–12h et 13h30–19h"
+  ]
+ ],
+ "parcours_eyebrow": "Le site",
+ "parcours_title": "Tout savoir sur <em>l'Entreprise Gaillard</em>",
+ "sections": [
+  {
+   "kind": "story",
+   "id": "presentation",
+   "eyebrow": "Présentation",
+   "title": "Une entreprise née <em class=\"it\">en octobre 1996</em>",
+   "img": "https://v-images.cdnsw.com/Nouveau_dossier/7gnic/plancher_chauffant_rafraichissant.jpg?s=YqFFmnA=&webp_compatible=1",
+   "alt": "Plancher chauffant rafraîchissant",
+   "paras": [
+    "L'entreprise Gaillard est une entreprise née en octobre 1996, inscrite à la Chambre des métiers du Rhône en tant qu'artisan*.",
+    "Cette entreprise dynamique et réactive, de plomberie, chauffage, climatisation, sanitaire, travaux sur puits, centrale d'aspiration et dépannage, est située à Charly, au sud de Lyon.",
+    "Cette dernière vous créera vos installations dans les règles de l'art et de la sécurité, en neuf comme en rénovation.",
+    "L'entreprise Gaillard est certifiée RGE, Handibat et PGN/PGP (professionnel du gaz naturel et propane**).",
+    "<small>* La qualité d'artisan est pour vous la garantie de travaux réalisés par une personne diplômée. ** Professionnel du gaz est une qualité de travail qui repose sur une formation continue à la réglementation gaz.</small>"
+   ],
+   "logos": [
+    [
+     "https://v-images.cdnsw.com/Root/exds1/logo-QualiPAC-2021-RGE-png.png?s=YqFDkHA=&webp_compatible=1",
+     "QualiPAC RGE"
+    ],
+    [
+     "https://v-images.cdnsw.com/Nouveau_dossier/7gmzo/gaz_pro.jpg?s=YqFAkHg=&webp_compatible=1",
+     "Professionnel du gaz"
+    ],
+    [
+     "https://v-images.cdnsw.com/Root/cqix5/telecharger.jpg?s=YqFAm3g=&webp_compatible=1",
+     "Label"
+    ],
+    [
+     "https://v-images.cdnsw.com/Root/7gmyt/artpng.png?s=YqFAlnA=&webp_compatible=1",
+     "Label"
+    ]
+   ]
+  },
+  {
+   "kind": "features",
+   "id": "interventions",
+   "eyebrow": "Interventions",
+   "title": "Du dépannage <em class=\"it\">à l'installation complète</em>",
+   "lead": "Pour les particuliers, les entreprises et les industries, dans un rayon de 40 km autour de Charly.",
+   "items": [
+    [
+     "Plomberie sanitaire",
+     "Fuites d'eau et de gaz, débouchage, recherche de fuites, chauffe-eau, salles de bain et cuisines."
+    ],
+    [
+     "Chauffage",
+     "Entretien, dépannage et création d'installation complète : chaudières, pompe à chaleur, plancher chauffant."
+    ],
+    [
+     "Puits et pluie",
+     "Réparation et création du réseau, traitement d'eau et adoucisseur."
+    ],
+    [
+     "Maintenance",
+     "Désembouage des réseaux de chauffage, entretien de chaudières et de fontaines à eau glacée."
+    ]
+   ]
+  },
+  {
+   "kind": "gallery",
+   "id": "apercu",
+   "eyebrow": "Photos",
+   "title": "Nos chantiers <em class=\"it\">en images</em>",
+   "photos": [
+    {
+     "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u20/photo.JPG?s=YqFFlHg=&webp_compatible=1",
+     "alt": "Chantier de l'Entreprise Gaillard"
+    },
+    {
+     "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u29/photo1.JPG?s=YqFFlHg=&webp_compatible=1",
+     "alt": "Chantier de l'Entreprise Gaillard"
+    },
+    {
+     "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u2d/photo3.JPG?s=YqFFkXU=&webp_compatible=1",
+     "alt": "Chantier de l'Entreprise Gaillard"
+    },
+    {
+     "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u2i/photo4.JPG?s=YqFFlHg=&webp_compatible=1",
+     "alt": "Chantier de l'Entreprise Gaillard"
+    }
+   ],
+   "cta": [
+    "Voir toutes les photos",
+    "photos/"
+   ]
+  },
+  {
+   "kind": "banner",
+   "img": "https://v-images.cdnsw.com/Nouveau_dossier/7gnk8/robinet_mitigeur_lumineux_riviera.jpg?s=YqFAlnA=&webp_compatible=1",
+   "eyebrow": "Charly · sud de Lyon · 40 km",
+   "title": "Une fuite, une chaudière, un projet ? <em>Appelez-nous</em>",
+   "cta": [
+    "06 80 74 80 59",
+    "tel:+33680748059"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "interventions",
+   "label": "Interventions",
+   "title": "Interventions",
+   "eyebrow": "Plomberie · chauffage · puits · maintenance",
+   "lead": "Entretien, dépannage et création d'installations complètes, en neuf comme en rénovation.",
+   "img": "https://v-images.cdnsw.com/Nouveau_dossier/7gnic/plancher_chauffant_rafraichissant.jpg?s=YqFFmnA=&webp_compatible=1",
+   "sections": [
+    {
+     "kind": "blocks",
+     "id": "interventions",
+     "eyebrow": "Interventions",
+     "title": "Ce que nous <em class=\"it\">réalisons</em>",
+     "items": [
+      {
+       "title": "Plomberie sanitaire",
+       "img": "https://v-images.cdnsw.com/Nouveau_dossier/7gngf/salle_bain.jpg?s=YqFCl3Y=&webp_compatible=1",
+       "alt": "Salle de bain",
+       "list": [
+        "Fuite d'eau et de gaz",
+        "Débouchage de canalisations",
+        "Recherche de fuites",
+        "Pose de chauffe-eau électrique, à gaz, thermodynamique et hydraulique (échangeurs sanitaires)",
+        "Réalisation de salle de bain, de salle d'eau ou de cuisine, avec salle d'exposition : de nombreux choix de meubles, de robinetteries et de radiateurs"
+       ]
+      },
+      {
+       "title": "Chauffage",
+       "img": "https://v-images.cdnsw.com/Nouveau_dossier/7gnic/plancher_chauffant_rafraichissant.jpg?s=YqFFmnA=&webp_compatible=1",
+       "alt": "Plancher chauffant rafraîchissant",
+       "paras": [
+        "Entretien, dépannage et création d'installation complète."
+       ],
+       "list": [
+        "Chaudières gaz (butane, propane et gaz naturel), fioul et bois",
+        "Fourneaux bouilleurs, poêles à bois et à fioul",
+        "Pompe à chaleur",
+        "Chauffage individuel gaz (style Auer)",
+        "Radiateurs",
+        "Plancher chauffant",
+        "Régulation complète hydraulique et thermique"
+       ]
+      },
+      {
+       "title": "Puits et pluie",
+       "img": "https://v-images.cdnsw.com/Nouveau_dossier/7gnk8/robinet_mitigeur_lumineux_riviera.jpg?s=YqFAlnA=&webp_compatible=1",
+       "alt": "Robinet mitigeur lumineux Riviera",
+       "list": [
+        "Réparation et création du réseau",
+        "Traitement d'eau et adoucisseur"
+       ]
+      },
+      {
+       "title": "Maintenance",
+       "list": [
+        "Désembouage des réseaux de chauffage",
+        "Entretien de chaudières et de fontaines à eau glacée"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "banner",
+     "img": "https://v-images.cdnsw.com/Nouveau_dossier/7gngf/salle_bain.jpg?s=YqFCl3Y=&webp_compatible=1",
+     "eyebrow": "Devis",
+     "title": "Parlons de <em>vos travaux</em>",
+     "cta": [
+      "Demander un devis",
+      "contact/"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "photos",
+   "label": "Photos",
+   "title": "Photos",
+   "eyebrow": "Réalisations et matériel",
+   "lead": "Quelques chantiers de l'Entreprise Gaillard et du matériel que nous installons.",
+   "img": "https://v-images.cdnsw.com/Nouveau_dossier/93u20/photo.JPG?s=YqFFlHg=&webp_compatible=1",
+   "sections": [
+    {
+     "kind": "gallery",
+     "id": "photos",
+     "eyebrow": "Photos",
+     "title": "Nos chantiers <em class=\"it\">en images</em>",
+     "photos": [
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u20/photo.JPG?s=YqFFlHg=&webp_compatible=1",
+       "alt": "Chantier de l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u29/photo1.JPG?s=YqFFlHg=&webp_compatible=1",
+       "alt": "Chantier de l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u2d/photo3.JPG?s=YqFFkXU=&webp_compatible=1",
+       "alt": "Chantier de l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u2i/photo4.JPG?s=YqFFlHg=&webp_compatible=1",
+       "alt": "Chantier de l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u2l/photo5.JPG?s=YqFFlHg=&webp_compatible=1",
+       "alt": "Chantier de l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u2o/photo6.JPG?s=YqFFlHg=&webp_compatible=1",
+       "alt": "Chantier de l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u2u/photo7.JPG?s=YqFFlHg=&webp_compatible=1",
+       "alt": "Chantier de l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u2x/photo8.JPG?s=YqFFlHg=&webp_compatible=1",
+       "alt": "Chantier de l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u0d/07832455_PVI_0001_A167250_PS.jpg?s=YqFFkXU=&webp_compatible=1",
+       "alt": "Matériel installé par l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u0z/07832455_PVI_0001_A167560_PS.jpg?s=YqFFkXU=&webp_compatible=1",
+       "alt": "Matériel installé par l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u17/07832455_PVI_0001_A629620_PS.jpg?s=YqFFkXU=&webp_compatible=1",
+       "alt": "Matériel installé par l'Entreprise Gaillard"
+      },
+      {
+       "full": "https://v-images.cdnsw.com/Nouveau_dossier/93u1j/07832455_PVI_0001_HOME.jpg?s=YqFFkXU=&webp_compatible=1",
+       "alt": "Matériel installé par l'Entreprise Gaillard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "contact",
+   "label": "Contact",
+   "title": "Contact",
+   "eyebrow": "Charly · sud de Lyon",
+   "lead": "Une fuite, une chaudière à entretenir, une salle de bain à créer ? Appelez-nous ou décrivez vos travaux.",
+   "img": "https://v-images.cdnsw.com/Nouveau_dossier/7gnk8/robinet_mitigeur_lumineux_riviera.jpg?s=YqFAlnA=&webp_compatible=1",
+   "sections": [
+    {
+     "kind": "form",
+     "id": "devis",
+     "eyebrow": "Demander un devis",
+     "title": "Décrivez-nous <em class=\"it\">vos travaux</em>",
+     "lead": "Plomberie, chauffage, pompe à chaleur, puits, entretien : indiquez la commune et la nature des travaux, nous vous recontactons.",
+     "email": "tgplombier@gmail.com",
+     "subject": "Demande de devis depuis le site Entreprise Gaillard",
+     "submit": "Envoyer ma demande",
+     "side": [
+      "Tél. : <a href=\"tel:+33680748059\">06 80 74 80 59</a>",
+      "Tél./fax : <a href=\"tel:+33472301785\">04 72 30 17 85</a>",
+      "E-mail : <a href=\"mailto:tgplombier@gmail.com\">tgplombier@gmail.com</a>",
+      "208 chemin des Flachères, 69390 Charly",
+      "Du lundi au vendredi, 7h30–12h et 13h30–19h"
+     ],
+     "fields": [
+      {
+       "label": "Nom",
+       "required": true
+      },
+      {
+       "label": "Téléphone",
+       "type": "tel",
+       "required": true
+      },
+      {
+       "label": "E-mail",
+       "type": "email"
+      },
+      {
+       "label": "Commune des travaux"
+      },
+      {
+       "label": "Vos travaux (plomberie, chauffage, dépannage, entretien…)",
+       "type": "textarea",
+       "required": true
+      }
+     ]
+    },
+    {
+     "kind": "visit",
+     "id": "contact",
+     "eyebrow": "Contact",
+     "title": "Entreprise Gaillard, <em class=\"it\">Charly</em>",
+     "text": "Plomberie, chauffage, climatisation, sanitaire, puits et dépannage, dans un rayon de 40 km au sud de Lyon.",
+     "rows": [
+      [
+       "Adresse",
+       "208 chemin des Flachères<br>69390 Charly"
+      ],
+      [
+       "Téléphone",
+       "<a href=\"tel:+33680748059\">06 80 74 80 59</a>"
+      ],
+      [
+       "Tél./fax",
+       "<a href=\"tel:+33472301785\">04 72 30 17 85</a>"
+      ],
+      [
+       "E-mail",
+       "<a href=\"mailto:tgplombier@gmail.com\">tgplombier@gmail.com</a>"
+      ],
+      [
+       "Horaires",
+       "Du lundi au vendredi<br>7h30–12h et 13h30–19h"
+      ]
+     ],
+     "cta": [
+      "Nous appeler",
+      "tel:+33680748059"
+     ],
+     "map_q": "208 chemin des Flachères, 69390 Charly"
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Entreprise Gaillard, plombier chauffagiste à Charly (69390), au sud de Lyon, depuis 1996 : plomberie, sanitaire, chauffage, climatisation, puits, centrale d'aspiration et dépannage, dans un rayon de 40 km.",
+  "contact": [
+   "<a href=\"tel:+33680748059\">06 80 74 80 59</a>",
+   "<a href=\"tel:+33472301785\">04 72 30 17 85</a> (tél./fax)",
+   "<a href=\"mailto:tgplombier@gmail.com\">tgplombier@gmail.com</a>",
+   "208 chemin des Flachères, 69390 Charly"
+  ],
+  "legal": "Entreprise Gaillard · artisan inscrit à la Chambre des métiers du Rhône · certifiée RGE (QualiPAC), Handibat, PGN/PGP · 69390 Charly"
+ }
+}
