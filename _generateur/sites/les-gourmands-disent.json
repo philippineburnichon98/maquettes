@@ -1,0 +1,938 @@
+{
+ "slug": "les-gourmands-disent-a5c047",
+ "title": "Les Gourmands Disent… — Restaurant et salon de thé à L'Arbresle (69)",
+ "description": "Les Gourmands Disent…, restaurant de cuisine lyonnaise et traditionnelle, fait maison, et salon de thé dans les rues piétonnes de L'Arbresle (69210). Du mardi au samedi, 7h15 – 19h non-stop.",
+ "brand": "Les Gourmands Disent…",
+ "tagline": "Restaurant · Salon de thé · L'Arbresle",
+ "monogram": "GD",
+ "logo": {
+  "src": "https://www.lesgourmandsdisent69.fr/s/img/emotionheader.png?1761239998.846px.170px",
+  "alt": "Les Gourmands Disent… L'Arbresle",
+  "height": 52
+ },
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#faf5ef",
+  "paper2": "#f1e6d9",
+  "ink": "#2b1f1c",
+  "muted": "#6e605a",
+  "accent": "#a63a4b",
+  "accent2": "#842d3b",
+  "gold": "#c99a55",
+  "heroem": "#f2c6b8",
+  "serif": "\"Playfair Display\",Georgia,serif",
+  "sans": "\"DM Sans\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Du mardi au samedi · 7h15 – 19h non-stop",
+  "<a href=\"tel:+33478332693\">04 78 33 26 93</a>"
+ ],
+ "home_label": "Accueil",
+ "nav": [],
+ "hero": {
+  "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2498069560.jpg?t=1761238656",
+  "eyebrow": "Restaurant · Salon de thé · L'Arbresle",
+  "title": "Cuisine lyonnaise, <em>faite maison</em>",
+  "lead": "Dans les rues piétonnes de L'Arbresle, Régine et Grégory, le chef, vous proposent une cuisine lyonnaise et traditionnelle avec des produits frais et de saison. L'après-midi, place au salon de thé.",
+  "cta1": [
+   "Réserver une table",
+   "#reserver"
+  ],
+  "cta2": [
+   "04 78 33 26 93",
+   "tel:+33478332693"
+  ]
+ },
+ "figures": [
+  [
+   "36",
+   "thés chauds et glacés à la carte"
+  ],
+  [
+   "2",
+   "terrasses : rue piétonne et cour intérieure"
+  ],
+  [
+   "7h15",
+   "à 19h non-stop, du mardi au samedi"
+  ],
+  [
+   "14 €",
+   "le plat du jour"
+  ]
+ ],
+ "parcours_eyebrow": "La maison",
+ "parcours_title": "Bienvenue chez <em>Les Gourmands Disent…</em>",
+ "sections": [
+  {
+   "kind": "story",
+   "id": "restaurant",
+   "eyebrow": "Le restaurant",
+   "title": "Cuisine lyonnaise <em class=\"it\">et traditionnelle</em>",
+   "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2498069560.jpg?t=1761238656",
+   "alt": "Les Gourmands Disent… à L'Arbresle",
+   "paras": [
+    "Dans les rues piétonnes de L'Arbresle, Les Gourmands Disent… vous accueillent dans un cadre moderne, coloré et raffiné.",
+    "Régine et Grégory, le chef, vous proposent une cuisine lyonnaise et traditionnelle, préparée avec des produits frais et de saison, issus de producteurs et commerçants locaux.",
+    "Nos plats sont élaborés sur place à partir de produits bruts et frais."
+   ],
+   "sign": "Régine et Grégory",
+   "logos": [
+    [
+     "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2462721763.jpg?t=1451386556",
+     "Fait maison"
+    ]
+   ]
+  },
+  {
+   "kind": "menu",
+   "id": "formules",
+   "eyebrow": "Nos formules",
+   "title": "La cuisine <em class=\"it\">du chef Grégory</em>",
+   "lead": "Trois formules vous sont proposées chaque jour par notre chef Grégory. Nos entrées, plats et desserts changent tous les jours.",
+   "sections": [
+    {
+     "title": "Chaque jour",
+     "items": [
+      [
+       "Plat du jour",
+       "14,00 €",
+       "Le plat de l'ardoise, qui change tous les jours"
+      ],
+      [
+       "Formule du jour",
+       "17,50 €",
+       "Entrée + plat, ou plat + dessert"
+      ],
+      [
+       "Menu du jour",
+       "21,00 €",
+       "Entrée + plat + fromage ou dessert"
+      ]
+     ]
+    },
+    {
+     "title": "Les spécialités de la maison",
+     "items": [
+      [
+       "Salade des Gourmands Disent…",
+       "18,00 €",
+       "Tarte salée avec salade"
+      ],
+      [
+       "Le Cale-Faim des Gourmands Disent…",
+       "21,00 €",
+       "Camembert fondu accompagné de pommes de terre, salade et jambon de pays. En hiver uniquement, sur réservation"
+      ]
+     ]
+    }
+   ],
+   "note": "Fait maison : Nos plats sont élaborés sur place à partir de produits bruts et frais. Cuisine lyonnaise et traditionnelle, produits frais et de saison de producteurs et commerçants locaux.",
+   "aside": {
+    "eyebrow": "Le menu du jour",
+    "title": "Menu du jour",
+    "big": "21,00 €",
+    "text": "Les entrées, plats et desserts changent tous les jours, selon le marché.",
+    "courses": [
+     [
+      "Entrée",
+      "L'entrée du jour"
+     ],
+     [
+      "Plat",
+      "Le plat du jour"
+     ],
+     [
+      "Fromage ou dessert",
+      "Au choix"
+     ]
+    ],
+    "items": [
+     [
+      "Plat du jour",
+      "14,00 €"
+     ],
+     [
+      "Formule du jour (entrée + plat ou plat + dessert)",
+      "17,50 €"
+     ],
+     [
+      "Menu du jour",
+      "21,00 €"
+     ]
+    ],
+    "cta": [
+     "Réserver une table",
+     "#reserver"
+    ]
+   }
+  },
+  {
+   "kind": "gallery",
+   "id": "photos",
+   "eyebrow": "En images",
+   "title": "Les Gourmands <em class=\"it\">Disent…</em>",
+   "carousel": true,
+   "photos": [
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054182.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054183.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054184.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054185.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054186.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054187.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054188.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054189.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054190.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054191.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054192.jpg",
+     "alt": "Les Gourmands Disent…"
+    },
+    {
+     "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/thumb_2473054193.jpg",
+     "alt": "Les Gourmands Disent…"
+    }
+   ]
+  },
+  {
+   "kind": "banner",
+   "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2498069561.jpg?t=1761238502",
+   "eyebrow": "L'après-midi, salon de thé",
+   "title": "Desserts maison, <em>thés et chocolats</em>",
+   "cta": [
+    "La carte du salon",
+    "salon-de-the/"
+   ]
+  },
+  {
+   "kind": "resaform",
+   "id": "reserver",
+   "eyebrow": "Réservation",
+   "title": "Réservez <em class=\"it\">votre table</em>",
+   "lead": "Du mardi au samedi, de 7h15 à 19h non-stop. Choisissez votre jour et votre heure pour le déjeuner : le restaurant vous confirme la réservation.",
+   "hours": [
+    "11:45",
+    "12:00",
+    "12:15",
+    "12:30",
+    "12:45",
+    "13:00",
+    "13:15",
+    "13:30"
+   ],
+   "days": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "email": "restaurant@lesgourmandsdisent69.fr",
+   "tel": "+33478332693",
+   "phone": "04 78 33 26 93",
+   "brand": "Les Gourmands Disent…",
+   "max": 30,
+   "note": "Le Cale-Faim (en hiver) se commande sur réservation : précisez-le dans votre message."
+  },
+  {
+   "kind": "visit",
+   "id": "plan-d-acces",
+   "eyebrow": "Plan d'accès",
+   "title": "Dans les rues piétonnes <em class=\"it\">de L'Arbresle</em>",
+   "text": "Nous vous accueillons du mardi au samedi, de 7h15 à 19h non-stop.",
+   "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2417764048.png?t=1761236855",
+   "alt": "Nos horaires",
+   "rows": [
+    [
+     "Adresse",
+     "17, rue Pierre Brossolette<br>69210 L'Arbresle"
+    ],
+    [
+     "Horaires",
+     "Du mardi au samedi<br>7h15 – 19h non-stop"
+    ],
+    [
+     "Téléphone",
+     "<a href=\"tel:+33478332693\">04 78 33 26 93</a>"
+    ],
+    [
+     "E-mail",
+     "<a href=\"mailto:restaurant@lesgourmandsdisent69.fr\">restaurant@lesgourmandsdisent69.fr</a>"
+    ]
+   ],
+   "cta": [
+    "Itinéraire",
+    "https://www.google.com/maps/search/?api=1&query=45.835858,4.617243"
+   ],
+   "map_q": "17 rue Pierre Brossolette, 69210 L'Arbresle"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "nos-formules",
+   "label": "Nos formules",
+   "title": "Nos formules",
+   "eyebrow": "Fait maison",
+   "lead": "Trois formules vous sont proposées chaque jour par notre chef Grégory.",
+   "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2498069560.jpg?t=1761238656",
+   "sections": [
+    {
+     "kind": "menu",
+     "id": "formules",
+     "eyebrow": "Nos formules",
+     "title": "La cuisine <em class=\"it\">du chef Grégory</em>",
+     "lead": "Trois formules vous sont proposées chaque jour par notre chef Grégory. Nos entrées, plats et desserts changent tous les jours.",
+     "sections": [
+      {
+       "title": "Chaque jour",
+       "items": [
+        [
+         "Plat du jour",
+         "14,00 €",
+         "Le plat de l'ardoise, qui change tous les jours"
+        ],
+        [
+         "Formule du jour",
+         "17,50 €",
+         "Entrée + plat, ou plat + dessert"
+        ],
+        [
+         "Menu du jour",
+         "21,00 €",
+         "Entrée + plat + fromage ou dessert"
+        ]
+       ]
+      },
+      {
+       "title": "Les spécialités de la maison",
+       "items": [
+        [
+         "Salade des Gourmands Disent…",
+         "18,00 €",
+         "Tarte salée avec salade"
+        ],
+        [
+         "Le Cale-Faim des Gourmands Disent…",
+         "21,00 €",
+         "Camembert fondu accompagné de pommes de terre, salade et jambon de pays. En hiver uniquement, sur réservation"
+        ]
+       ]
+      }
+     ],
+     "note": "Fait maison : Nos plats sont élaborés sur place à partir de produits bruts et frais. Cuisine lyonnaise et traditionnelle, produits frais et de saison de producteurs et commerçants locaux.",
+     "aside": {
+      "eyebrow": "Le menu du jour",
+      "title": "Menu du jour",
+      "big": "21,00 €",
+      "text": "Les entrées, plats et desserts changent tous les jours, selon le marché.",
+      "courses": [
+       [
+        "Entrée",
+        "L'entrée du jour"
+       ],
+       [
+        "Plat",
+        "Le plat du jour"
+       ],
+       [
+        "Fromage ou dessert",
+        "Au choix"
+       ]
+      ],
+      "items": [
+       [
+        "Plat du jour",
+        "14,00 €"
+       ],
+       [
+        "Formule du jour (entrée + plat ou plat + dessert)",
+        "17,50 €"
+       ],
+       [
+        "Menu du jour",
+        "21,00 €"
+       ]
+      ],
+      "cta": [
+       "Réserver une table",
+       "#reserver"
+      ]
+     }
+    },
+    {
+     "kind": "story",
+     "id": "fait-maison",
+     "eyebrow": "Fait maison",
+     "title": "Des produits bruts <em class=\"it\">et frais</em>",
+     "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2462721763.jpg?t=1451386556",
+     "alt": "Fait maison",
+     "paras": [
+      "Nos plats sont élaborés sur place à partir de produits bruts et frais.",
+      "Nos entrées, plats et desserts changent tous les jours.",
+      "Produits frais et de saison, issus de producteurs et commerçants locaux."
+     ]
+    },
+    {
+     "kind": "resaform",
+     "id": "reserver",
+     "eyebrow": "Réservation",
+     "title": "Réservez <em class=\"it\">votre table</em>",
+     "lead": "Du mardi au samedi, de 7h15 à 19h non-stop. Choisissez votre jour et votre heure pour le déjeuner : le restaurant vous confirme la réservation.",
+     "hours": [
+      "11:45",
+      "12:00",
+      "12:15",
+      "12:30",
+      "12:45",
+      "13:00",
+      "13:15",
+      "13:30"
+     ],
+     "days": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "email": "restaurant@lesgourmandsdisent69.fr",
+     "tel": "+33478332693",
+     "phone": "04 78 33 26 93",
+     "brand": "Les Gourmands Disent…",
+     "max": 30,
+     "note": "Le Cale-Faim (en hiver) se commande sur réservation : précisez-le dans votre message."
+    }
+   ]
+  },
+  {
+   "slug": "salon-de-the",
+   "label": "Salon de thé",
+   "title": "Notre salon de thé",
+   "eyebrow": "Tous les après-midi",
+   "lead": "Chaque après-midi, le restaurant se transforme en salon de thé, pour une pause sucrée en famille ou entre amis.",
+   "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2498069561.jpg?t=1761238502",
+   "sections": [
+    {
+     "kind": "story",
+     "id": "salon",
+     "eyebrow": "Le Salon des Gourmands Disent…",
+     "title": "Une pause sucrée <em class=\"it\">en famille ou entre amis</em>",
+     "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2498069559.png?t=1761238457",
+     "alt": "Le salon de thé",
+     "paras": [
+      "Chaque après-midi, le restaurant se transforme en salon de thé : desserts maison, cafés et autres boissons.",
+      "Notre carte de thés et de chocolats se sert chaude ou glacée.",
+      "L'été, deux terrasses vous offrent calme et ombre : l'une sur la rue piétonne, l'autre dans une cour intérieure tranquille."
+     ]
+    },
+    {
+     "kind": "menu",
+     "id": "carte-salon",
+     "eyebrow": "La carte du salon de thé",
+     "title": "Thés, cafés <em class=\"it\">et chocolats</em>",
+     "lead": "Notre carte de thés et de chocolats, servis chauds ou glacés, à accompagner d'un dessert maison.",
+     "sections": [
+      {
+       "title": "Nos thés glacés · 5,00 €",
+       "items": [
+        [
+         "Citron",
+         "5,00 €"
+        ],
+        [
+         "Fruits rouges",
+         "5,00 €"
+        ],
+        [
+         "Pêche",
+         "5,00 €"
+        ],
+        [
+         "Menthe",
+         "5,00 €"
+        ],
+        [
+         "Melon",
+         "5,00 €"
+        ],
+        [
+         "Matcha vert",
+         "5,00 €"
+        ]
+       ]
+      },
+      {
+       "title": "Thé vert · 3,50 €",
+       "items": [
+        [
+         "Nature",
+         "3,50 €"
+        ],
+        [
+         "Menthe",
+         "3,50 €"
+        ],
+        [
+         "Citron",
+         "3,50 €"
+        ],
+        [
+         "Bali",
+         "3,50 €"
+        ],
+        [
+         "2 Chinois",
+         "3,50 €"
+        ],
+        [
+         "Macaron",
+         "3,50 €"
+        ],
+        [
+         "Mélange oriental",
+         "3,50 €"
+        ],
+        [
+         "Thé des Divas",
+         "3,50 €"
+        ],
+        [
+         "Nuit à Versailles",
+         "3,50 €"
+        ],
+        [
+         "Mandarin jasmin",
+         "3,50 €"
+        ],
+        [
+         "1.2.3… Je m'en vais aux bois",
+         "3,50 €"
+        ],
+        [
+         "Jardin vert",
+         "3,50 €"
+        ]
+       ]
+      },
+      {
+       "title": "Thé rouge · 3,50 €",
+       "items": [
+        [
+         "Roïbos oriental",
+         "3,50 €"
+        ],
+        [
+         "Roïbos agrumes",
+         "3,50 €"
+        ]
+       ]
+      },
+      {
+       "title": "Thé noir · 3,50 €",
+       "items": [
+        [
+         "Nature douceur de Chine",
+         "3,50 €"
+        ],
+        [
+         "Earl Grey",
+         "3,50 €"
+        ],
+        [
+         "Réglisse",
+         "3,50 €"
+        ],
+        [
+         "Vanille",
+         "3,50 €"
+        ],
+        [
+         "4 fruits rouges",
+         "3,50 €"
+        ],
+        [
+         "Flocons d'épices",
+         "3,50 €"
+        ],
+        [
+         "Amore",
+         "3,50 €"
+        ],
+        [
+         "Jardin bleu",
+         "3,50 €"
+        ],
+        [
+         "Anichai",
+         "3,50 €"
+        ],
+        [
+         "Caramel au beurre salé",
+         "3,50 €"
+        ],
+        [
+         "Fumé",
+         "3,50 €"
+        ],
+        [
+         "Agrumes",
+         "3,50 €"
+        ],
+        [
+         "Pêche abricotée",
+         "3,50 €"
+        ],
+        [
+         "Mélange mystérieux",
+         "3,50 €"
+        ],
+        [
+         "Lassi mango",
+         "3,50 €"
+        ],
+        [
+         "Mon petit chocolat",
+         "3,50 €"
+        ]
+       ]
+      },
+      {
+       "title": "Nos boissons chaudes",
+       "items": [
+        [
+         "Expresso",
+         "1,60 €"
+        ],
+        [
+         "Double expresso",
+         "2,70 €"
+        ],
+        [
+         "Crème",
+         "2,20 €"
+        ],
+        [
+         "Grand crème",
+         "3,20 €"
+        ],
+        [
+         "Cappuccino",
+         "3,20 €"
+        ],
+        [
+         "Chocolat",
+         "3,80 €"
+        ],
+        [
+         "Infusion verveine",
+         "3,50 €",
+         "en feuilles"
+        ]
+       ]
+      }
+     ],
+     "note": "Desserts et pâtisseries maison tous les après-midi.",
+     "aside": {
+      "eyebrow": "Le salon",
+      "title": "La pause gourmande",
+      "big": "36 thés",
+      "text": "Chaque après-midi, le restaurant se transforme en salon de thé.",
+      "items": [
+       [
+        "Thés chauds",
+        "3,50 €"
+       ],
+       [
+        "Thés glacés",
+        "5,00 €"
+       ],
+       [
+        "Chocolat",
+        "3,80 €"
+       ]
+      ],
+      "cta": [
+       "Nous appeler",
+       "tel:+33478332693"
+      ]
+     }
+    },
+    {
+     "kind": "features",
+     "id": "nos-thes",
+     "eyebrow": "Nos thés",
+     "title": "Vert, rouge, noir <em class=\"it\">ou glacé</em>",
+     "items": [
+      [
+       "Thés glacés",
+       "Citron, fruits rouges, pêche, menthe, melon, matcha vert.",
+       "https://www.lesgourmandsdisent69.fr/s/cc_images/teaserbox_2498069546.jpeg?t=1761238046"
+      ],
+      [
+       "Thé vert",
+       "12 thés verts, du nature au Thé des Divas.",
+       "https://www.lesgourmandsdisent69.fr/s/cc_images/teaserbox_2491241737.jpg?t=1627057852"
+      ],
+      [
+       "Thé rouge",
+       "Roïbos oriental ou agrumes.",
+       "https://www.lesgourmandsdisent69.fr/s/cc_images/teaserbox_2491241741.jpg?t=1627057857"
+      ],
+      [
+       "Thé noir",
+       "16 thés noirs, de l'Earl Grey au caramel au beurre salé.",
+       "https://www.lesgourmandsdisent69.fr/s/cc_images/teaserbox_2491241745.jpg?t=1627057869"
+      ]
+     ]
+    },
+    {
+     "kind": "gallery",
+     "id": "boissons",
+     "eyebrow": "Nos boissons chaudes",
+     "title": "Café, cappuccino, <em class=\"it\">chocolat</em>",
+     "photos": [
+      {
+       "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/teaserbox_2498069582.png?t=1761238852",
+       "alt": "Nos boissons chaudes"
+      },
+      {
+       "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/teaserbox_2498069583.png?t=1761238872",
+       "alt": "Nos boissons chaudes"
+      },
+      {
+       "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/teaserbox_2498069584.jpg?t=1761238884",
+       "alt": "Nos boissons chaudes"
+      },
+      {
+       "full": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2498069559.png?t=1761238457",
+       "alt": "Le salon de thé"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "livre-d-or",
+   "label": "Livre d'or",
+   "title": "Livre d'or",
+   "eyebrow": "Vos messages",
+   "lead": "Laissez-nous un mot après votre passage.",
+   "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2498069559.png?t=1761238457",
+   "sections": [
+    {
+     "kind": "reviews",
+     "id": "messages",
+     "eyebrow": "Livre d'or",
+     "title": "Ils nous <em class=\"it\">ont écrit</em>",
+     "source": [
+      "Livre d'or du site",
+      "https://www.lesgourmandsdisent69.fr/livre-d-or/"
+     ],
+     "items": [
+      {
+       "name": "Fabien",
+       "date": "26 novembre 2012",
+       "text": "Je viens de découvrir ton site web. J'adore l'esthétisme, pas mal du tout ! felicitation !"
+      },
+      {
+       "name": "Les Niçois",
+       "date": "20 octobre 2012",
+       "text": "L'ambiance feutrée et cosy de ce \"petit bijou\" met en éveille les sens et les papilles […]"
+      },
+      {
+       "name": "rosset",
+       "date": "20 octobre 2012",
+       "text": "Nous avons eu le plaisir d'assister à l'inauguration et de découvrir le petit bijou réalisé par Régine. […]"
+      },
+      {
+       "name": "BOUTTIER",
+       "date": "26 mai 2012",
+       "text": "Très belle réalisation"
+      }
+     ]
+    },
+    {
+     "kind": "form",
+     "id": "commentaire",
+     "eyebrow": "Votre message",
+     "title": "Laissez <em class=\"it\">un commentaire</em>",
+     "lead": "Un mot sur votre visite ? Il nous fera plaisir.",
+     "email": "restaurant@lesgourmandsdisent69.fr",
+     "subject": "Livre d'or – Les Gourmands Disent",
+     "submit": "Envoyer",
+     "fields": [
+      {
+       "label": "Votre commentaire",
+       "type": "textarea",
+       "required": true
+      },
+      {
+       "label": "Votre nom",
+       "required": true
+      },
+      {
+       "label": "Votre adresse e-mail (non affichée)",
+       "type": "email"
+      },
+      {
+       "label": "Votre site web"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "contact",
+   "label": "Contact",
+   "title": "Contact",
+   "eyebrow": "L'Arbresle",
+   "lead": "Une question, une réservation, un groupe ? Écrivez-nous ou appelez-nous.",
+   "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2498069560.jpg?t=1761238656",
+   "sections": [
+    {
+     "kind": "form",
+     "id": "ecrire",
+     "eyebrow": "Contact",
+     "title": "Écrivez-<em class=\"it\">nous</em>",
+     "lead": "Remplissez ce formulaire : nous vous répondons rapidement.",
+     "email": "restaurant@lesgourmandsdisent69.fr",
+     "subject": "Message depuis le site Les Gourmands Disent",
+     "submit": "Envoyer",
+     "side": [
+      "Tél. : <a href=\"tel:+33478332693\">04 78 33 26 93</a>",
+      "E-mail : <a href=\"mailto:restaurant@lesgourmandsdisent69.fr\">restaurant@lesgourmandsdisent69.fr</a>",
+      "17, rue Pierre Brossolette, 69210 L'Arbresle"
+     ],
+     "fields": [
+      {
+       "label": "Nom",
+       "required": true
+      },
+      {
+       "label": "Entreprise"
+      },
+      {
+       "label": "Adresse e-mail",
+       "type": "email",
+       "required": true
+      },
+      {
+       "label": "Téléphone",
+       "type": "tel"
+      },
+      {
+       "label": "Message",
+       "type": "textarea",
+       "required": true
+      }
+     ]
+    },
+    {
+     "kind": "visit",
+     "id": "plan-d-acces",
+     "eyebrow": "Plan d'accès",
+     "title": "Dans les rues piétonnes <em class=\"it\">de L'Arbresle</em>",
+     "text": "Nous vous accueillons du mardi au samedi, de 7h15 à 19h non-stop.",
+     "img": "https://www.lesgourmandsdisent69.fr/s/cc_images/cache_2417764048.png?t=1761236855",
+     "alt": "Nos horaires",
+     "rows": [
+      [
+       "Adresse",
+       "17, rue Pierre Brossolette<br>69210 L'Arbresle"
+      ],
+      [
+       "Horaires",
+       "Du mardi au samedi<br>7h15 – 19h non-stop"
+      ],
+      [
+       "Téléphone",
+       "<a href=\"tel:+33478332693\">04 78 33 26 93</a>"
+      ],
+      [
+       "E-mail",
+       "<a href=\"mailto:restaurant@lesgourmandsdisent69.fr\">restaurant@lesgourmandsdisent69.fr</a>"
+      ]
+     ],
+     "cta": [
+      "Itinéraire",
+      "https://www.google.com/maps/search/?api=1&query=45.835858,4.617243"
+     ],
+     "map_q": "17 rue Pierre Brossolette, 69210 L'Arbresle"
+    },
+    {
+     "kind": "resaform",
+     "id": "reserver",
+     "eyebrow": "Réservation",
+     "title": "Réservez <em class=\"it\">votre table</em>",
+     "lead": "Du mardi au samedi, de 7h15 à 19h non-stop. Choisissez votre jour et votre heure pour le déjeuner : le restaurant vous confirme la réservation.",
+     "hours": [
+      "11:45",
+      "12:00",
+      "12:15",
+      "12:30",
+      "12:45",
+      "13:00",
+      "13:15",
+      "13:30"
+     ],
+     "days": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "email": "restaurant@lesgourmandsdisent69.fr",
+     "tel": "+33478332693",
+     "phone": "04 78 33 26 93",
+     "brand": "Les Gourmands Disent…",
+     "max": 30,
+     "note": "Le Cale-Faim (en hiver) se commande sur réservation : précisez-le dans votre message."
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Les Gourmands Disent…, restaurant de cuisine lyonnaise et traditionnelle, fait maison, et salon de thé dans les rues piétonnes de L'Arbresle.",
+  "contact": [
+   "<a href=\"tel:+33478332693\">04 78 33 26 93</a>",
+   "<a href=\"mailto:restaurant@lesgourmandsdisent69.fr\">restaurant@lesgourmandsdisent69.fr</a>",
+   "17, rue Pierre Brossolette, 69210 L'Arbresle",
+   "Du mardi au samedi, 7h15 – 19h non-stop"
+  ],
+  "legal": "L'abus d'alcool est dangereux pour la santé, à consommer avec modération.",
+  "legal_url": "https://www.lesgourmandsdisent69.fr/informations-l%C3%A9gales/"
+ }
+}
