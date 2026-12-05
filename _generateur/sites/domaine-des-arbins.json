@@ -1,0 +1,714 @@
+{
+ "slug": "domaine-des-arbins-98848c",
+ "title": "Domaine des Arbins — Vigneron à Vaux-en-Beaujolais (Clochemerle), Beaujolais-Villages",
+ "description": "Domaine des Arbins, domaine familial à Vaux-en-Beaujolais (Clochemerle) : Beaujolais-Villages rouge, rosé, blanc, méthode traditionnelle et pétillant rosé, caveau de dégustation et gîte au milieu des vignes.",
+ "brand": "Domaine des Arbins",
+ "tagline": "Vignerons · Vaux-en-Beaujolais",
+ "monogram": "DA",
+ "agegate": true,
+ "logo": {
+  "src": "https://static.wixstatic.com/media/0a6160_9d79867c40ae48409c6430d9d3b2335d~mv2.jpg",
+  "alt": "Domaine des Arbins",
+  "height": 60,
+  "with_name": true
+ },
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f8f4ee",
+  "paper2": "#efe6da",
+  "ink": "#261a1d",
+  "muted": "#6c5e5f",
+  "accent": "#7a1f35",
+  "accent2": "#5f1729",
+  "gold": "#b48a4a",
+  "heroem": "#f2d3a8",
+  "serif": "\"Cormorant Garamond\",Georgia,serif",
+  "sans": "\"DM Sans\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "Domaine familial · Vaux-en-Beaujolais",
+  "<a href=\"tel:+33474032653\">04 74 03 26 53</a>",
+  "<a href=\"mailto:domainedesarbins.beaujolais@gmail.com\">domainedesarbins.beaujolais@gmail.com</a>"
+ ],
+ "home_label": "Accueil",
+ "nav": [],
+ "phead": "box",
+ "hero": {
+  "img": "https://static.wixstatic.com/media/0a6160_ffe991288d5647709d5149a605097ff2~mv2.jpg",
+  "eyebrow": "Beaujolais-Villages · Clochemerle",
+  "title": "Bon vin, <em>bons moments</em>",
+  "lead": "Le Domaine des Arbins vous souhaite la bienvenue ! Un domaine familial à échelle humaine, sur les coteaux de Vaux-en-Beaujolais.",
+  "cta1": [
+   "Commander nos vins",
+   "shop/"
+  ],
+  "cta2": [
+   "04 74 03 26 53",
+   "tel:+33474032653"
+  ]
+ },
+ "figures": [
+  [
+   "7",
+   "cuvées à la boutique"
+  ],
+  [
+   "3",
+   "personnes à temps plein au domaine"
+  ],
+  [
+   "215 L",
+   "pièces de bois pour la cuvée Alexandre"
+  ],
+  [
+   "AOC",
+   "Beaujolais-Villages"
+  ]
+ ],
+ "parcours_eyebrow": "Le domaine",
+ "parcours_title": "Tout savoir sur <em>le Domaine des Arbins</em>",
+ "sections": [
+  {
+   "kind": "story",
+   "id": "vision",
+   "eyebrow": "Notre vision",
+   "title": "Un domaine <em class=\"it\">à échelle humaine</em>",
+   "img": "https://static.wixstatic.com/media/0a6160_752017ec882a45708fa0545ef8732360~mv2.jpg",
+   "alt": "Les vignes du Domaine des Arbins",
+   "paras": [
+    "Notre domaine familial est situé sur les coteaux de Vaux-en-Beaujolais, plus connu sous le nom de Clochemerle.",
+    "Travail à la main de la taille aux vendanges. Amoureux de la nature et de nos terroirs.",
+    "Vignerons de père en fils, c'est au fil du temps que nous avons agrandi cette exploitation à flanc de collines."
+   ]
+  },
+  {
+   "kind": "story",
+   "id": "vignes",
+   "eyebrow": "Les vignes",
+   "title": "Gamay <em class=\"it\">et culture raisonnée</em>",
+   "img": "https://static.wixstatic.com/media/0a6160_b4bc248c7ec74742b1906e98f460e089~mv2.jpg",
+   "alt": "Vignes de gamay en coteaux",
+   "paras": [
+    "Vignes essentiellement issues du cépage gamay sur l'AOC* Beaujolais Villages rouge et rosé, avec un faible pourcentage de Chardonnay pour l'AOC Beaujolais Blanc.",
+    "Nous travaillons en <b>culture raisonnée</b> : cela consiste à respecter la nature, le sol et la vigne tout en apportant la qualité finale à nos vins.",
+    "<small>(*AOC : Appellation d'Origine Contrôlée)</small>"
+   ]
+  },
+  {
+   "kind": "story",
+   "id": "localisation",
+   "eyebrow": "Notre localisation",
+   "title": "Des vignes <em class=\"it\">en coteaux</em>",
+   "img": "https://static.wixstatic.com/media/0a6160_59112f5209fe4ffb8a000fd0c9459061~mv2.jpg",
+   "alt": "Le vignoble des Arbins à Vaux-en-Beaujolais",
+   "paras": [
+    "Une des spécificités du Beaujolais est de compter à la fois des vignes en plaine, et des vignes en coteaux.",
+    "Notre vignoble s'étend principalement sur des coteaux, ce qui lui permet un meilleur ensoleillement et une meilleure évacuation de l'eau de pluie, gage d'une bonne situation pour les raisins.",
+    "Notre vignoble, souvent abrupt, est réputé pour la qualité de ses terroirs et des vins qu'il produit, ainsi que pour ses coteaux dessinant le paysage."
+   ]
+  },
+  {
+   "kind": "banner",
+   "img": "https://static.wixstatic.com/media/9c8d302bc4a4424bb4156ebf833fae6c.jpg",
+   "eyebrow": "Boutique du domaine",
+   "title": "Rouges, rosé, blanc <em>et bulles</em>",
+   "cta": [
+    "Passer commande",
+    "shop/"
+   ]
+  },
+  {
+   "kind": "visit",
+   "id": "contact",
+   "eyebrow": "Une question, dites-nous tout !",
+   "title": "Le domaine <em class=\"it\">à Vaux-en-Beaujolais</em>",
+   "text": "Au caveau de dégustation, le charme typique des Beaujolais-Villages vous attend. Pour une dégustation, contactez-nous directement par téléphone ou mail.",
+   "rows": [
+    [
+     "Adresse",
+     "Les Platures<br>69460 Vaux-en-Beaujolais"
+    ],
+    [
+     "Téléphone",
+     "<a href=\"tel:+33474032653\">04 74 03 26 53</a>"
+    ],
+    [
+     "E-mail",
+     "<a href=\"mailto:domainedesarbins.beaujolais@gmail.com\">domainedesarbins.beaujolais@gmail.com</a>"
+    ],
+    [
+     "Dégustation",
+     "Sur demande, par téléphone ou par mail"
+    ]
+   ],
+   "map_q": "Domaine des Arbins Les Platures 69460 Vaux-en-Beaujolais",
+   "cta": [
+    "Appeler le domaine",
+    "tel:+33474032653"
+   ]
+  },
+  {
+   "kind": "form",
+   "id": "ecrire",
+   "eyebrow": "Écrivez-nous",
+   "title": "Une question, <em class=\"it\">une visite ?</em>",
+   "lead": "Dégustation, commande, séjour au gîte : laissez-nous un message.",
+   "email": "domainedesarbins.beaujolais@gmail.com",
+   "subject": "Message depuis le site du Domaine des Arbins",
+   "submit": "Envoyer",
+   "fields": [
+    {
+     "label": "Nom",
+     "required": true
+    },
+    {
+     "label": "E-mail",
+     "type": "email",
+     "required": true
+    },
+    {
+     "label": "Objet",
+     "full": true
+    },
+    {
+     "label": "Message",
+     "type": "textarea",
+     "required": true
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "notre-domaine",
+   "label": "Notre domaine",
+   "title": "Notre domaine",
+   "h1": "Notre <em>domaine</em>",
+   "eyebrow": "Vaux-en-Beaujolais",
+   "lead": "Nous serons heureux de vous faire partager notre passion de la vigne et du vin.",
+   "img": "https://static.wixstatic.com/media/0a6160_271e4c660c9d4aa0898c2173e63d81d5~mv2.jpg",
+   "sections": [
+    {
+     "kind": "story",
+     "id": "domaine",
+     "eyebrow": "Notre domaine",
+     "title": "La passion <em class=\"it\">de la vigne et du vin</em>",
+     "img": "https://static.wixstatic.com/media/0a6160_271e4c660c9d4aa0898c2173e63d81d5~mv2.jpg",
+     "alt": "Le Domaine des Arbins",
+     "paras": [
+      "Nos vignes sont issues du cépage gamay AOC Beaujolais Villages. Nous travaillons en culture raisonnée dans le respect de la nature, du sol et de la vigne, tout en apportant la qualité finale à nos vins.",
+      "L'exposition privilégiée favorise la maturité du raisin et génère des vins de différentes saveurs dont on appréciera la jeunesse de caractère, même après plusieurs années de garde.",
+      "Nous serons heureux de vous faire partager notre passion de la vigne et du vin. Au caveau de dégustation, le charme typique des Beaujolais-Villages vous attend."
+     ]
+    },
+    {
+     "kind": "team",
+     "id": "equipe",
+     "eyebrow": "Notre équipe",
+     "title": "Trois personnes <em class=\"it\">à temps plein</em>",
+     "lead": "Franck Lathuiliere et Annie Lapalu-Lathuiliere, tous deux gérants du domaine, mais également Christophe Treffort, employé depuis maintenant 5 ans. Durant les périodes où la main d'œuvre est nécessaire, le domaine n'hésite pas à embaucher des jeunes des environs.",
+     "people": [
+      {
+       "name": "Franck Lathuiliere",
+       "role": "Vigneron / Propriétaire",
+       "img": "https://static.wixstatic.com/media/0a6160_9396d66b751d4df28e4eb7f31131c6df~mv2.png"
+      },
+      {
+       "name": "Annie Lapalu",
+       "role": "Vigneronne / Propriétaire",
+       "img": "https://static.wixstatic.com/media/0a6160_a30408acc31f47319863efcc708dbd92~mv2.jpg"
+      },
+      {
+       "name": "Christophe Treffort",
+       "role": "Employé viticole",
+       "img": "https://static.wixstatic.com/media/0a6160_1b6e81591b6741f382ead20414ed5531~mv2.png"
+      }
+     ]
+    },
+    {
+     "kind": "blocks",
+     "id": "produits-services",
+     "eyebrow": "Nos produits & services",
+     "title": "Vous souhaitez <em class=\"it\">découvrir nos produits ?</em>",
+     "img": "https://static.wixstatic.com/media/0a6160_293c5657804c470da541a1db5bea5ec6~mv2.jpg",
+     "alt": "Le domaine des Arbins",
+     "items": [
+      {
+       "kicker": "01",
+       "title": "Nos vins",
+       "paras": [
+        "Rouges, rosé, blanc, méthode traditionnelle et pétillant rosé."
+       ],
+       "link": [
+        "Voir nos vins",
+        "#vins"
+       ]
+      },
+      {
+       "kicker": "02",
+       "title": "Nos gourmandises",
+       "paras": [
+        "Confitures de Martines et jus de raisin Le P'tit paradis."
+       ],
+       "link": [
+        "Voir les gourmandises",
+        "#petits-plus"
+       ]
+      },
+      {
+       "kicker": "03",
+       "title": "Notre gîte",
+       "paras": [
+        "Un week-end ou un séjour au calme, entouré de vignes."
+       ],
+       "link": [
+        "Voir le gîte",
+        "#gite"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "blocks",
+     "id": "calendrier",
+     "eyebrow": "Calendrier des travaux",
+     "title": "La vigne, <em class=\"it\">étape par étape</em>",
+     "img": "https://static.wixstatic.com/media/b4f49cc3986f49468f89cfe6f2624f3b.jpg",
+     "alt": "Verres à vin",
+     "lead": "Pour les curieux ou les plus intéressés, voici comment nous travaillons la vigne par étapes. Le meilleur des terroirs ne pourra produire un bon vin sans un vignoble bien entretenu et un travail de vinification soigné. C'est pour cela que toute l'année nous mettons tout notre cœur, notre savoir-faire et notre énergie à travailler la vigne. Nous utilisons des méthodes traditionnelles et limitons notre production pour garantir la meilleure des qualités.",
+     "items": [
+      {
+       "kicker": "Hiver",
+       "title": "Taille, carassonage, pliage",
+       "list": [
+        "<b>La taille de la vigne</b> : celle-ci consiste à couper les bois qui ne sont pas productifs pour favoriser les bois porteurs de fruits. C'est au tailleur que revient cette tâche délicate. De son savoir-faire dépendra la productivité de la vigne et par là même la qualité.",
+        "<b>L'entretien du système de palissage, appelé carassonage</b> : les divers travaux d'été, l'usure, les intempéries entraînent la dégradation des différents supports ; il importe donc au cours de l'hiver de remplacer piquets et fils de fer défectueux.",
+        "<b>Le pliage et le liage</b> : le but est de garder les bois dans le sens des rangs. Si le pied est jeune, il est orienté puis attaché à un petit piquet appelé « marquant ». Les bois de taille sélectionnés, ou astes, sont pliés puis attachés pour réguler la circulation de la sève."
+       ]
+      },
+      {
+       "kicker": "Printemps – été",
+       "title": "De l'épamprage à la floraison",
+       "list": [
+        "<b>L'épamprage</b> : au printemps, en plus des bourgeons gardés lors de la taille, en apparaissent d'autres inutiles. Leur élimination est nécessaire pour augmenter la vigueur des rameaux porteurs de grappes, aérer la vigne pour un meilleur ensoleillement des grappes et assurer une meilleure efficacité des traitements phytosanitaires.",
+        "<b>Le levage</b> : après la pousse importante en mai et juin, les rameaux retombent et ont besoin d'être guidés et palissés ; pour cela on les attache aux fils de fer appelés « leveurs ». Cette intervention permet le passage des tracteurs, l'ensoleillement et l'aération des grappes.",
+        "<b>Le rognage</b> : au fur et à mesure, la pousse est limitée par la rogneuse, machine taillant la végétation en hauteur et en largeur.",
+        "<b>L'effeuillage</b> : il consiste à enlever quelques feuilles autour des grappes pour permettre un meilleur ensoleillement du raisin.",
+        "<b>Les vendanges vertes</b> : effectuées sur des jeunes vignes à fort rendement, elles consistent à éliminer des grappes pour réduire la production du cep et ainsi augmenter la qualité des fruits restants.",
+        "<b>L'entretien cultural</b> : sur les sols pauvres, un outil agraire est passé pour éliminer l'herbe concurrente. Sur les sols riches, l'herbe est laissée et entretenue au broyeur afin de diminuer la vigueur de la vigne. L'enherbement permet de respecter la structure du sol en activant la vie microbienne et en maintenant un bon taux de matière organique. Dans tous les cas, le respect de la nature est privilégié.",
+        "<b>Les traitements raisonnés</b> : autrefois, les anciens se servaient de rosiers en bout de rang pour détecter les premiers symptômes des maladies telles que le mildiou et l'oïdium. De nos jours, les traitements préventifs appliqués avec raisonnement servent à protéger le feuillage et les raisins de ces maladies.",
+        "Vers fin mai, la vigne fleurit, comme tout arbre à fruit, pour donner les futurs grains de raisin. Cette étape se remarque par l'éclatement des étamines, mais surtout par une agréable odeur très caractéristique dans le vignoble."
+       ]
+      },
+      {
+       "kicker": "Automne",
+       "title": "Le travail à la main",
+       "img": "https://static.wixstatic.com/media/d6193754936b4e1daa33eb32455d1dd6.jpg",
+       "alt": "Raisins",
+       "list": [
+        "Le choix de la date des vendanges est crucial : trop tôt, certaines graines ne seront pas à maturité, trop tard elles risquent le pourrissement.",
+        "C'est une équipe de 20 à 25 personnes, avec des jeunes des environs, dont les plus fidèles sont devenus des amis de la famille. Ils assurent le ramassage manuel durant une période de 8 à 10 jours.",
+        "La cueillette manuelle garantit la propreté de la vendange par deux tris : l'un à la cueillette, l'autre au tombereau. Elle préserve la vigne et les palissages, et protège le système racinaire des tassements dus au passage de la machine.",
+        "Les tombereaux déversent les grappes dans une machine. Les grains sont foulés et le mélange obtenu, constitué du jus, de la pulpe et de la peau, est envoyé dans les grandes cuves en inox du chai où la fermentation commencera."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "produits",
+   "label": "Produits",
+   "title": "Nos produits",
+   "h1": "Nos <em>produits</em>",
+   "eyebrow": "Vins, gourmandises, gîte",
+   "lead": "Jetez un œil à nos produits ci-dessous et contactez-nous pour réserver une visite prochainement.",
+   "img": "https://static.wixstatic.com/media/9c8d302bc4a4424bb4156ebf833fae6c.jpg",
+   "sections": [
+    {
+     "kind": "cards",
+     "id": "vins",
+     "eyebrow": "Nos vins",
+     "title": "Le fruit <em class=\"it\">de notre travail</em>",
+     "lead": "Peu importe l'occasion, le Domaine des Arbins a le vin qu'il vous faut : des rouges généreux mais aussi des blancs légers rafraîchissants, pour tous les goûts et budgets.",
+     "tabs": [
+      [
+       "rouge",
+       "Rouges"
+      ],
+      [
+       "rose",
+       "Rosé"
+      ],
+      [
+       "blanc",
+       "Blanc"
+      ],
+      [
+       "bulles",
+       "Bulles"
+      ]
+     ],
+     "items": [
+      {
+       "name": "Beaujolais rosé · Cuvée des grandes vignes",
+       "app": "AOC Beaujolais rosé",
+       "tag": "Rosé",
+       "cat": "rose",
+       "color": "#d98a8f",
+       "img": "https://static.wixstatic.com/media/0a6160_0cf48e4e421e4f458d6c5c86fd308842~mv2.jpg",
+       "price": "5,50 €",
+       "desc": "À caractère rafraîchissant, il est léger, friand et se consomme frais lors d'un apéritif ou en accompagnement d'une entrée. Un vin aux parfums de l'été. Cette cuvée a été conçue pour les jours de soleil avec une bouche douce et un bouquet de fruits comme accueil.",
+       "fmt": "Prix affiché"
+      },
+      {
+       "name": "Beaujolais blanc",
+       "app": "AOC Beaujolais blanc · Chardonnay",
+       "tag": "Blanc",
+       "cat": "blanc",
+       "color": "#d6b85a",
+       "img": "https://static.wixstatic.com/media/0a6160_1577758e6e0d4b8f8f8d74deb43c68b3~mv2.jpg",
+       "price": "7,50 €",
+       "desc": "Issu de cépage, à l'origine des plus grands vins blancs du monde, il s'adaptera à merveille avec des crustacés. À consommer dans ses trois premières années. Ce vin est léger et fruité. Amateur de blanc, il vous séduira. Découvrez-le !",
+       "fmt": "Prix affiché"
+      },
+      {
+       "name": "Beaujolais-Villages rouge",
+       "app": "AOC Beaujolais-Villages · 2020",
+       "tag": "Rouge",
+       "cat": "rouge",
+       "color": "#7a1f35",
+       "img": "https://static.wixstatic.com/media/0a6160_56de5f341bf140238c944812a7d2fee3~mv2.jpg",
+       "price": "6,50 €",
+       "desc": "Sa robe rubis et son bouquet fruité vous séduiront. Ces vins sont récoltés sur des coteaux granitiques et nous offrent des saveurs fruitées avec une robe rubis. À mi-chemin entre les beaujolais génériques et les crus, ils offrent un bon compromis entre la légèreté des uns et la puissance des autres. Ce vin se marie très bien avec la charcuterie, la viande et le fromage.",
+       "fmt": "Prix affiché"
+      },
+      {
+       "name": "Cuvée Vieilles Vignes",
+       "app": "AOC Beaujolais-Villages rouge · 2019",
+       "tag": "Rouge",
+       "cat": "rouge",
+       "color": "#5f1729",
+       "img": "https://static.wixstatic.com/media/0a6160_fdf62a60f1d74bf4a7b071955a3572b8~mv2.jpg",
+       "price": "7,50 €",
+       "badge": "La fierté de notre cave",
+       "desc": "Issu de vieilles vignes, en coteaux très bien exposés, ce vin est la fierté de notre cave. Paré d'une robe rubis profond, il dégage des arômes de fruits rouges, avec une légère nuance végétale. Bien équilibré et étoffé, d'un corps vineux, ce vin possède une remarquable longueur en bouche et ne craint pas quelques années pour s'exprimer pleinement. Accompagnant très bien tous les mets de la table, il vous étonnera !",
+       "fmt": "Prix affiché"
+      },
+      {
+       "name": "Cuvée Alexandre · Fût de chêne",
+       "app": "AOC Beaujolais-Villages rouge",
+       "tag": "Rouge",
+       "cat": "rouge",
+       "color": "#4e1220",
+       "img": "https://static.wixstatic.com/media/0a6160_00aa733c4cf24f62a036f5760e7bac1e~mv2.jpg",
+       "price": "8,00 €",
+       "desc": "Conservé dans des pièces en bois de 215 litres : vin élevé à l'ancienne. Robe grenat profond, reflets violets, nez puissant aux arômes de fruits mûrs. Épicé et subtilement boisé. En bouche, il vous sera riche en tanins, bien équilibré et offrant une très belle longueur en bouche.",
+       "sheet": [
+        [
+         "Élevage",
+         "Pièces en bois de 215 litres"
+        ]
+       ],
+       "fmt": "Prix affiché"
+      },
+      {
+       "name": "Cuvée Manon",
+       "app": "Méthode traditionnelle",
+       "tag": "Bulles",
+       "cat": "bulles",
+       "color": "#e3cf8a",
+       "img": "https://static.wixstatic.com/media/0a6160_13efa29f21ec4542939e65e50d380609~mv2.jpg",
+       "price": "8,00 €",
+       "desc": "Élaboré selon la méthode champenoise, on obtient un vin tranquille, fruité et sec, doté d'une légère acidité qui retiendra la mousse. C'est cette opération qui donne au vin sa souplesse et sa rondeur. Ce vin de tête par excellence se sert frais à l'apéritif ou en dessert.",
+       "fmt": "Prix affiché"
+      },
+      {
+       "name": "Pétillant rosé",
+       "app": "Pétillant rosé",
+       "tag": "Bulles",
+       "cat": "bulles",
+       "color": "#e8a3a8",
+       "img": "https://static.wixstatic.com/media/0a6160_2d4b5b3c6fbd473db3800c1d1ec86a69~mv2.jpg",
+       "price": "8,00 €",
+       "desc": "Sa couleur pâle, traversée de très fines bulles argentées avec ses arômes de fruits frais, fera vite de ce pétillant rosé le compagnon de vos apéritifs, desserts et autres moments festifs. Au nez, sa touche de framboises fraîches donne en bouche des notes de pétales de roses.",
+       "fmt": "Prix affiché"
+      }
+     ],
+     "note": "Prix affichés sur la boutique du domaine. Contactez-nous pour réserver une visite et une dégustation."
+    },
+    {
+     "kind": "blocks",
+     "id": "vins-rares",
+     "eyebrow": "En vignoble",
+     "title": "Des vins <em class=\"it\">plus rares</em>",
+     "lead": "Venez découvrir au domaine d'autres vins plus rares.",
+     "items": [
+      {
+       "img": "https://static.wixstatic.com/media/0a6160_6d1f1d9a99e54ecb8ca15e0d639232fc~mv2.jpg",
+       "alt": "Vins rares du Domaine des Arbins",
+       "title": "À découvrir au domaine",
+       "list": [
+        "Cadole 2019",
+        "Beaujolais rosé 2018 (en magnum)",
+        "Vignes 9 Le Poyard",
+        "Terroir Chênevert 2017 (coteaux d'exception)",
+        "Terroir Montrichard 2017 (coteaux d'exception)"
+       ],
+       "link": [
+        "Acheter votre vin !",
+        "#commande"
+       ]
+      },
+      {
+       "img": "https://static.wixstatic.com/media/799dfeebbb2d4f87ad31e6c6ac03b9ca.jpg",
+       "alt": "Verre de vin rouge",
+       "title": "Possibilité de dégustation",
+       "paras": [
+        "Pour cette demande, contactez-nous directement par téléphone ou mail."
+       ],
+       "link": [
+        "04 74 03 26 53",
+        "tel:+33474032653"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "blocks",
+     "id": "petits-plus",
+     "eyebrow": "Nos petits plus",
+     "title": "Pour vos <em class=\"it\">papilles</em>",
+     "lead": "Un peu de confiture ou un bon jus de raisins pour vos papilles !",
+     "items": [
+      {
+       "img": "https://static.wixstatic.com/media/0a6160_d57d0cd7c43d41e5bb438226f13242f3~mv2.jpg",
+       "alt": "Confitures de Martines",
+       "kicker": "4,50 €",
+       "title": "Confitures de Martines",
+       "paras": [
+        "Chaque confiture dispose de caractéristiques particulières relatives à ses ingrédients principaux. Venez découvrir toutes les saveurs : raisin, crème de marrons, cerise ou bien pêche de vigne. Il y en a pour tous les goûts !"
+       ]
+      },
+      {
+       "img": "https://static.wixstatic.com/media/0a6160_89b92f9676554c1b938c724a3e67630d~mv2.jpg",
+       "alt": "Jus de raisin Le P'tit paradis",
+       "kicker": "3,30 €",
+       "title": "Le P'tit paradis",
+       "paras": [
+        "Pourquoi oublier que la principale source d'inspiration de nos vins est le jus de raisin. De la gourmandise pure aux notes de miel. Pour accompagner le petit déjeuner ou passer un moment entre amis, ce jus de fruit reste un nectar.",
+        "Pur jus de raisins rouges sans alcool."
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "id": "degustation",
+     "eyebrow": "Au caveau",
+     "title": "Possibilité <em class=\"it\">de dégustation</em>",
+     "img": "https://static.wixstatic.com/media/0a6160_a4afd94b1bdd4bdea020711389c791a5~mv2.jpg",
+     "alt": "Le caveau de dégustation",
+     "paras": [
+      "Au caveau de dégustation, le charme typique des Beaujolais-Villages vous attend.",
+      "Pour cette demande, contactez-nous directement par téléphone (<a href=\"tel:+33474032653\">04 74 03 26 53</a>) ou par mail."
+     ]
+    },
+    {
+     "kind": "blocks",
+     "id": "gite",
+     "eyebrow": "Notre gîte",
+     "title": "Un séjour <em class=\"it\">entouré de vignes</em>",
+     "lead": "Venez passer un week-end ou un séjour sympathique et convivial dans un endroit calme entouré de vignes.",
+     "items": [
+      {
+       "img": "https://static.wixstatic.com/media/0a6160_4de2022a4a2b48cdacc209adb5be85ef~mv2.jpg",
+       "alt": "Le gîte du Domaine des Arbins",
+       "title": "Les caractéristiques",
+       "list": [
+        "Hall d'entrée",
+        "Cuisine + coin salon",
+        "Une salle de bain avec baignoire et douche incorporée",
+        "Une chambre de 4 lits individuels",
+        "Une chambre de 3 lits individuels",
+        "Une chambre avec 1 lit 2 places",
+        "TV",
+        "Piscine hors-sol pour les beaux jours"
+       ]
+      },
+      {
+       "img": "https://static.wixstatic.com/media/3e24880cc05f48618ccb64e5cc4fab73.jpg",
+       "alt": "Feuilles de vigne",
+       "title": "Réservation",
+       "paras": [
+        "Veuillez remplir le document et nous le transmettre par mail !"
+       ],
+       "link": [
+        "Télécharger le document de réservation (PDF)",
+        "https://3b128f6c-b7e1-41ed-a3e2-3bf12cd3df3d.filesusr.com/ugd/0a6160_22372954d91c4998a1be5301b0f32d35.pdf"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "shop",
+   "label": "Boutique",
+   "title": "Boutique",
+   "h1": "La <em>boutique</em>",
+   "eyebrow": "Commande",
+   "lead": "N'hésitez pas à faire un tour par la boutique ! Livraison possible sous 2 à 3 jours.",
+   "img": "https://static.wixstatic.com/media/0a6160_2363a1ac134446bd8d3b82625acd1297~mv2.jpg",
+   "sections": [
+    {
+     "kind": "order",
+     "id": "commande",
+     "eyebrow": "Bon de commande",
+     "title": "Commandez <em class=\"it\">vos bouteilles</em>",
+     "lead": "Indiquez les quantités souhaitées : votre commande part par e-mail au domaine, qui vous recontacte pour la livraison ou le retrait.",
+     "email": "domainedesarbins.beaujolais@gmail.com",
+     "subject": "Commande depuis le site du Domaine des Arbins",
+     "tel": "+33474032653",
+     "phone": "04 74 03 26 53",
+     "groups": [
+      {
+       "title": "Rouges",
+       "color": "#7a1f35",
+       "items": [
+        {
+         "name": "Beaujolais-Villages rouge",
+         "vintage": "2020",
+         "price": 6.5,
+         "img": "https://static.wixstatic.com/media/0a6160_56de5f341bf140238c944812a7d2fee3~mv2.jpg"
+        },
+        {
+         "name": "Cuvée Vieilles Vignes",
+         "vintage": "2019",
+         "sub": "Beaujolais-Villages rouge",
+         "price": 7.5,
+         "img": "https://static.wixstatic.com/media/0a6160_fdf62a60f1d74bf4a7b071955a3572b8~mv2.jpg"
+        },
+        {
+         "name": "Cuvée Alexandre",
+         "sub": "Beaujolais-Villages rouge · fût de chêne",
+         "price": 8.0,
+         "img": "https://static.wixstatic.com/media/0a6160_00aa733c4cf24f62a036f5760e7bac1e~mv2.jpg"
+        }
+       ]
+      },
+      {
+       "title": "Rosé et blanc",
+       "color": "#d6b85a",
+       "items": [
+        {
+         "name": "Beaujolais rosé",
+         "sub": "Cuvée des grandes vignes",
+         "price": 5.5,
+         "img": "https://static.wixstatic.com/media/0a6160_0cf48e4e421e4f458d6c5c86fd308842~mv2.jpg"
+        },
+        {
+         "name": "Beaujolais blanc",
+         "price": 7.5,
+         "img": "https://static.wixstatic.com/media/0a6160_1577758e6e0d4b8f8f8d74deb43c68b3~mv2.jpg"
+        }
+       ]
+      },
+      {
+       "title": "Bulles",
+       "color": "#e3cf8a",
+       "items": [
+        {
+         "name": "Cuvée Manon",
+         "sub": "Méthode traditionnelle",
+         "price": 8.0,
+         "img": "https://static.wixstatic.com/media/0a6160_13efa29f21ec4542939e65e50d380609~mv2.jpg"
+        },
+        {
+         "name": "Pétillant rosé",
+         "price": 8.0,
+         "img": "https://static.wixstatic.com/media/0a6160_2d4b5b3c6fbd473db3800c1d1ec86a69~mv2.jpg"
+        }
+       ]
+      }
+     ],
+     "rules": [
+      "Livraison possible sous 2 à 3 jours, avec un coût supplémentaire.",
+      "Pour tout échange et/ou remboursement, contactez-nous directement par téléphone ou par mail.",
+      "Confitures de Martines (4,50 €) et jus de raisin Le P'tit paradis (3,30 €) : précisez-les dans le message."
+     ],
+     "price_note": "Prix affichés sur la boutique du domaine. Frais de livraison en sus.",
+     "form_lead": "Le domaine vous confirme la commande et les modalités de livraison ou de retrait.",
+     "fields": [
+      {
+       "label": "Nom",
+       "required": true,
+       "ac": "family-name"
+      },
+      {
+       "label": "Prénom",
+       "required": true,
+       "ac": "given-name"
+      },
+      {
+       "label": "E-mail",
+       "type": "email",
+       "required": true,
+       "ac": "email"
+      },
+      {
+       "label": "Téléphone",
+       "type": "tel",
+       "required": true,
+       "ac": "tel"
+      },
+      {
+       "label": "Adresse",
+       "full": true,
+       "ac": "street-address"
+      },
+      {
+       "label": "Code postal",
+       "ac": "postal-code"
+      },
+      {
+       "label": "Ville",
+       "ac": "address-level2"
+      },
+      {
+       "label": "Livraison ou retrait",
+       "type": "select",
+       "options": [
+        "Retrait au domaine",
+        "Livraison (coût supplémentaire)"
+       ]
+      },
+      {
+       "label": "Message",
+       "type": "textarea"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "Domaine des Arbins, domaine familial de vignerons de père en fils sur les coteaux de Vaux-en-Beaujolais (Clochemerle). Beaujolais-Villages en culture raisonnée, caveau de dégustation et gîte.",
+  "contact": [
+   "<a href=\"tel:+33474032653\">04 74 03 26 53</a>",
+   "<a href=\"mailto:domainedesarbins.beaujolais@gmail.com\">domainedesarbins.beaujolais@gmail.com</a>",
+   "Les Platures, 69460 Vaux-en-Beaujolais",
+   "<a href=\"https://maps.google.com/?cid=3816024650561283201\" target=\"_blank\" rel=\"noopener\">Google Maps</a>",
+   "<a href=\"https://www.youtube.com/channel/UC101yu1h7V6djb0Q8T1auDg\" target=\"_blank\" rel=\"noopener\">YouTube</a>"
+  ],
+  "legal": "L'abus d'alcool est dangereux pour la santé, à consommer avec modération.",
+  "social": [
+   [
+    "instagram",
+    "https://www.instagram.com/domaine_des_arbins/"
+   ]
+  ]
+ }
+}
