@@ -1,0 +1,274 @@
+{
+ "slug": "sorrentino-chasson-341964",
+ "title": "SCP Sorrentino-Chasson, office notarial à Sarrians et Aubignan (Vaucluse)",
+ "description": "SCP Sorrentino-Chasson, notaires associés, 116 boulevard du Comté d'Orange à Sarrians, annexe à Aubignan : immobilier, succession, donation et transmission patrimoniale, divorce et partage, droit rural, droit des sociétés, adoption et consentement à PMA.",
+ "brand": "SCP Sorrentino-Chasson",
+ "tagline": "Office notarial · Sarrians et Aubignan",
+ "logo": {
+  "src": "https://static.wixstatic.com/media/c00631_2dd29b13cdd640cd975ce936c0d14278~mv2.jpg",
+  "alt": "SCP Sorrentino-Chasson",
+  "height": 54,
+  "with_name": true
+ },
+ "theme": {
+  "look": "vivant",
+  "keep_fonts": true,
+  "paper": "#f6f4ef",
+  "paper2": "#ebe6dc",
+  "ink": "#1c2330",
+  "muted": "#5d6370",
+  "accent": "#2c4a6e",
+  "accent2": "#213854",
+  "gold": "#b08d57",
+  "heroem": "#e6d6b6",
+  "serif": "\"Libre Caslon Text\",Georgia,serif",
+  "sans": "\"DM Sans\",system-ui,sans-serif",
+  "fonts": "https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+ },
+ "topbar": [
+  "116 boulevard du Comté d'Orange, Sarrians",
+  "<a href=\"tel:+33490654183\">04 90 65 41 83</a>"
+ ],
+ "nav": [
+  [
+   "services",
+   "Services"
+  ],
+  [
+   "horaires",
+   "Horaires d'ouverture"
+  ],
+  [
+   "a-propos",
+   "À propos"
+  ],
+  [
+   "contact",
+   "Contact"
+  ]
+ ],
+ "hero": {
+  "img": "https://static.wixstatic.com/media/c00631_244a537a511a4b5fa433a21b71cd2ebd~mv2.jpg",
+  "eyebrow": "Office notarial · Sarrians · Aubignan",
+  "title": "L'office notarial Sorrentino-Chasson <em>vous souhaite la bienvenue</em>",
+  "lead": "Deux notaires associés à Sarrians, avec une annexe à Aubignan : immobilier, succession, donation, famille, droit rural et droit des sociétés.",
+  "cta1": [
+   "Contactez-nous",
+   "#contact"
+  ],
+  "cta2": [
+   "04 90 65 41 83",
+   "tel:+33490654183"
+  ]
+ },
+ "figures": [
+  [
+   "1589",
+   "création de l'étude de Sarrians"
+  ],
+  [
+   "1880",
+   "début des minutes conservées"
+  ],
+  [
+   "2",
+   "notaires associés"
+  ],
+  [
+   "1923",
+   "Aubignan, annexe de Sarrians"
+  ]
+ ],
+ "sections": [
+  {
+   "kind": "story",
+   "id": "a-propos",
+   "eyebrow": "Plus d'informations sur SCP Sorrentino Chasson",
+   "title": "Historique <em class=\"it\">de l'étude</em>",
+   "img": "https://static.wixstatic.com/media/c00631_3777c8c13a9945868b0b1c9c9e9ea385~mv2.jpg",
+   "alt": "Office notarial Sorrentino-Chasson",
+   "paras": [
+    "C'est au 15<sup>e</sup> siècle que tout a commencé avec la création de l'étude d'Aubignan.",
+    "D'après les éléments d'archives, l'étude de Sarrians, quant à elle, aurait été créée en 1589 par Me Pierre Paulely. En 1923, les deux études ont été rattachées et Aubignan est devenue une annexe de Sarrians.",
+    "Actuellement, nous détenons les minutes de cet office depuis 1880 : celles de Maître Gaston Chastel, Maître Michel Bigonnet, Maître Frédéric Grand et Maître Jean-Paul Sorrentino."
+   ],
+   "sign": "Me Thierry Sorrentino et Me Laurène Chasson, notaires associés"
+  },
+  {
+   "kind": "timeline",
+   "id": "histoire",
+   "eyebrow": "Historique de l'étude",
+   "title": "Deux études, <em class=\"it\">une même histoire</em>",
+   "lead": "D'après les éléments d'archives de l'office.",
+   "items": [
+    {
+     "when": "15e siècle",
+     "who": "Aubignan",
+     "text": "Création de l'étude d'Aubignan."
+    },
+    {
+     "when": "1589",
+     "who": "Sarrians",
+     "text": "L'étude de Sarrians aurait été créée par Me Pierre Paulely."
+    },
+    {
+     "when": "1880",
+     "who": "Les minutes",
+     "text": "L'office détient les minutes depuis 1880 : Mes Gaston Chastel, Michel Bigonnet, Frédéric Grand et Jean-Paul Sorrentino."
+    },
+    {
+     "when": "1923",
+     "who": "Rattachement",
+     "text": "Les deux études sont rattachées : Aubignan devient une annexe de Sarrians."
+    },
+    {
+     "when": "Aujourd'hui",
+     "who": "SCP Sorrentino-Chasson",
+     "text": "Me Thierry Sorrentino et Me Laurène Chasson, notaires associés, à Sarrians et à Aubignan."
+    }
+   ]
+  },
+  {
+   "kind": "blocks",
+   "id": "services",
+   "eyebrow": "Services",
+   "title": "Nos domaines <em class=\"it\">d'intervention</em>",
+   "lead": "Contactez-nous si vous souhaitez en savoir plus sur nos services.",
+   "items": [
+    {
+     "img": "https://static.wixstatic.com/media/4cb2411121d14cab94fb4cfb11f4f056.jpg",
+     "alt": "Immobilier",
+     "title": "Immobilier"
+    },
+    {
+     "img": "https://static.wixstatic.com/media/11062b_e4cf195afe5b49c08a7bf18b50fd9a54~mv2.jpg",
+     "alt": "Succession",
+     "title": "Succession"
+    },
+    {
+     "img": "https://static.wixstatic.com/media/65160a10745b6b279126676bd0efcce9.jpg",
+     "alt": "Donation et transmission patrimoniale",
+     "title": "Donation et transmission patrimoniale"
+    },
+    {
+     "img": "https://static.wixstatic.com/media/84da91911c8b0b89944cc2be58366799.jpg",
+     "alt": "Divorce, partage entre concubins et partenaires pacsés",
+     "title": "Divorce, partage entre concubins et partenaires pacsés"
+    },
+    {
+     "img": "https://static.wixstatic.com/media/aa77e462b16b5fb036bd7426a7127ab3.jpg",
+     "alt": "Droit rural",
+     "title": "Droit rural"
+    },
+    {
+     "img": "https://static.wixstatic.com/media/cfc918e3286a4257be2d98aa6ae33dcb.jpg",
+     "alt": "Droit des sociétés",
+     "title": "Droit des sociétés"
+    },
+    {
+     "img": "https://static.wixstatic.com/media/52abaec56c774d59a572c969effea8ba.jpg",
+     "alt": "Adoption, consentement à PMA",
+     "title": "Adoption, consentement à PMA, etc."
+    }
+   ],
+   "variant": "v-list"
+  },
+  {
+   "kind": "team",
+   "id": "equipe",
+   "eyebrow": "L'office",
+   "title": "Les notaires <em class=\"it\">et leur équipe</em>",
+   "lead": "Deux notaires associés, à Sarrians et en permanence à l'annexe d'Aubignan.",
+   "people": [
+    {
+     "name": "Me Thierry Sorrentino",
+     "role": "Notaire associé · permanences à Aubignan le mardi et le mercredi"
+    },
+    {
+     "name": "Me Laurène Chasson",
+     "role": "Notaire associée · permanences à Aubignan le jeudi et le vendredi"
+    }
+   ],
+   "note": "L'office compte également un notaire salarié, une secrétaire juridique, une comptable taxatrice et quatre clercs rédacteurs."
+  },
+  {
+   "kind": "visit",
+   "id": "horaires",
+   "eyebrow": "Horaires d'ouverture",
+   "title": "Sarrians, <em class=\"it\">et l'annexe d'Aubignan</em>",
+   "text": "L'office vous accueille à Sarrians du lundi au vendredi. Les notaires assurent des permanences à l'annexe d'Aubignan.",
+   "img": "https://static.wixstatic.com/media/c00631_b76e8d663e6e4ba8a9f01c9f4a4cf344~mv2.jpg",
+   "rows": [
+    [
+     "Adresse",
+     "116 boulevard du Comté d'Orange<br>84260 Sarrians"
+    ],
+    [
+     "Horaires",
+     "Du lundi au vendredi, de 8h30 à 12h et de 14h à 18h"
+    ],
+    [
+     "Annexe d'Aubignan",
+     "Me Thierry Sorrentino le mardi et le mercredi · Me Laurène Chasson le jeudi et le vendredi"
+    ],
+    [
+     "Téléphone",
+     "<a href=\"tel:+33490654183\">04 90 65 41 83</a>"
+    ],
+    [
+     "E-mail",
+     "<a href=\"mailto:office.sorrentinochasson@notaires.fr\">office.sorrentinochasson@notaires.fr</a>"
+    ]
+   ],
+   "cta": [
+    "Appeler l'office",
+    "tel:+33490654183"
+   ],
+   "map_q": "116 boulevard du Comté d'Orange, 84260 Sarrians"
+  },
+  {
+   "kind": "form",
+   "id": "contact",
+   "eyebrow": "Contact",
+   "title": "Écrire <em class=\"it\">à l'office</em>",
+   "lead": "Contactez-nous si vous souhaitez en savoir plus sur nos services.",
+   "side": [
+    "<a href=\"tel:+33490654183\">04 90 65 41 83</a>",
+    "<a href=\"mailto:office.sorrentinochasson@notaires.fr\">office.sorrentinochasson@notaires.fr</a>",
+    "116 boulevard du Comté d'Orange, 84260 Sarrians"
+   ],
+   "email": "office.sorrentinochasson@notaires.fr",
+   "subject": "Message depuis le site de l'office",
+   "fields": [
+    {
+     "label": "Nom",
+     "required": true
+    },
+    {
+     "label": "E-mail",
+     "type": "email",
+     "required": true
+    },
+    {
+     "label": "Objet",
+     "full": true
+    },
+    {
+     "label": "Message",
+     "type": "textarea",
+     "required": true
+    }
+   ],
+   "submit": "Envoyer"
+  }
+ ],
+ "footer": {
+  "about": "SCP Sorrentino-Chasson, notaires associés à Sarrians, annexe à Aubignan (Vaucluse). Notaires, officiers publics et ministériels, membres de la Chambre des notaires de Vaucluse.",
+  "contact": [
+   "<a href=\"tel:+33490654183\">04 90 65 41 83</a>",
+   "<a href=\"mailto:office.sorrentinochasson@notaires.fr\">office.sorrentinochasson@notaires.fr</a>",
+   "116 boulevard du Comté d'Orange, 84260 Sarrians"
+  ],
+  "legal": "SCP Sorrentino-Chasson, notaires à Sarrians (84). Profession réglementée : notaire, officier public et ministériel. Médiation : Médiateur du notariat, mediateurdunotariat@notaires.fr."
+ }
+}
